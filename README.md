@@ -27,55 +27,15 @@ A proposed change of vendor address freezes that vendor's payments. Approvals ma
 
 ### A payment under attack
 
-```mermaid
-sequenceDiagram
-    autonumber
-    actor Owner
-    participant Vault as SafePayVault
-    actor Agent
-    actor Vendor
-    Owner->>Vault: approveInvoice (vendor, amount, expiry)
-    Note over Agent: Agent has been fooled
-    Agent->>Vault: pay(invoiceId)
-    Note over Agent: No recipient or amount field
-    alt every check passes
-        Vault->>Vendor: approved amount
-        Vault-->>Agent: PaymentSettled
-    else any check fails
-        Vault-->>Agent: PaymentBlocked + reason
-    end
-```
+![A payment under attack](docs/images/flow-payment.svg)
 
 ### The three designs compared
 
-```mermaid
-flowchart LR
-    AG["Agent (may be fooled)"]
-    AG -->|"pay(recipient, amount)"| A["A: spending limits"]
-    AG -->|"pay(recipient, amount)"| B["B: limits plus allowed list"]
-    AG -->|"pay(invoiceId)"| C["C: SafePay"]
-    A --> AR["Agent chooses who and how much, up to the limits"]
-    B --> BR["Agent chooses how much, and which allowed recipient"]
-    C --> CR["Owner already fixed who and how much"]
-    classDef weak fill:#3a1512,stroke:#ff6b61,color:#ffe0dd
-    classDef mid fill:#3a2c0a,stroke:#ffc14d,color:#fff0cf
-    classDef good fill:#0c3b30,stroke:#5ee7c4,color:#dff8f1
-    class AR weak
-    class BR mid
-    class C,CR good
-```
+![The three designs compared](docs/images/compare-designs.svg)
 
 ### Life of an invoice
 
-```mermaid
-stateDiagram-v2
-    [*] --> Absent
-    Absent --> Approved : owner approves
-    Approved --> Paid : agent pays once
-    Approved --> Revoked : owner revokes
-    Paid --> [*]
-    Revoked --> [*]
-```
+![Life of an invoice](docs/images/state-invoice.svg)
 
 **[See all eight diagrams](docs/DIAGRAMS.md):** payment sequence, order of checks, invoice life, vendor address changes, design comparison, trust boundaries, evidence pipeline and test campaigns.
 
