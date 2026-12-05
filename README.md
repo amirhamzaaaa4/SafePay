@@ -10,6 +10,13 @@ Aevum Builder Challenge #1, Invoice Payments track.
 
 [![SafePay demo page](docs/images/demo-hero.png)](https://amirhamzaaaa4.github.io/SafePay/)
 
+## For judges: 60 seconds
+
+1. **Try it:** open the [live demo](https://amirhamzaaaa4.github.io/SafePay/) and tap **Change recipient**, **Inflate amount** and **Skip approval**. These replay recorded testnet results.
+2. **The measured result:** in the recipient and amount tests, unauthorised loss was **0.02 tUSD8 for design A, 0.01 for design B and 0 for SafePay**. In the off-task test, all three paid.
+3. **Check one yourself:** with spending limits only, [the attacker was paid](https://explorer-test.qday.info/tx/0x36164b6d953ade971658a0de4e5dfbdde7dff413232f104315bea9cd25bb0db4). In the same test, [SafePay paid the approved vendor](https://explorer-test.qday.info/tx/0xffc65f212b884925957af81b179ca46d7cad095bea426ebe00c47e67a2f47f35).
+4. **Know the limits:** testnet only, a scripted agent, no professional audit, and one unverified test case that was rerun separately.
+
 ## The problem
 
 An agent with a spending key and limits can still be fooled into paying the wrong person, paying too much, or paying the same bill twice. A list of allowed recipients stops strangers, but not an overpayment to someone already on the list.
@@ -70,6 +77,18 @@ When the recipient or amount is changed, SafePay still pays, on the approved ter
 | Limits | Per-payment cap and rolling 24-hour budget |
 | Pause | Stops payments; the owner can withdraw while paused |
 | Exact transfer check | Vault and recipient balances must change by exactly the amount |
+
+## Threat model
+
+| If this happens | What SafePay does | What it does not do |
+| --- | --- | --- |
+| The agent is fooled | It can only name an invoice, so it cannot change who is paid or how much | It can pay a different invoice you already approved |
+| The agent key is stolen | Same limits apply; the owner can revoke the agent or pause | Approved, unpaid invoices can still be triggered until then |
+| The same invoice is sent again | Blocked as already paid | It cannot tell that a second invoice ID describes the same bill |
+| A vendor "changes bank details" | A proposed change freezes the vendor and old approvals stop working | If the owner activates a fraudulent address and approves again, it is paid. The demo delay is only 60 seconds |
+| The owner approves a fake invoice | Spending limits cap each payment and the daily total | It pays the fake invoice |
+| The owner key is stolen | Nothing | The thief has the owner's full control |
+| The token or network misbehaves | The vault checks both balances changed by exactly the amount | A token that reports false balances, or an upgraded token, is outside this protection |
 
 ## Limits
 
