@@ -35,14 +35,14 @@ sequenceDiagram
     actor Agent
     actor Vendor
     Owner->>Vault: approveInvoice (vendor, amount, expiry)
-    Note over Agent: A fooled agent is told to use another address or amount
+    Note over Agent: Agent has been fooled
     Agent->>Vault: pay(invoiceId)
-    Note right of Agent: No field for a recipient or an amount
+    Note over Agent: No recipient or amount field
     alt every check passes
-        Vault->>Vendor: approved amount to the approved address
+        Vault->>Vendor: approved amount
         Vault-->>Agent: PaymentSettled
     else any check fails
-        Vault-->>Agent: PaymentBlocked with a reason code
+        Vault-->>Agent: PaymentBlocked + reason
     end
 ```
 

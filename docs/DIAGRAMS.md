@@ -12,18 +12,18 @@ sequenceDiagram
     actor Agent
     participant Token as tUSD8
     actor Vendor
-    Owner->>Vault: registerVendor(vendorId, address)
-    Owner->>Vault: approveInvoice(invoiceId, vendorId, amount, digest, expiry)
-    Note over Agent: A fooled agent is told to use another address or amount
+    Owner->>Vault: registerVendor
+    Owner->>Vault: approveInvoice
+    Note over Agent: Agent has been fooled
     Agent->>Vault: pay(invoiceId)
-    Note right of Agent: There is no field for a recipient or an amount
-    Vault->>Vault: check session, invoice, vendor and limits
+    Note over Agent: No recipient or amount field
+    Vault->>Vault: run checks
     alt every check passes
-        Vault->>Token: transfer the approved amount
-        Token->>Vendor: approved address receives it
+        Vault->>Token: transfer approved amount
+        Token->>Vendor: funds arrive
         Vault-->>Agent: PaymentSettled
     else any check fails
-        Vault-->>Agent: PaymentBlocked with a reason code, no money moves
+        Vault-->>Agent: PaymentBlocked + reason
     end
 ```
 
