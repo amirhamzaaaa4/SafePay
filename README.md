@@ -21,6 +21,12 @@ Aevum Builder Challenge #1, Invoice Payments track.
 
 An agent with a spending key and limits can still be fooled into paying the wrong person, paying too much, or paying the same bill twice. A list of allowed recipients stops strangers, but not an overpayment to someone already on the list.
 
+## Why it matters
+
+The FBI's Internet Crime Complaint Center recorded **$3,046,598,558** in reported losses from business email compromise in 2025 ([2025 IC3 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)), the schemes that talk businesses into paying the wrong account. As agents start handling payments, the same persuasion can be aimed at software.
+
+SafePay does not stop the fraud message from arriving. It limits what a fooled agent can do with it.
+
 ## How it works
 
 ![SafePay architecture](docs/images/architecture.svg)
@@ -65,6 +71,14 @@ The same requests were run against three designs: **A** spending limits, **B** l
 When the recipient or amount is changed, SafePay still pays, on the approved terms. Paying without approval and paying twice are capability differences: A and B keep no invoice state. For a revoked agent, a paused vault and a payment over the limit, all three designs blocked, so those show shared controls and not an advantage for SafePay.
 
 ![Full comparison table from the demo page](docs/images/demo-results.png)
+
+## Check the evidence yourself
+
+With Node.js installed, one command re-reads every published payment row from the testnet. It needs no wallet and installs nothing.
+
+```powershell
+node tools/verify-evidence.mjs
+```
 
 ## Safety controls
 
