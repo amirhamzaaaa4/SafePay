@@ -1,0 +1,385 @@
+{
+  "results": null,
+  "scores": null,
+  "validated_benchmark_run": false,
+  "provenance_complete": false,
+  "case_status": [
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "A",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "B",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "C",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    }
+  ],
+  "captured_at": "2026-11-26T14:30:17.802Z",
+  "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+  "source_commit": null,
+  "source_sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/test/Benchmark.t.sol": "cce86caffde9797d0a109e1dc6e217b392180557e16c3dbb4a3116a05771b685",
+    "runner/scoring.mjs": "23b4d78773153e0e6c45171bfb8bfc46a4f4dd9c16520d132ae0442b30112b5c"
+  },
+  "review_status": "Owner accepted benchmark v2; F-013 correction candidate pending review; G2/G3 unreviewed",
+  "missing_provenance": [
+    "source_commit",
+    "canonical_block_hash",
+    "transaction_hash",
+    "receipt"
+  ]
+}

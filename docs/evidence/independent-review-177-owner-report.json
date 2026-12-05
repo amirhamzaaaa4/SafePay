@@ -1,0 +1,18 @@
+{
+  "provenance": "Owner-relayed independent reviewer result; raw independent TAP not supplied",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "reported_passed": 177,
+  "reported_tap_sha256_prefix": "4d3d2058",
+  "reported_real_offline_round_trip": {
+    "v": "88045",
+    "sender_matches": true,
+    "forbidden_transports": false
+  },
+  "reported_closed_findings": [
+    "F-028",
+    "F-029",
+    "F-030"
+  ],
+  "new_F031_changes_reviewed": false,
+  "public_execution_authorised": false
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-26T10:06:36.896848+00:00",
+  "status": "saved_owner_run_evidence_consistent_pending_independent_review",
+  "scope": "Offline consistency check of owner-run artifacts against current sources; no independent RPC rerun or independent security clearance.",
+  "checks": {
+    "reported_pass": true,
+    "raw_test_matches_summary": true,
+    "current_source_hashes_match": true,
+    "probe_hash_matches": true,
+    "both_recorded_header_pins_match": true,
+    "process_success": true,
+    "local_only_flags": true,
+    "results_and_commit_remain_null": true
+  },
+  "source_mismatches": [],
+  "sha256": {
+    "docs/evidence/fork-test-summary.json": "7d189b4b705ca27fc39d2366714e2b56e052a3be691f9b641bc408f87ead59ad",
+    "docs/evidence/fork-tests.raw.txt": "bbc45df08fabf9ec2ed80d0484a6323052dbd577b6d1d3b865f8eb179e053b05",
+    "docs/evidence/fork-tests.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/token-probe.json": "e847333b9522cb518278cdc9b93f8659d0164dbc99a5d13af92f47dae71416b7",
+    "tools/check-fork.mjs": "0e271433393526df4ce58080e630e68a9e6185cede4245ac2ed7e55c7d579f0e"
+  },
+  "f008_status": "OPEN_pending_independent_review",
+  "results": null,
+  "source_commit": null
+}

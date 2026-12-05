@@ -1,0 +1,402 @@
+{
+  "recorded_at": "2026-11-30T05:12:51.231153+00:00",
+  "committed_baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "parent_source_snapshot": "docs/review-baseline/split-parent-177.json",
+  "parent_source_snapshot_sha256": "8406a2b01d2e1c73c1053be9a54250b1fa254af2948aacbc5e347223a78fb870",
+  "parent_review": "Owner reports independent 177 passes, TAP prefix 4d3d2058; F028/029/030 closed; raw independent TAP not supplied",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8581930d4df0c821db71d2b3e8f8bfc0b221507efde0298ace4fa198fa705375",
+      "bytes": 7993,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "2d1e5eaf3321071c0c6f73a012db7d226d24698863a7f007d8210bed8423d0f5"
+    },
+    {
+      "path": "docs/OWNER-RUNBOOK.md",
+      "sha256": "83e386a489b61c113819f4051a84c5f15d2cb2b80b81b27e3644651d434ac30e",
+      "bytes": 12936,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "ff67915a9e7049f749d97a1baaaa160a3fde5ba62d98ddad370edb37c2a09b04"
+    },
+    {
+      "path": "docs/SPLIT-NEXT-REVIEW.md",
+      "sha256": "2bdbaa8bee472f1e118b3c06b22bc9aeb30027f8a3e3e3357e9e1d7d35e051c3",
+      "bytes": 9158,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/independent-review-177-owner-report.json",
+      "sha256": "77b65c9e5a414d7958b8409eb1bd65caa12cf78f911eecf1f17c2a4bb8d5c047",
+      "bytes": 522,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/judge-route-smoke.json",
+      "sha256": "a441a79fad623456533878df8701f156b088150938f1fb1fec13954a38cf1955",
+      "bytes": 250,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/node-shapes-attempt-20261130.json",
+      "sha256": "bf969f892dda69f033df30ab1f373726ca7efb7c4919a25d671819edcf7b76ce",
+      "bytes": 378,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/split-protected-inputs.json",
+      "sha256": "36bcb180291c833ca8b21e7b8fb24b5139fc46bdcd886686eddf252dbe57371d",
+      "bytes": 1035,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/split-secret-scan.json",
+      "sha256": "e6655120d39e0809ad87e324d4bdf2341247d507bf548f201f6a70b25b282e4b",
+      "bytes": 448,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/split-tests.json",
+      "sha256": "3df1833a14b160b165d64e28b113e305bf58ce9c0258048de4eca4ba3f1096e7",
+      "bytes": 1184,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/split-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/split-tests.tap",
+      "sha256": "79017aad4c7b77169728b4a2805d66dd441f1af14c878e2fccd9faba9b03091e",
+      "bytes": 35545,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f031-focused-from-177.patch",
+      "sha256": "13611fad3d383f6b055eeb0456f7b938c418a51e5aec4263872f40ca4f997d1b",
+      "bytes": 34782,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-first-full.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-first-full.tap",
+      "sha256": "2fbf78ea96400857780536d73850abe42a95937318ad0390db3546f8567920b5",
+      "bytes": 36734,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-handler-failed-full.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-handler-failed-full.tap",
+      "sha256": "d67aaf88c3e5685dc276055451cb1f55477a6a333aa81b4ddf6ba6e0300d6c1a",
+      "bytes": 33316,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-initial-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-initial-tests.tap",
+      "sha256": "b2bd1426febe7fad8eef18b4cdcfbfa5319d32d73d1f137bdc2849e1273b8b17",
+      "bytes": 15760,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-second-full.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-debug/split-second-full.tap",
+      "sha256": "d67aaf88c3e5685dc276055451cb1f55477a6a333aa81b4ddf6ba6e0300d6c1a",
+      "bytes": 33316,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/split-next-from-177.patch",
+      "sha256": "5266e5380e4d9e4ca31d8e6d8dcc05a9973d9e6ebc370ea7bfdc085dfadf1825",
+      "bytes": 124210,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "runner/journal.mjs",
+      "sha256": "a9691a09353759ebba594bb6daa36f99f41c1d76014d73ea8c28352d44f5566c",
+      "bytes": 11173,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "be9999dd5c9804762150420dfeaa9cf08c84ebe6c007981059b8dcdc3ef7c157"
+    },
+    {
+      "path": "runner/public/adapter.mjs",
+      "sha256": "03c6c24e4cb42d95f78a2dbc47b44db9f95856f1d63d83bb871fa8b49fe74f4e",
+      "bytes": 9324,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "1ccfd37e6c4ca623a0a437b1985d12399144b7fa5a9b1e3ebf95bca159cc45a1"
+    },
+    {
+      "path": "tools/build-public-replay.mjs",
+      "sha256": "d7cd69abe91ca6204b92c8b8a5afcbb32ebc63cbb0f26cf6e6a83f7faf0e37ed",
+      "bytes": 5158,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/evidence-store.mjs",
+      "sha256": "30355ec10c93fd100abc6bbc9658c3a3836999f27469c1d4bace006a79e0e704",
+      "bytes": 3253,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "2f1e041ba87ef740dc391958391758fe1fd986dfafb968d318abe3c9dbaf52dc"
+    },
+    {
+      "path": "tools/review/generate-tier-plans.mjs",
+      "sha256": "fe591b35ac529aaf89d62abc177066aac80094cbe1f8c65831ca7725d0694b2f",
+      "bytes": 2800,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/probe-node-shapes.mjs",
+      "sha256": "73c0dffa57e82c38d503aa33dbc58d9cd0aa2dd9c14830a3d7154109752ca23f",
+      "bytes": 3792,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "0856f0e8d7190db07aee1b64f90b451ea332445696dca18bc26f454cea5b1589"
+    },
+    {
+      "path": "tools/review/setup.mjs",
+      "sha256": "421fd395844920727128048f80f1762ac7df605432ca0d307119a1398e5256bf",
+      "bytes": 11472,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "ab3371f3d492bebd67ca18311d4e933d3c313ff2d5feca76cd1a12152e795482"
+    },
+    {
+      "path": "tools/review/spend-report.mjs",
+      "sha256": "74560a4984f64eeae983c92c362ad9fa93afbd8b8ed89d084fbe711a7ede89b4",
+      "bytes": 4418,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier-reconcile.mjs",
+      "sha256": "05520cd749db0db2730f6c74675c41af90aba1a4b303253cb9f97abd7c8380c5",
+      "bytes": 3664,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "5dfb4fd9d13cc99ecfedcaa79e1795d46dac3c9b011ee6807f0d33e57f449ae6"
+    },
+    {
+      "path": "tools/review/tier.mjs",
+      "sha256": "2ba40e37dbadb64475e0cb95f037db2674f74b9b971e8213b5083caf25d5a8d7",
+      "bytes": 20821,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "48c32d0e62f28a2972fc80a0f27ac34fe6fb0fed893eb011dcc7e4c97fd8eb01"
+    },
+    {
+      "path": "tools/review/unbroadcast-proof.mjs",
+      "sha256": "c1a0a0559ba0c790a36db8f100405af168985be864cb93d0ad2e27e2ba8b5221",
+      "bytes": 2891,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/serve-preview.mjs",
+      "sha256": "6bf913e4a231084331d750cc919a66e808fed4fb3d0e3294852ac18213427c72",
+      "bytes": 1666,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "37e94786e5ef4b892460c29ba2f848a2f9425c705015240f4e5e3cc98f56bb83"
+    },
+    {
+      "path": "tools/test/public-tooling.test.mjs",
+      "sha256": "9334cb893684472e21cb69a1acda09b33f93e2a5346cf553c6d93b5ef0c27842",
+      "bytes": 13461,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "86411941e5d1a5ffb886a56de6865322f5dcd00a59437cec53cbe8e680c7fb55"
+    },
+    {
+      "path": "tools/test/resilience.test.mjs",
+      "sha256": "2cd91ce612cb5adb4d58b0a8f83d4ff31530702b947e0913c980f807529bd698",
+      "bytes": 13778,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "845fd5d5aa9b047b0a0ef5928c01f1f3271b2f95e36ad3bf83c35818dcbce237"
+    },
+    {
+      "path": "tools/test/split-next.test.mjs",
+      "sha256": "49a0db2ee46505b6e019040492266f4131e6818ded3212f6c4f4232d02577aeb",
+      "bytes": 13722,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/tier-custody.test.mjs",
+      "sha256": "47d7fd50e7c77667f1db3b394ddf754af5c383dba592344c8147857f996e0e16",
+      "bytes": 16636,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "f393255a7f2a572586e879cb2412a1c10defb86dd6c4b4d87143eb7ec9c85d24"
+    },
+    {
+      "path": "tools/test/tooling-review-fixes.test.mjs",
+      "sha256": "4fe51e5c008046e2aed0243d78ee4ad466b56d641b352d8fabbf57ff912d8f5b",
+      "bytes": 20322,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "f3a9cd9aeab931683161d6fea5a78156f7e685068f947586036dafa833c32f02"
+    },
+    {
+      "path": "web/app.mjs",
+      "sha256": "98a50b34afcd207b2fc2d6064b97c9399a17fd22b852384ef52c0f76f541cf76",
+      "bytes": 7457,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "12fbfe8277cc934eceba23ad5bec9cb5dccfad797c28783fe1970cdb0ec7c1a6"
+    },
+    {
+      "path": "web/data/public-replay.json",
+      "sha256": "0d441243bc5a9e70caf3695e1dcf6d8eaa96e75ebb663812afd3f5220d4e88bc",
+      "bytes": 320,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "web/index.html",
+      "sha256": "71198573553b6e0ef7b3f35375eb7762ad96b060d8e6594ceb42d710d475766c",
+      "bytes": 5031,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "7e2d6a645ca192da7b0c4e6897e7df1d59acfada8a6d11080fd314ba38e46d65"
+    },
+    {
+      "path": "web/public-replay.mjs",
+      "sha256": "5db4f57f7f292d85baf3d770573448b7c6bfb3e728017763816cbde0ca052e66",
+      "bytes": 2263,
+      "change": "new_followup_artifact",
+      "parent_sha256": null
+    },
+    {
+      "path": "web/styles.css",
+      "sha256": "086c4fab2c8e670947d520f2e454de8d427c7521ed84a1188ba3f8238fa98083",
+      "bytes": 10107,
+      "change": "modified_since_177_candidate",
+      "parent_sha256": "d4b158c378769a8bf8a2b12375220398cf3e20d077b1550e7c7e2ecc9e30adf1"
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-11-30T05:10:25.819339+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs",
+      "tools/test/tier-custody.test.mjs",
+      "tools/test/resilience.test.mjs",
+      "tools/test/split-next.test.mjs",
+      "tools/test/viem-approved-integration.test.mjs"
+    ],
+    "total": 194,
+    "passed": 193,
+    "failed": 0,
+    "skipped": 1,
+    "skipped_reason": "Real viem signing test intentionally disabled under current no-signing instruction",
+    "new_tests": 17,
+    "tap_sha256": "79017aad4c7b77169728b4a2805d66dd441f1af14c878e2fccd9faba9b03091e",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signatures_created": 0,
+    "public_broadcasts": 0,
+    "public_deployments": 0,
+    "token_transfers": 0,
+    "rpc_in_tests": "mocked; separate authorised shape attempt recorded elsewhere",
+    "browser_visual_test": false,
+    "results": null
+  },
+  "protected_inputs": {
+    "recorded_at": "2026-11-30T05:10:25.819339+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "contracts_and_spec_match_committed_blobs": true,
+    "sha256": {
+      "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+      "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+      "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+      "contracts/test/ExactTransfer.t.sol": "05b934df01ebcba1b1a6048cb6e00dce59ac543446826ffd44e0022f8836de1a",
+      "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63"
+    },
+    "owner_installed_manifests_unchanged": {
+      "tools/toolchain/package.json": "686e68d3ced7fad6df6b82f1719573f8742ef6c4d357ed1e4fa2282c9bc3c53b",
+      "tools/toolchain/package-lock.json": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26"
+    },
+    "staged_changes": [],
+    "results": null
+  },
+  "scope": {
+    "Tier1A": {
+      "vaults": 18,
+      "transactions": 111,
+      "funding_units": "1800000"
+    },
+    "Tier1B": {
+      "vaults": 12,
+      "transactions": 85,
+      "funding_units": "1200000"
+    },
+    "Tier2": "optional_separate_scope_and_wait_approval"
+  },
+  "shape_probe": {
+    "status": "blocked_or_incomplete",
+    "externalDirectory": "C:\\Users\\<user>\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{98278d97-6038-44b6-ae2e-4cf1a823cbdb}\\Temp\\safepay-readonly-shapes-eRef3S",
+    "calls": 1,
+    "elapsedMs": 78,
+    "reason": "Read-only RPC request failed; no response shapes verified",
+    "signing": false,
+    "broadcast": false
+  },
+  "owner_actions_not_taken": [
+    "Organiser Discord post",
+    "Local .git/info/exclude edits; .git is read-only in this workspace",
+    "Scope/execution approvals, commit, keys and funding"
+  ],
+  "no_actions": [
+    "No cryptographic signing, broadcast, public deployment, transfer, faucet",
+    "No stage, commit, install, push or publication",
+    "No private project access; AUD 0 additional spending"
+  ],
+  "review_status": "uncommitted_candidate_pending_independent_diff_review",
+  "notes": [
+    "Only the expressly approved read-only shape probe attempted a real RPC request; it failed before shapes were collected",
+    "Loopback socket smoke blocked WinError 10013; route/renderer tests ran without sockets; no browser visual claim",
+    "Focused patch includes shared tier-split hunks and the complete new test file",
+    "Raw source snapshots, patches and debug TAP remain local under approved repository split",
+    "Delta normalizes line endings; inventory hashes exact bytes; self hash excluded"
+  ],
+  "results": null
+}

@@ -1,0 +1,234 @@
+{
+  "recorded_at": "2026-11-27T07:41:07.826461+00:00",
+  "committed_baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "parent_candidate_manifest": "docs/evidence/tooling-fixes-manifest.json",
+  "parent_candidate_manifest_sha256": "4605c7b533e5d34a382fe303787ce6b21f31cbda9737a5f320b14eb14fd4e606",
+  "parent_candidate_disposition": "130 independent passes reported by owner; not a review of this new code",
+  "files": [
+    {
+      "path": "docs/TIER-CUSTODY-REVIEW.md",
+      "change_since_130_test_candidate": "new",
+      "sha256": "c62cc3b93288890b596d9b6a79c9f64bb0e1523ee7053d3253825cc823c84dd6",
+      "bytes": 10130,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/dependency-proposals/LOCKFILE-HANDOFF.md",
+      "change_since_130_test_candidate": "new",
+      "sha256": "b46b0d94dbe26173d579619e3d05662d32e46f00bed581869a338c24c3de92b9",
+      "bytes": 1860,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/dependency-proposals/SIGNER-OPTIONS.md",
+      "change_since_130_test_candidate": "modified",
+      "sha256": "6ad7c2e455fec45ca6cdbb2834b6af263fb5adaa0cb02d7cedd2d9ee37fe4de3",
+      "bytes": 3709,
+      "parent_sha256": "16df4b63e3bd2f7fb661af1336360b38c66ecddd93c94ee2b925a61932caed3c"
+    },
+    {
+      "path": "docs/dependency-proposals/lock-resolution-attempt-20261127.json",
+      "change_since_130_test_candidate": "new",
+      "sha256": "6a4f9f9e334f2e5e8d70910f85838393042764111eec8bb925ff0b2e1ebafedd",
+      "bytes": 912,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/independent-tooling-review-20261127.json",
+      "change_since_130_test_candidate": "new",
+      "sha256": "004839972b431d2e6602b1289c54f0aafee65a76d17e94f385c5fc0365205f7f",
+      "bytes": 1845,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/tier-custody-protected-inputs.json",
+      "change_since_130_test_candidate": "new",
+      "sha256": "51942af9b274776a18ba34972517f78966cf82c9d6cc3bc1ac7184b7aafbb63a",
+      "bytes": 979,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/tier-custody-secret-scan.json",
+      "change_since_130_test_candidate": "new",
+      "sha256": "e541b9f7148c394929daf71c94b037a29a9241f123cead77ab1e111340de4ce7",
+      "bytes": 448,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/tier-custody-tests.json",
+      "change_since_130_test_candidate": "new",
+      "sha256": "ec132d2b7190934b59ccd45864b9e5cb3cba3ebe7cfd1ffb881592f09f94b405",
+      "bytes": 1164,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/tier-custody-tests.stderr.txt",
+      "change_since_130_test_candidate": "new",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/tier-custody-tests.tap",
+      "change_since_130_test_candidate": "new",
+      "sha256": "d75d499bb3e41e67ef8813464e3ffd78239d7bd820fae829eb44bc7db2fdf98f",
+      "bytes": 27722,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/tier-custody-from-130-tests.patch",
+      "change_since_130_test_candidate": "new",
+      "sha256": "b6fff7b292305baaa088e4fb4c3a942832563b29bc2733100cec828833f2f2ae",
+      "bytes": 76529,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/create-testnet-account.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "9abddec6588b91039dd8f542c32f690d9dfc87efdb0d2f60e5bd436eb5310b5e",
+      "bytes": 1096,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/keystore-wallet.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "afdc88202d987061c34739bd031f38e51e268e0a0cf1d8a3c5d9fb95ad5106da",
+      "bytes": 3446,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/keystore.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "d29b1fcdfe71d670e83d38d127e77f85ac432a8cfa1c190cf5484d19f69fe95b",
+      "bytes": 3986,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/propose-signer-lock.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "52f5fd29205375f12d39986d687106fd1a90351076bd778dcc61e6c5071fdf88",
+      "bytes": 4532,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/readiness.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "acabadbade3f200cb1d84d6dd5fd27ae75db945869cefceb094bb57e41682092",
+      "bytes": 2982,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/setup.mjs",
+      "change_since_130_test_candidate": "modified",
+      "sha256": "3375845a2971d709ee1de5feb36f7f30c4542bd9d95952a765f2fb1a95287330",
+      "bytes": 11107,
+      "parent_sha256": "63510559d985a133ce33911ccc7f23a8cb7fa858fd332807885fd0ae939a56e8"
+    },
+    {
+      "path": "tools/review/tier-host.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "c624c48968e492626c75f896331706d530620f7201ac544ee642d4a53080617a",
+      "bytes": 1877,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "222e6abcb13faff44fadffe250b84f315c9418bceb54dad56528f35cde444c82",
+      "bytes": 13331,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tty-secret.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "725c69c93d78e1e050278b9f53faaf7a0472e2fdc9edd131c7081928d10113b6",
+      "bytes": 1265,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/tier-custody.test.mjs",
+      "change_since_130_test_candidate": "new",
+      "sha256": "ad22b709bd85c224ab7cecbc0f585f1c377db74d84b73a96f960b247da6634de",
+      "bytes": 16545,
+      "parent_sha256": null
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-11-27T07:39:16.001060+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "kind": "author_run_offline_mock_tier_custody_tests",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs",
+      "tools/test/tier-custody.test.mjs"
+    ],
+    "passed": 156,
+    "failed": 0,
+    "skipped": 0,
+    "previous_tests": 130,
+    "added_tests": 26,
+    "tap_sha256": "d75d499bb3e41e67ef8813464e3ffd78239d7bd820fae829eb44bc7db2fdf98f",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "real_signatures": false,
+    "viem_loaded": false,
+    "real_public_rpc": false,
+    "library_install": false,
+    "dedicated_account_creation": false,
+    "crypto_test_keys": "random throwaway keys only; in-memory and encrypted OS temp fixtures, never repo plaintext",
+    "contract_suite_rerun": false,
+    "fork_rerun": false,
+    "independent_review_of_new_code": "pending",
+    "results": null
+  },
+  "protected_inputs": {
+    "recorded_at": "2026-11-27T07:39:16.001060+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "byte_identical_to_committed_blobs": true,
+    "sha256": {
+      "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+      "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+      "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+      "contracts/test/ExactTransfer.t.sol": "05b934df01ebcba1b1a6048cb6e00dce59ac543446826ffd44e0022f8836de1a",
+      "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "tools/toolchain/package.json": "c00655b395139ec7d451766b7baf6aeb3813b4df89cb60d8846b66b8efb1ccfa",
+      "tools/toolchain/package-lock.json": "66112b7d8186e601aec37dbe73879b805c51070b20a51f4090e99181b17a4b78"
+    },
+    "staged_changes": [],
+    "results": null
+  },
+  "scope": {
+    "status": "PROPOSED_owner_approval_pending",
+    "Tier1": {
+      "vaults": 30,
+      "transactions": 196,
+      "funding_units": "3000000"
+    },
+    "Tier2": {
+      "vaults": 2,
+      "transactions": 19,
+      "funding_units": "200000",
+      "waiting_approval_required": true
+    }
+  },
+  "blockers": [
+    "Independent review of F-023/F-024/F-026 candidate",
+    "Full viem 2.58.6 lockfile and lifecycle review; scratch npm metadata resolution failed ENOTFOUND",
+    "Separate owner install/signing/public-execution and reduced-scope approvals",
+    "Real viem signing/recovery and no-ws module graph not tested",
+    "Real legacy transaction response shapes not collected"
+  ],
+  "no_actions": [
+    "No real public RPC, signing, broadcast, deployment, transfer, faucet",
+    "No dedicated account creation or keystore generator/host execution",
+    "No package install, stage, commit, push or publication",
+    "No private private project access; AUD 0 additional spending"
+  ],
+  "note": "Delta normalizes line endings for readable review. Inventory hashes exact bytes; self excluded. Original 130-test manifest remains historical and unchanged.",
+  "results": null
+}

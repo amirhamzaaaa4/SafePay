@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-11-26T09:20:58.325Z",
+  "tests": 28,
+  "passed": 28,
+  "failed": 0,
+  "mock_transport_only": true,
+  "real_signing": false,
+  "public_network_used": false,
+  "independent_G2_G3_review": "pending",
+  "source_sha256": {
+    "runner/journal.mjs": "189d6df57a513bdb91670041bedbbe1a21385ee2c294354ac073e697a4b9e9ae",
+    "runner/scoring.mjs": "23b4d78773153e0e6c45171bfb8bfc46a4f4dd9c16520d132ae0442b30112b5c",
+    "runner/test/journal.test.mjs": "6bcf5f3849f75063274028f0d2f2898d5dc642c32a10f225e394a7d4a8a864c6",
+    "runner/test/scoring.test.mjs": "d77a477896274ac62ae4c7a1900ba6de8d2b1c85bc4797b3da639ed6aa026649"
+  }
+}

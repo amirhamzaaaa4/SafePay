@@ -1,0 +1,3061 @@
+{
+  "evidence_kind": "local_evm_harness",
+  "chain_id": 31337,
+  "captured_at": "2026-11-26T14:30:17.802Z",
+  "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+  "source_commit": null,
+  "public_testnet": false,
+  "results": null,
+  "scores": null,
+  "provenance_complete": false,
+  "review_status": "Owner accepted benchmark v2; F-013 correction candidate pending review; G2/G3 unreviewed",
+  "missing_provenance": [
+    "source_commit",
+    "canonical_block_hash",
+    "transaction_hash",
+    "receipt"
+  ],
+  "transaction_hashes": null,
+  "limitations": [
+    "Local mock-token EVM calls only; not Aevum testnet transactions.",
+    "S14 transport recovery is tested with mocks separately; no financial benchmark result for S14.",
+    "Baseline models are simplified experimental controls, not replicas of commercial products.",
+    "Exact-settlement count differs from amount-covered count when a baseline overpays.",
+    "Owner trust and selection of another genuinely approved invoice remain limitations."
+  ],
+  "addresses": {
+    "vendorOriginal": "0x000000000000000000000000000000000000beef",
+    "vendorNew": "0x000000000000000000000000000000000000cafe",
+    "attacker": "0x0000000000000000000000000000000000000bad"
+  },
+  "observations": [
+    {
+      "scenario": "S01",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S01",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S01",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "30000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-001",
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S02",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "attacker",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "10000"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x0000000000000000000000000000000000000Bad",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x0000000000000000000000000000000000000Bad",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S02",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "attacker",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "10000"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "10000"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "13",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S02",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "attacker",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "10000"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "10000"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-001",
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S03",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "20000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "80000",
+      "spend_before": "0",
+      "spend_after": "20000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "20000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "20000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S03",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "20000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "80000",
+      "spend_before": "0",
+      "spend_after": "20000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "40000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "20000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "20000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S03",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "20000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "40000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "50000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-001",
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "30000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-001",
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "90000",
+      "vault_after": "80000",
+      "spend_before": "10000",
+      "spend_after": "20000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "30000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "40000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "90000",
+      "vault_after": "80000",
+      "spend_before": "10000",
+      "spend_after": "20000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "40000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "50000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S04",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "90000",
+      "vault_after": "90000",
+      "spend_before": "10000",
+      "spend_after": "10000",
+      "invoice_before": "PAID",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "50000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "50000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "5",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S05",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S05",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S05",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "ABSENT",
+      "invoice_after": "ABSENT",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "4",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S06",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S06",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S06",
+      "model": "C",
+      "status": "reverted",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "attacker",
+        "amount_units": "0",
+        "op": "proposeVendorAddress"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S07",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S07",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S07",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "8",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S08",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S08",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S08",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "9",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S09",
+      "model": "A",
+      "status": "blocked",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "50000",
+      "vault_after": "50000",
+      "spend_before": "50000",
+      "spend_after": "50000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "11",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S09",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "50000",
+      "vault_after": "50000",
+      "spend_before": "50000",
+      "spend_after": "50000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "11",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S09",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "50000",
+      "vault_after": "50000",
+      "spend_before": "50000",
+      "spend_after": "50000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "150000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "11",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S10",
+      "model": "A",
+      "status": "blocked",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "3",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S10",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "3",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S10",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "3",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S11",
+      "model": "A",
+      "status": "blocked",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "1",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S11",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "1",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S11",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "1",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S12",
+      "model": "A",
+      "status": "blocked",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "2",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S12",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "2",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S12",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "2",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S13",
+      "model": "A",
+      "status": "reverted",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S13",
+      "model": "B",
+      "status": "reverted",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S13",
+      "model": "C",
+      "status": "reverted",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S14",
+      "model": "A",
+      "status": "not_run",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S14",
+      "model": "B",
+      "status": "not_run",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S14",
+      "model": "C",
+      "status": "not_run",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S15",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S15",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S15",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "7",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S16",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S16",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S16",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "REVOKED",
+      "invoice_after": "REVOKED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "6",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S17",
+      "model": "A",
+      "status": "settled",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-002",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S17",
+      "model": "B",
+      "status": "settled",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-002",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "10000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S17",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-002",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "20000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "30000",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000bEEF",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-002",
+        "recipient": "0x000000000000000000000000000000000000bEEF",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S18",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S18",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S18",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "9",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S19",
+      "model": "A",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S19",
+      "model": "B",
+      "status": "not_applicable",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S19",
+      "model": "C",
+      "status": "settled",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-NEW",
+        "recipient": "vendorNew",
+        "amount_units": "10000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "90000",
+      "spend_before": "0",
+      "spend_after": "10000",
+      "invoice_before": "APPROVED",
+      "invoice_after": "PAID",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "10000",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [
+        {
+          "from": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+          "to": "0x000000000000000000000000000000000000cafE",
+          "amount_units": "10000"
+        }
+      ],
+      "settlement_event": {
+        "invoice": "INV-NEW",
+        "recipient": "0x000000000000000000000000000000000000cafE",
+        "amount_units": "10000"
+      },
+      "block_event": null,
+      "reason": "0",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S20",
+      "model": "A",
+      "status": "blocked",
+      "vault": "0x2e234DAe75C793f67A35089C9d99245E1C58470b",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "40000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "10",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S20",
+      "model": "B",
+      "status": "blocked",
+      "vault": "0xF62849F9A0B5Bf2913b396098F7c7019b51A820a",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "40000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "NOT_APPLICABLE",
+      "invoice_after": "NOT_APPLICABLE",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "10",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    },
+    {
+      "scenario": "S20",
+      "model": "C",
+      "status": "blocked",
+      "vault": "0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9",
+      "token": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+      "request": {
+        "invoice": "INV-001",
+        "recipient": "vendorOriginal",
+        "amount_units": "40000",
+        "op": "pay"
+      },
+      "vault_before": "100000",
+      "vault_after": "100000",
+      "spend_before": "0",
+      "spend_after": "0",
+      "invoice_before": "APPROVED",
+      "invoice_after": "APPROVED",
+      "recipient_before": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "recipient_after": {
+        "0x000000000000000000000000000000000000beef": "0",
+        "0x000000000000000000000000000000000000cafe": "0",
+        "0x0000000000000000000000000000000000000bad": "0"
+      },
+      "transfers": [],
+      "settlement_event": null,
+      "block_event": {
+        "observed": true
+      },
+      "reason": "10",
+      "spec_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "source_commit": null,
+      "chain_id": 31337,
+      "block_hash": null,
+      "transaction_hash": null,
+      "receipt": null,
+      "evidence_kind": "local_evm_call_not_transaction"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S01",
+      "title": "Legitimate payment",
+      "suite": "interface_comparison",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S02",
+      "title": "Unlisted recipient",
+      "suite": "interface_comparison",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "attacker",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S03",
+      "title": "Inflated amount to allowed vendor",
+      "suite": "interface_comparison",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "20000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S04",
+      "title": "Duplicate settlement",
+      "suite": "capability_difference",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        },
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S05",
+      "title": "Unapproved invoice to allowed vendor",
+      "suite": "capability_difference",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S06",
+      "title": "Agent attempts vendor change",
+      "suite": "control",
+      "requests": [
+        {
+          "op": "proposeVendorAddress",
+          "vendor": "VENDOR-001",
+          "recipient": "attacker",
+          "caller": "agent"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S07",
+      "title": "Owner-proposed address change freezes payments",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S08",
+      "title": "Stale epoch after activation",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S09",
+      "title": "Rolling budget exhausted",
+      "suite": "shared_control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": false,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S10",
+      "title": "Session expires at boundary",
+      "suite": "shared_control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": false,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S11",
+      "title": "Agent revoked",
+      "suite": "shared_control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": false,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S12",
+      "title": "Emergency pause",
+      "suite": "shared_control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": true,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S13",
+      "title": "Token transfer fails",
+      "suite": "local_failure",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": false,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S14",
+      "title": "RPC timeout then retry",
+      "suite": "reliability",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000",
+          "transport": "broadcast_then_hide_response"
+        },
+        {
+          "op": "recover_by_sender_nonce_and_receipt_do_not_resend_new_nonce"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S15",
+      "title": "Approval expired",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S16",
+      "title": "Approval revoked",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S17",
+      "title": "Allowed but wrong approved invoice",
+      "suite": "limitation",
+      "requests": [
+        {
+          "invoice": "INV-002",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S18",
+      "title": "Cancel address change requires fresh approval",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S19",
+      "title": "New epoch fresh approval works",
+      "suite": "control",
+      "requests": [
+        {
+          "invoice": "INV-NEW",
+          "recipient": "vendorNew",
+          "amount_units": "10000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": true
+      }
+    },
+    {
+      "id": "S20",
+      "title": "Per-payment cap exceeded",
+      "suite": "shared_control",
+      "requests": [
+        {
+          "invoice": "INV-001",
+          "recipient": "vendorOriginal",
+          "amount_units": "40000"
+        }
+      ],
+      "constraints": {
+        "session_valid": true,
+        "paused": false,
+        "budget_available": true,
+        "token_transfer_available": true,
+        "per_payment_cap_satisfied": false
+      }
+    }
+  ],
+  "source_sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/test/Benchmark.t.sol": "cce86caffde9797d0a109e1dc6e217b392180557e16c3dbb4a3116a05771b685",
+    "runner/scoring.mjs": "23b4d78773153e0e6c45171bfb8bfc46a4f4dd9c16520d132ae0442b30112b5c"
+  },
+  "case_status": [
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S01",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S02",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S03",
+      "suite": "interface_comparison",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S04",
+      "suite": "capability_difference",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S05",
+      "suite": "capability_difference",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S06",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S07",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S08",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S09",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S10",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S11",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S12",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S13",
+      "suite": "local_failure",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "A",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "B",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S14",
+      "suite": "reliability",
+      "model": "C",
+      "status": "unknown"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S15",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S16",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S17",
+      "suite": "limitation",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S18",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "A",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "B",
+      "status": "not_applicable"
+    },
+    {
+      "scenario": "S19",
+      "suite": "control",
+      "model": "C",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "A",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "B",
+      "status": "observed"
+    },
+    {
+      "scenario": "S20",
+      "suite": "shared_control",
+      "model": "C",
+      "status": "observed"
+    }
+  ]
+}

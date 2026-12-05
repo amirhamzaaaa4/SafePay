@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-12-03T02:22:26.437982+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs",
+    "tools/test/public-tooling.test.mjs",
+    "tools/test/tooling-review-fixes.test.mjs",
+    "tools/test/rpc-probe.test.mjs",
+    "tools/test/tier-custody.test.mjs",
+    "tools/test/resilience.test.mjs",
+    "tools/test/split-next.test.mjs",
+    "tools/test/viem-approved-integration.test.mjs",
+    "tools/test/urgent-tier.test.mjs"
+  ],
+  "exit_code": 0,
+  "tests": 253,
+  "pass": 252,
+  "fail": 0,
+  "skipped": 1,
+  "tap_sha256": "2d91095ba4c15ae242c4e662071e46d4945fdedfd0ba278821cb03b1a4d79a0d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "signing_test": "disabled; current owner instruction prohibits signing",
+  "rpc": "mocked only",
+  "public_execution": false,
+  "results": null
+}

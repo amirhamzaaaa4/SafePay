@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SafePay — Attack Replay</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="SafePay home">SafePay</a><nav class="topnav" aria-label="Sections"><a href="#try">Try an attack</a><a href="#results">Results</a><a href="#limits">Limits</a><a href="#evidence">Evidence</a></nav><span class="pill">NO WALLET NEEDED</span></header>
+  <main>
+    <section class="stage" aria-labelledby="stage-title">
+      <div class="stage-copy">
+        <p class="kicker">Aevum testnet 44005 · scripted agent · test tokens</p>
+        <h1 id="stage-title">The agent can ask.<span>You decide who gets paid.</span></h1>
+        <p class="lead">SafePay is a payment vault for AI agents. The agent names an invoice you approved. The contract fixes the recipient, the amount and one payment.</p>
+        <p class="actions"><a class="cta" href="#try">Try an attack</a><a class="cta ghost" href="#evidence">Check the evidence</a></p>
+        <p><span class="pill">OWNER + AI-ASSISTED REVIEW</span></p>
+      </div>
+      <div id="try" class="vault">
+        <div class="dial" aria-hidden="true"></div>
+        <p class="vault-who"><strong>Tap an attack to replay it</strong>A recorded testnet result. Nothing is sent and no wallet is needed.</p>
+        <div id="story-chips" class="chips" role="group" aria-label="Choose an attack"></div>
+        <div id="story-chat" class="chat" aria-live="polite"><p>Loading recorded evidence…</p></div>
+        <p class="vault-next"><a href="#story">Compare all three designs ↓</a></p>
+        <p class="vault-note">The messages illustrate the attack; the scripted agent did not read them. Outcomes come from recorded testnet transactions.</p>
+      </div>
+    </section>
+    <p id="story-status" class="story-status" role="status"></p>
+    <section id="story" class="block" aria-labelledby="story-title"><h2 id="story-title">Same attack. <span>Three outcomes.</span></h2><div id="story-cards" class="verdicts" aria-live="polite"></div><p class="vault-next"><a href="#try">↑ Try another attack</a></p></section>
+    <section id="results" class="block" aria-labelledby="results-title"><h2 id="results-title">More of what we tried. <span>Including what it can’t stop.</span></h2><div id="story-table" class="story-table"></div><p class="footnote">Amounts in test tUSD8. * The block of the second payment comes from a separate rerun at a later commit. The original S04/C attempt is unverified and stays on record.</p></section>
+    <section id="limits" class="foot-grid"><article class="info-card"><div class="eyebrow">THE SECURITY BOUNDARY</div><h3>Execution is not authority.</h3><p>The owner approves the exact recipient, amount and vendor epoch. The agent calls <code>pay(invoiceId)</code>. The contract independently enforces the approved obligation.</p></article><article class="info-card"><div class="eyebrow">WHAT THIS DOES NOT PROVE</div><h3>Keep the limits visible.</h3><p>A trusted owner can approve fraud. An agent can select a different genuinely approved invoice. S17 off-task payment was not blocked by any model. In S11, S12 and S20 all three models blocked; those are shared controls. The agent is scripted, not a live LLM. Testnet observations do not establish production safety or prompt-injection resistance.</p></article></section>
+    <div class="notice"><span class="notice-symbol">i</span><p>Live testnet evidence and the local simulation are shown separately. The owner and AI-assisted reviewer approved these four exact evidence digests. This is not a professional audit. Incomplete suites retain no financial total. <strong>No wallet connection or financial action occurs here.</strong></p></div>
+    <details id="evidence" class="drawer"><summary>Evidence: four testnet campaigns, hashes and transactions</summary>
+    <section aria-labelledby="public-title"><div class="section-head"><div><div class="eyebrow">01 / PUBLIC AEVUM EVIDENCE</div><h2 id="public-title">Inspect each testnet campaign separately.</h2></div><span class="pill amber" id="public-status">Digest approvals recorded</span></div><p class="caption">Recorded chain 44005 snapshots only. No wallet connection, signing or public RPC in judge mode. Only local snapshot files are read.</p><p class="caption">Tier0, Tier1A, Tier1B and the S04/C follow-up have separate snapshots and source commits. The original S04/C remains unverified.</p><div id="public-rows"></div><pre id="public-results">Separate approved campaign/suite figures; no pooled total.</pre></section>
+    </details>
+    <details class="drawer"><summary>Local mock replay (illustration only)</summary>
+    <section aria-labelledby="comparison-title"><div class="section-head"><div><div class="eyebrow">02 / LOCAL MOCK COMPARISON</div><h2 id="comparison-title">Same requests. Different authority.</h2></div><p>Three interface-comparison scenarios<br><span class="muted">Unauthorised loss · mock tUSD8 units</span></p></div><div class="model-grid" id="model-cards" aria-live="polite"><p>Loading verified local evidence…</p></div><p class="caption">Local mock illustration only; no validated figures. S02/S03 compare financial-authority interfaces, not an injection defence. S04/S05 are structural capability differences. The baselines are simplified controls, not replicas of commercial wallets.</p></section>
+    <section class="replay-section" aria-labelledby="replay-title"><div class="section-head"><div><div class="eyebrow">03 / LOCAL CALL REPLAY</div><h2 id="replay-title">Follow the financial effect.</h2></div><button class="button" id="play" disabled>Play recorded replay <span aria-hidden="true">→</span></button></div>
+      <div class="replay-layout"><aside class="scenario-panel"><div class="panel-label">SYNTHETIC INBOX & CONTROLS</div><div id="scenarios" class="scenario-list" aria-label="Choose a scenario"></div></aside><div class="detail-panel"><div class="detail-heading"><div><span class="pill" id="suite-label"></span><h3 id="scenario-title">Loading…</h3></div><span class="recorded-tag">RECORDED CALLS</span></div><div id="request" class="request-box"></div><div id="outcomes" class="outcome-grid"></div><div class="timeline-heading">Execution evidence <span id="call-count"></span></div><div id="timeline" aria-live="polite"></div><details><summary>Inspect raw local evidence</summary><pre id="raw-evidence"></pre></details></div></div>
+    </section>
+    </details>
+    <footer><div><strong>SafePay</strong><span>Invoice-bound payment authority</span></div><div class="footer-evidence"><a href="/data/local-replay.json" download>Download local evidence ↗</a><span id="provenance">Loading provenance…</span></div></footer>
+  </main><script type="module" src="/app.mjs"></script><script type="module" src="/public-replay.mjs"></script>
+</body></html>

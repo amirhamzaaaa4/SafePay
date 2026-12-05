@@ -1,0 +1,62 @@
+{
+  "version": "5.1.0",
+  "commit": "69c8def5f222ff96f2b5beff05dfba996368aa79",
+  "files": [
+    {
+      "path": "contracts/access/Ownable2Step.sol",
+      "git_blob_sha": "3a0747ce7cd58d3848fb178ed68333409fcd2b47"
+    },
+    {
+      "path": "contracts/utils/ReentrancyGuard.sol",
+      "git_blob_sha": "a95fb512f31d44755a811ad66f8e2de4b602266e"
+    },
+    {
+      "path": "contracts/utils/Pausable.sol",
+      "git_blob_sha": "312f1cb90fe763f222b93c564308f466bf9ef51e"
+    },
+    {
+      "path": "contracts/token/ERC20/utils/SafeERC20.sol",
+      "git_blob_sha": "eb2f903fbed8ee48f9337522be06fb8645839ca3"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "b2fee8f211650092ffdcbd519ef3ffbc1c258b8f"
+    },
+    {
+      "path": "contracts/access/Ownable.sol",
+      "git_blob_sha": "bd96f6661dcbf7b2d4948823ac0e7bfb4ba31fb1"
+    },
+    {
+      "path": "contracts/utils/Context.sol",
+      "git_blob_sha": "4e535fe03c243f864568b8f4430c17c25dbadb47"
+    },
+    {
+      "path": "contracts/token/ERC20/IERC20.sol",
+      "git_blob_sha": "7d1019563f5af1dfe72a771bc4d5fac1ffc8afd9"
+    },
+    {
+      "path": "contracts/interfaces/IERC1363.sol",
+      "git_blob_sha": "02de22859973a398a699ba415a57054c659ec78a"
+    },
+    {
+      "path": "contracts/utils/Address.sol",
+      "git_blob_sha": "a1c8af296ce30bcc91fea345e8f5947fcfe445a8"
+    },
+    {
+      "path": "contracts/interfaces/IERC20.sol",
+      "git_blob_sha": "21d5a41327566dac52adc0037d35d9177241eca4"
+    },
+    {
+      "path": "contracts/interfaces/IERC165.sol",
+      "git_blob_sha": "944dd0d59127e60f7b55fd8dacde9ea64f43b245"
+    },
+    {
+      "path": "contracts/utils/Errors.sol",
+      "git_blob_sha": "442fc18920f87e8d8923e8e86c4b3de6b529d01c"
+    },
+    {
+      "path": "contracts/utils/introspection/IERC165.sol",
+      "git_blob_sha": "719ec358659d3bb92f2c6de3ca77ed7aad249d90"
+    }
+  ]
+}

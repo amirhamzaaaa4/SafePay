@@ -1,0 +1,22 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "tools/test/final-presentation.test.mjs",
+    "tools/test/fixture-presentation.test.mjs",
+    "tools/test/split-next.test.mjs"
+  ],
+  "exitCode": 0,
+  "summary": [
+    "# tests 74",
+    "# pass 74",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0"
+  ],
+  "tapSHA256": "f460ff69a26c5b2d8d1813f9fcce9e846c1eafb0cca78dbfef0006dfcd40cae7",
+  "stderrBytes": 0,
+  "scope": "Local saved receipts, fake DOM, mocked clients/builders and node syntax checks. No native compiler, public RPC, browser, signing or keystore access."
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "read_only_module_resolution_no_signing",
+  "trace": [
+    {
+      "entry": "viem/accounts",
+      "status": "loaded"
+    },
+    {
+      "entry": "viem/utils",
+      "status": "loaded"
+    }
+  ]
+}

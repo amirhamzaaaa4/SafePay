@@ -1,0 +1,348 @@
+{
+  "recorded_at": "2026-11-27T12:52:01.969321+00:00",
+  "committed_baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "parent_source_snapshot": "docs/review-baseline/resilience-parent-156.json",
+  "parent_snapshot_sha256": "de75e037e147a1e2a604321e56f11b7eaab9f0d8cf1b539bcada6d96b733b537",
+  "parent_review": "Owner reports conditional design acceptance, 156 independent passes, TAP prefix a206997b; raw independent TAP not supplied",
+  "files": [
+    {
+      "path": "docs/OWNER-RUNBOOK.md",
+      "sha256": "ff67915a9e7049f749d97a1baaaa160a3fde5ba62d98ddad370edb37c2a09b04",
+      "bytes": 9039,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/RESILIENCE-REVIEW.md",
+      "sha256": "2b38418a9b721724c68942aa7279c268d0c0de287d33b8c9933e6af87926301b",
+      "bytes": 9598,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/independent-review-156-owner-report.json",
+      "sha256": "8eab15bad1fc6cd14ef760302d2eeff43d3a6a81e775b58c5b9522c16bc7b5c9",
+      "bytes": 580,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-protected-inputs.json",
+      "sha256": "04acab5d5e00f70108cbf2ab2cb48a9f468e47e76e5c08cbd59277d2f266ecab",
+      "bytes": 1080,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-secret-scan.json",
+      "sha256": "33bc40daa85c4942918ba4cd87c408103b47393cf9b58cd128c5c79eadf86b60",
+      "bytes": 448,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-tests.json",
+      "sha256": "b9107ca3b31ccc76dff1a1866e38636c24d2e97bf98a34d8ebb0986338974e96",
+      "bytes": 1211,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-tests.tap",
+      "sha256": "e418dd8e06fa027bc1f55cc6f617efea8a9c14c575d51224ec5cf6c06e0809d7",
+      "bytes": 31982,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-approved-integration.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-approved-integration.tap",
+      "sha256": "d8a283814f06c16ec5d410e7869c50e8eb6ca8e6e1476020936ba551415456ee",
+      "bytes": 979,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-import-compatibility.json",
+      "sha256": "1fa6417715c2724b312b43dfbe04453b03769b3e0f09b0ae77fcee3256e08761",
+      "bytes": 1161,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-import-trace.json",
+      "sha256": "e3766c7d27cc8f291c7016e2f6d571a57c4a0176b0d7a1bfd23232f97a372934",
+      "bytes": 209,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-install-owner-confirmed.json",
+      "sha256": "1e69aba1e9a53ad10bc125e47f194b987e97706a1c432a137621ec34ab1b9826",
+      "bytes": 2970,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-real-sign-recover.json",
+      "sha256": "f21b028aa06df24fae4189351ab691689025630a436fe8d51096f255bf762290",
+      "bytes": 367,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-real-sign-recover.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/viem-real-sign-recover.tap",
+      "sha256": "582e23e21bfb2ccfa682e05250b70ed49be1a6b55049420a4075816f9710e15a",
+      "bytes": 324,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/resilience-from-156-tests.patch",
+      "sha256": "95fe00e9455a1f582c7cd42b0a53c47eb8fe6798734ffa9f492e61a684cfe74e",
+      "bytes": 103529,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "runner/journal.mjs",
+      "sha256": "be9999dd5c9804762150420dfeaa9cf08c84ebe6c007981059b8dcdc3ef7c157",
+      "bytes": 10973,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "dfd2251a25cf553da831348576ecff102025c66ee23cfaebd247f5590d0e9414"
+    },
+    {
+      "path": "runner/public/adapter.mjs",
+      "sha256": "1ccfd37e6c4ca623a0a437b1985d12399144b7fa5a9b1e3ebf95bca159cc45a1",
+      "bytes": 9128,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "a45f6c0a907b3b560419b1f897e2889ce98ab00c30b5ca01fb91f0e6a16e5453"
+    },
+    {
+      "path": "tools/review/core.mjs",
+      "sha256": "a09cf5cffaa7ad9e2d56a5d542d4ae8fcb13d6ee5fa057457a9e9ab173173081",
+      "bytes": 9006,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "9e4a3bc7a80e8f28c900d83ec593d2250a3489d0fc68f78c349da780d3fab8d2"
+    },
+    {
+      "path": "tools/review/gas-ledger.mjs",
+      "sha256": "ecd3e6499549116e43eab38c2a4783ceb6f3b27c79f3d671212addecbcace873",
+      "bytes": 3380,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "d087b48dd2f85b2630da6d65d64260cb4aeb965ba35a3b360071d3fa4844b9f2"
+    },
+    {
+      "path": "tools/review/keystore-wallet.mjs",
+      "sha256": "3f99f7056741f8e1c08a7372860ea2d5008171e3497dc93672dd5c056a6318c2",
+      "bytes": 2854,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "afdc88202d987061c34739bd031f38e51e268e0a0cf1d8a3c5d9fb95ad5106da"
+    },
+    {
+      "path": "tools/review/setup.mjs",
+      "sha256": "ab3371f3d492bebd67ca18311d4e933d3c313ff2d5feca76cd1a12152e795482",
+      "bytes": 11293,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "3375845a2971d709ee1de5feb36f7f30c4542bd9d95952a765f2fb1a95287330"
+    },
+    {
+      "path": "tools/review/tier-gas.mjs",
+      "sha256": "a277f3d5fad8cbadfef1539161769a1b4674ba28f73d5b33f50638f200da1df8",
+      "bytes": 1400,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier-host.mjs",
+      "sha256": "46256bc6fec02bbca3da32d6126e199a365a2b90ed9542d32c209fa86bfcbffd",
+      "bytes": 1947,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "c624c48968e492626c75f896331706d530620f7201ac544ee642d4a53080617a"
+    },
+    {
+      "path": "tools/review/tier-reconcile.mjs",
+      "sha256": "5dfb4fd9d13cc99ecfedcaa79e1795d46dac3c9b011ee6807f0d33e57f449ae6",
+      "bytes": 3436,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier-state.mjs",
+      "sha256": "c448cc20fde96c68c9c92fbd3567c5c4bac6eed6d077baa72a28b23cd822aefb",
+      "bytes": 2388,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier.mjs",
+      "sha256": "48c32d0e62f28a2972fc80a0f27ac34fe6fb0fed893eb011dcc7e4c97fd8eb01",
+      "bytes": 19740,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "222e6abcb13faff44fadffe250b84f315c9418bceb54dad56528f35cde444c82"
+    },
+    {
+      "path": "tools/review/viem-utilities.mjs",
+      "sha256": "dddf64ef89a393cd8f4caf44cee274cdc523f4a2d4a1c583b3711abfbe5acc1f",
+      "bytes": 2313,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/resilience.test.mjs",
+      "sha256": "845fd5d5aa9b047b0a0ef5928c01f1f3271b2f95e36ad3bf83c35818dcbce237",
+      "bytes": 13689,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/tier-custody.test.mjs",
+      "sha256": "f393255a7f2a572586e879cb2412a1c10defb86dd6c4b4d87143eb7ec9c85d24",
+      "bytes": 16624,
+      "change": "modified_since_156_candidate",
+      "parent_sha256": "ad22b709bd85c224ab7cecbc0f585f1c377db74d84b73a96f960b247da6634de"
+    },
+    {
+      "path": "tools/test/viem-approved-integration.test.mjs",
+      "sha256": "4859cdf28de5e7917a60db407652c0ef51c6c96b10092e140635c78bd4b724c8",
+      "bytes": 2787,
+      "change": "new_or_followup_evidence",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-initial-tests.tap",
+      "sha256": "09e1b18b98608c37e14b1f21ff98ecc823c7859347b405712460f38cd241ba45",
+      "bytes": 9366,
+      "change": "historical_focused_test_run_45_passes_not_current_177_suite",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/resilience-initial-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "historical_focused_test_run_45_passes_not_current_177_suite",
+      "parent_sha256": null
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-11-27T12:49:18.223054+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs",
+      "tools/test/tier-custody.test.mjs",
+      "tools/test/resilience.test.mjs",
+      "tools/test/viem-approved-integration.test.mjs"
+    ],
+    "passed": 177,
+    "failed": 0,
+    "skipped": 0,
+    "preceding_tests": 156,
+    "new_mock_resilience_tests": 20,
+    "new_real_offline_integration_tests": 1,
+    "tap_sha256": "e418dd8e06fa027bc1f55cc6f617efea8a9c14c575d51224ec5cf6c06e0809d7",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public_rpc_calls": 0,
+    "broadcasts": 0,
+    "real_offline_throwaway_signing": true,
+    "funded_account_signing": false,
+    "installed_library_by_owner": "viem@2.58.6",
+    "library_installs_by_this_agent": 0,
+    "fork_rerun": false,
+    "full_contract_suite_rerun": false,
+    "independent_review_of_new_changes": "pending",
+    "results": null
+  },
+  "protected_inputs": {
+    "recorded_at": "2026-11-27T12:49:18.223054+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "contract_and_spec_bytes_match_committed_blobs": true,
+    "protected_sha256": {
+      "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+      "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+      "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+      "contracts/test/ExactTransfer.t.sol": "05b934df01ebcba1b1a6048cb6e00dce59ac543446826ffd44e0022f8836de1a",
+      "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63"
+    },
+    "owner_installed_dependency_fingerprints_not_changed_by_this_agent": {
+      "tools/toolchain/package.json": "686e68d3ced7fad6df6b82f1719573f8742ef6c4d357ed1e4fa2282c9bc3c53b",
+      "tools/toolchain/package-lock.json": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26"
+    },
+    "staged_changes": [],
+    "results": null
+  },
+  "real_offline_library_test": {
+    "kind": "offline_ephemeral_key_test",
+    "viem": "2.58.6",
+    "legacy": true,
+    "chainId": 44005,
+    "v": "88045",
+    "recoveredSenderMatches": true,
+    "forbiddenModules": [],
+    "loadedModuleCount": 262,
+    "publicRpcCalls": 0,
+    "broadcasts": 0,
+    "keyOrRawSignatureStored": false,
+    "lockSha256": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26"
+  },
+  "review_status": "uncommitted_pending_independent_review",
+  "source_changes": [
+    "runner/journal.mjs",
+    "runner/public/adapter.mjs",
+    "tools/review/core.mjs",
+    "tools/review/gas-ledger.mjs",
+    "tools/review/keystore-wallet.mjs",
+    "tools/review/setup.mjs",
+    "tools/review/tier-gas.mjs",
+    "tools/review/tier-host.mjs",
+    "tools/review/tier-reconcile.mjs",
+    "tools/review/tier-state.mjs",
+    "tools/review/tier.mjs",
+    "tools/review/viem-utilities.mjs",
+    "tools/test/resilience.test.mjs",
+    "tools/test/tier-custody.test.mjs",
+    "tools/test/viem-approved-integration.test.mjs"
+  ],
+  "owner_installation": "Actual package and lock changed by owner installation; this agent installed/edited neither. 23 metadata/version entries match; full lock SHA e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26",
+  "initial_integration_failure": "Missing viem/utils export, not a transport import failure; explicit corrected record and initial TAP retained",
+  "not_run": [
+    "Public RPC/node shape probe",
+    "Owner keystore generator/unlock/tier host",
+    "Funded-account signing, broadcast, public deployment, token transfer, faucet",
+    "Full contract suite or fork rerun",
+    "Package installation by this agent, stage, commit, push, publication"
+  ],
+  "limits": [
+    "Only offline throwaway signatures authorised and performed",
+    "Source delta normalizes line endings; inventory hashes exact bytes",
+    "Raw parent snapshot/patch stay local under approved split",
+    "Manifest self excluded to avoid recursive hash; self hash supplied separately"
+  ],
+  "results": null
+}

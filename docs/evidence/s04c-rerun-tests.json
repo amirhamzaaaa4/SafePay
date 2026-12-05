@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-04T23:16:48.066231+00:00",
+  "source_baseline": "3c5cda0d694262c76b9f9213088b3db52b135677",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "tools/test/s04c-rerun.test.mjs",
+    "tools/test/split-next.test.mjs",
+    "tools/test/resilience.test.mjs",
+    "tools/test/urgent-tier.test.mjs",
+    "tools/test/diagnostics-shared.test.mjs",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs"
+  ],
+  "exit_code": 0,
+  "tests": 187,
+  "pass": 187,
+  "fail": 0,
+  "skipped": 0,
+  "new_tests": 23,
+  "tap_sha256": "6a9fa1bd16470803f7ad35cee5efaafe0f6b7db1042edaca05eed92a01fbf9c9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "rpc": "mocked only",
+  "real_signatures": 0,
+  "keystores_accessed": 0,
+  "public_or_fork_transactions": 0,
+  "results": null
+}

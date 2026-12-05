@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: APPROVAL REQUIRED: real viem legacy sign/recover without transports
+ok 1 - APPROVAL REQUIRED: real viem legacy sign/recover without transports
+  ---
+  duration_ms: 1825.6294
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2097.0207

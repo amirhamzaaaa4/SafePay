@@ -1,0 +1,193 @@
+{
+  "recorded_at": "2026-12-03T02:24:10.856019+00:00",
+  "committed_baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "immediate_parent_snapshot": "docs/review-baseline/urgent-parent-20261203.json",
+  "immediate_parent_sha256": "3825296fbe6ff9e09ea630ef26cde490d3eb7e5f65b58d43bbafcdefd8b6cddc",
+  "files": [
+    {
+      "path": "docs/OWNER-RUNBOOK.md",
+      "sha256": "0737223a753d925920b3cd92b8a953a3b8a2d13d486f3d1cf15772bc7113272f",
+      "bytes": 18500,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "83e386a489b61c113819f4051a84c5f15d2cb2b80b81b27e3644651d434ac30e"
+    },
+    {
+      "path": "docs/URGENT-TIER-REVIEW.md",
+      "sha256": "a12ea98f69719dc9791e7061d9a028864707d04463d1cec0fb43cad4f7473fbb",
+      "bytes": 6367,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/urgent-protected-inputs.json",
+      "sha256": "658fe93a1b8a62a292467265d5a6734f9df9e18cfa540e06780ad63b1d890cdb",
+      "bytes": 1005,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/urgent-secret-scan.json",
+      "sha256": "3a5abc8af580270cf3154583127c494a9cda27f6e1c7c3574aff00853b5afabb",
+      "bytes": 438,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/urgent-tests.json",
+      "sha256": "d6d290f4deabb770d602c250ebba66bacc3d24c4fab7ad5ad65e4cffe0c8313b",
+      "bytes": 1019,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/urgent-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/urgent-tests.tap",
+      "sha256": "2d91095ba4c15ae242c4e662071e46d4945fdedfd0ba278821cb03b1a4d79a0d",
+      "bytes": 47786,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/urgent-f031-from-split.patch",
+      "sha256": "4e63a0f84ffa9aba1e9492d96f5208422889ceae7e9dd82c1e7a0eddf7be3097",
+      "bytes": 23661,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/urgent-tier-from-split.patch",
+      "sha256": "b4872f3976e53848250480bdb26bbe2315ca3b949a222ec10168ef51ec68068e",
+      "bytes": 61075,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/generate-tier-plans.mjs",
+      "sha256": "87e015b9536f522bec509f974d84779ec668c1d04f8dd712294d2d72d2d7fcaf",
+      "bytes": 2985,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "fe591b35ac529aaf89d62abc177066aac80094cbe1f8c65831ca7725d0694b2f"
+    },
+    {
+      "path": "tools/review/run-tier.mjs",
+      "sha256": "a5ad02aecfbaf1d1ce7f0f8385edb5a128ceab02bd4d59b97b01a36dd879e970",
+      "bytes": 3437,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/tier-host.mjs",
+      "sha256": "dfa07cef17719511de2103f71cd3f7d11be98fa4812ee7aa07c613d098d2a300",
+      "bytes": 2698,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "46256bc6fec02bbca3da32d6126e199a365a2b90ed9542d32c209fa86bfcbffd"
+    },
+    {
+      "path": "tools/review/tier-reconcile.mjs",
+      "sha256": "9232460b9d46f9f4d26085a74d0e013cd54053c0c2bb6f78c2daa6ea2dbc93df",
+      "bytes": 5100,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "05520cd749db0db2730f6c74675c41af90aba1a4b303253cb9f97abd7c8380c5"
+    },
+    {
+      "path": "tools/review/tier.mjs",
+      "sha256": "0f05c2a8a1c601a7e8c0853cb2bfd0d9e404b07b681546e64eb014fe6a56a3e6",
+      "bytes": 20937,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "2ba40e37dbadb64475e0cb95f037db2674f74b9b971e8213b5083caf25d5a8d7"
+    },
+    {
+      "path": "tools/review/unbroadcast-proof.mjs",
+      "sha256": "4abe05407e05bea2b9e1d37d0faefb9d9afa3f602dc110758e28f7c95d97c1e9",
+      "bytes": 4373,
+      "change": "modified_since_split_candidate",
+      "parent_sha256": "c1a0a0559ba0c790a36db8f100405af168985be864cb93d0ad2e27e2ba8b5221"
+    },
+    {
+      "path": "tools/test/urgent-tier.test.mjs",
+      "sha256": "6750899e4c85ccc1836d775faf858c4d6d71ee576153fc0d709187a5b7bd3203",
+      "bytes": 16570,
+      "change": "new",
+      "parent_sha256": null
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-12-03T02:22:26.437982+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs",
+      "tools/test/tier-custody.test.mjs",
+      "tools/test/resilience.test.mjs",
+      "tools/test/split-next.test.mjs",
+      "tools/test/viem-approved-integration.test.mjs",
+      "tools/test/urgent-tier.test.mjs"
+    ],
+    "exit_code": 0,
+    "tests": 253,
+    "pass": 252,
+    "fail": 0,
+    "skipped": 1,
+    "tap_sha256": "2d91095ba4c15ae242c4e662071e46d4945fdedfd0ba278821cb03b1a4d79a0d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signing_test": "disabled; current owner instruction prohibits signing",
+    "rpc": "mocked only",
+    "public_execution": false,
+    "results": null
+  },
+  "new_tests": 59,
+  "protected_sha256": {
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+    "tools/toolchain/package.json": "686e68d3ced7fad6df6b82f1719573f8742ef6c4d357ed1e4fa2282c9bc3c53b",
+    "tools/toolchain/package-lock.json": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26"
+  },
+  "scope": {
+    "Tier0": {
+      "scenarios": [
+        "S01",
+        "S03"
+      ],
+      "models": [
+        "A",
+        "B",
+        "C"
+      ],
+      "vaults": 6,
+      "funding_units": "600000",
+      "execution_approval": "not_given"
+    }
+  },
+  "not_run": [
+    "public RPC",
+    "live shape probe",
+    "keystore unlock",
+    "real signing",
+    "broadcast",
+    "deployment",
+    "transfer",
+    "install",
+    "stage",
+    "commit",
+    "faucet",
+    "publication",
+    "contract/fork suite",
+    "browser test"
+  ],
+  "additional_spend_aud": 0,
+  "results": null
+}

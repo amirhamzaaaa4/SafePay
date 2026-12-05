@@ -1,0 +1,10 @@
+--- v0-phase0-candidate.json (LF)
++++ v1-frozen.json (line endings normalised for diff)
+@@ -1,6 +1,6 @@
+ {
+   "schema_version": 1,
+-  "status": "proposed_pending_phase_0_approval",
++  "status": "frozen_for_phase_1_owner_approved",
+   "results": null,
+   "units": "integer tUSD8 base units; 1000000 = 1 tUSD8",
+   "models": {

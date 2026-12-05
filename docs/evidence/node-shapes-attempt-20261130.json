@@ -1,0 +1,9 @@
+{
+  "status": "blocked_or_incomplete",
+  "externalDirectory": "C:\\Users\\<user>\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{98278d97-6038-44b6-ae2e-4cf1a823cbdb}\\Temp\\safepay-readonly-shapes-eRef3S",
+  "calls": 1,
+  "elapsedMs": 78,
+  "reason": "Read-only RPC request failed; no response shapes verified",
+  "signing": false,
+  "broadcast": false
+}

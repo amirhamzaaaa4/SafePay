@@ -1,0 +1,15 @@
+node_modules/
+.tools/
+.cache/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+web/dist/
+web/.next/
+.env
+.env.*
+!.env.example
+*.keystore
+*.key
+work/starter-review/
+

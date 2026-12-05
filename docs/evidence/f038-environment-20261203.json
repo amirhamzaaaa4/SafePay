@@ -1,0 +1,19 @@
+{
+  "label": "LOCAL FORK",
+  "recordedAt": "2026-12-03T02:35:16.972Z",
+  "status": "blocked_rpc_unreachable_or_rejected",
+  "anvilVersion": "1.7.1",
+  "anvilCommit": "4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+  "verifiedHashes": {
+    "tools/toolchain/package-lock.json": "1b9b0a919fce13265c77c79822c3666907f114d8f3159cc762ea7fb1896113d3",
+    "tools/toolchain/package.json": "fc24e3f7005872a75e29519eaa9de1883e7dc6c4eba62bca40ae96e497e8699f",
+    "tools/toolchain/node_modules/@foundry-rs/anvil-win32-amd64/bin/anvil.exe": "5c2217d266135a6fbe5faaccccb1e9eb2ddc1d06f8aabeef5fdb16d9846e4880"
+  },
+  "requestedPin": 4161683,
+  "reads": [],
+  "signatures": 0,
+  "publicBroadcasts": 0,
+  "localBroadcasts": 0,
+  "results": null,
+  "safeCode": "F038_PUBLIC_READ_PREFLIGHT_BLOCKED"
+}

@@ -1,0 +1,102 @@
+{
+  "recorded_at": "2026-11-27T00:48:50.227660+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "status": "uncommitted_build_for_review_only",
+  "protected_sources_unchanged": true,
+  "tests_passed": 69,
+  "secret_scan": "PASS_PATTERN_SCAN",
+  "public_execution": false,
+  "real_signing": false,
+  "broadcast": false,
+  "staging_or_commit": false,
+  "review_diff_local_only_sha256": "371958ea093652a5f757a9f8463ef443b9ab28a5deab380992a371b2c926d5ef",
+  "files": [
+    {
+      "path": "runner/journal.mjs",
+      "change": "modified",
+      "sha256": "09c3ae963e9785c8e1b8e2aa69be9bc39c7114b70076345d4de4740dd437ecd0"
+    },
+    {
+      "path": "runner/public/adapter.mjs",
+      "change": "new",
+      "sha256": "cf6084680386e201bacd2a6577822665c7e13ea7e9309da9cfbfdb7231d526ce"
+    },
+    {
+      "path": "runner/public/evidence.mjs",
+      "change": "new",
+      "sha256": "496af79418d60bf3150b7f20c02c58c8069bc22e8efe6cf6f56fdae610a87a00"
+    },
+    {
+      "path": "tools/review/core.mjs",
+      "change": "new",
+      "sha256": "52336de4e60b9bbf7c36c36b9e9337e903674d7697144a9b59126a812a1196a2"
+    },
+    {
+      "path": "tools/review/deploy.mjs",
+      "change": "new",
+      "sha256": "027caafdc844bece09e8ae9e181c45b3a60c0f3e637d0f92a91d6fffb305ccc0"
+    },
+    {
+      "path": "tools/review/evidence-store.mjs",
+      "change": "new",
+      "sha256": "a01ea5d2564d2d9ea3cc3e07e3425d057ff2395e61e3ae86f273ff15af5d3ee4"
+    },
+    {
+      "path": "tools/review/local-build.mjs",
+      "change": "new",
+      "sha256": "2541e2295a66f9d58d808ae166bf9106600867350f9e8ade02266329c6805384"
+    },
+    {
+      "path": "tools/review/owner-host.mjs",
+      "change": "new",
+      "sha256": "9196a5043c7cfea92f01c83f08a63b594ee131eeac093ba0e3aef3a41d608564"
+    },
+    {
+      "path": "tools/review/verify-deployment.mjs",
+      "change": "new",
+      "sha256": "9d54ec470195ac650ca292f0d6a21086f1556e009c35a0e82f1331a40c84cbc4"
+    },
+    {
+      "path": "tools/test/public-tooling.test.mjs",
+      "change": "new",
+      "sha256": "61cd6e6fe473d7e201c673a7deb1e9a81c86ac9c7896e6141680c4b73a789b0e"
+    },
+    {
+      "path": "docs/REVIEW-SUMMARY.md",
+      "change": "modified",
+      "sha256": "7697be14adf7198d54c0ec2befe7733799877708ebea0b55e1e1355a6f0780c3"
+    },
+    {
+      "path": "docs/POST-F013-TOOLING-REVIEW.md",
+      "change": "new",
+      "sha256": "4107433515a8514a66f7cbaa694b5fc2934395f248986f98bb4cd5a800a236ed"
+    },
+    {
+      "path": "docs/evidence/revision-15e501c.json",
+      "change": "new",
+      "sha256": "b4f84de841da5fad30b26758399c468904ad0968cac01c30995f23096c980b02"
+    },
+    {
+      "path": "docs/evidence/post-f013-tooling-tests.tap",
+      "change": "new",
+      "sha256": "49c74e39c14dc45097b247b82a9efa5d2f49037679323b3461d1d6302fc73c6c"
+    },
+    {
+      "path": "docs/evidence/post-f013-tooling-tests.json",
+      "change": "new",
+      "sha256": "302cb69ee481b973908e4bd25240d7eb3acce1817e7bc4cbf0bd54c4c7a67a94"
+    },
+    {
+      "path": "docs/evidence/post-f013-tooling-secret-scan.json",
+      "change": "new",
+      "sha256": "b7d591afa53286ce37842da688b1c18212b1d0aaf284643f174bceb1cd3f058d"
+    }
+  ],
+  "self_hash_excluded": true,
+  "operational_prerequisites": [
+    "Independent code review and owner chat approval before any public call",
+    "Committed clean tooling revision and explicitly configured local exclusions",
+    "Reviewed external owner/agent wallet and Ethereum signature-recovery bridge",
+    "Approved scenario setup, distinct vault deployments and real waits; pay-only adapter does not orchestrate non-payment operations"
+  ]
+}

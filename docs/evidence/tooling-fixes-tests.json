@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-11-27T01:25:51.631187+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "kind": "author_run_offline_and_mock_tooling_tests",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs",
+    "tools/test/public-tooling.test.mjs",
+    "tools/test/tooling-review-fixes.test.mjs",
+    "tools/test/rpc-probe.test.mjs"
+  ],
+  "passed": 130,
+  "failed": 0,
+  "skipped": 0,
+  "breakdown": {
+    "existing_journal_and_scoring": 28,
+    "rpc_probe": 19,
+    "public_tooling": 40,
+    "review_corrections": 43
+  },
+  "tap_sha256": "47c002b8c82eadc8b6122dcf0db319f626062af98e6cc75992d232f8833b29a1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "runtime_state": "OS temp directories outside repository; no writes under outputs/",
+  "real_network_calls": false,
+  "real_signatures": false,
+  "public_broadcasts": false,
+  "local_evm_constructor_simulations": [
+    "A",
+    "B",
+    "C"
+  ],
+  "contract_suite_rerun": false,
+  "fork_rerun": false,
+  "independent_review": "pending",
+  "results": null
+}

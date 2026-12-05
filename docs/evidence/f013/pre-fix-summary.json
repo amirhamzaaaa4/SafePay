@@ -1,0 +1,74 @@
+{
+  "scope": "New regression tests against unchanged b44a1f0 payment contracts; mock token only",
+  "exit_code": 1,
+  "tests": 13,
+  "passed": 2,
+  "failed": 11,
+  "cases": [
+    {
+      "name": "testDebitWithoutCreditRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testFuzzBalanceMismatchRollsBackAllModels(uint96,uint8)",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testNoReturnExactTransfersRemainSupportedAllModels()",
+      "status": "Success",
+      "reason": null
+    },
+    {
+      "name": "testNormalExactTransfersRemainSupportedAllModels()",
+      "status": "Success",
+      "reason": null
+    },
+    {
+      "name": "testRecipientBonusRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testRecipientDecreaseUsesDeltaErrorNotArithmeticPanic()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testRecipientFeeAtOneBaseUnitRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testRecipientFeeRevertsAllModelsAndRestoresState()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testSenderFeeAtOneBaseUnitRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testSenderFeeRevertsAllModelsAndRestoresState()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testTrueWithNoTransferRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testUnderdebitRevertsAllModels()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    },
+    {
+      "name": "testVaultIncreaseUsesDeltaErrorNotArithmeticPanic()",
+      "status": "Failure",
+      "reason": "next call did not revert as expected"
+    }
+  ]
+}

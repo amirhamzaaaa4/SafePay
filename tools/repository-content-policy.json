@@ -1,0 +1,14 @@
+{
+  "decision": "Owner approved keeping raw review working files local on 26 November 2026 Brisbane",
+  "include": [".gitattributes", ".gitignore", "NOTICE.md", "README.md", "SECURITY.md", "LICENSE", "benchmark", "contracts", "docs", "runner", "tools", "web"],
+  "exclude": [
+    "docs/review-diffs",
+    "docs/review-baseline",
+    "docs/REVIEW-HANDOFF.md",
+    "docs/REVIEW-RESPONSE.md",
+    "docs/REVIEW-G2-G3.md",
+    "benchmark/runs/v1-local-unreviewed",
+    "tools/build-review-packet.py"
+  ],
+  "note": "Prospective Git pathspec policy only. Files stay on disk. No index, ignore configuration, history or publication is changed by this file."
+}

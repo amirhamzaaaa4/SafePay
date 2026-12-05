@@ -1,0 +1,11 @@
+{
+  "scope": "Isolated local wrapper integration with mocked wrong-chain RPC; no network or Forge execution",
+  "passed": true,
+  "wrong_chain_blocks_before_forge": true,
+  "report_marks_no_tests": true,
+  "previous_summary_and_raw_artifacts_archived_exactly": true,
+  "lock_released": true,
+  "child_exit_code": 1,
+  "stdout": "Checking pinned block 4161683. Read-only RPC: 30s attempts, up to 3, 45s/read, 60s/phase. Forge limit 180s; overall configured work <=300s plus local overhead. No signing or broadcast.\n{\"status\":\"blocked_before_fork\",\"tests\":0,\"forge_started\":false,\"f008_status\":\"OPEN_pending_pinned_fork_or_independent_review\"}\n",
+  "stderr": "live_pin_before: eth_chainId attempt 1: pending\nlive_pin_before: eth_chainId attempt 1: success\n"
+}

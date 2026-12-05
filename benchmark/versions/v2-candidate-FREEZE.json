@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0-review-corrections",
+  "spec": "benchmark/scenarios.json",
+  "sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+  "frozen_at": "2026-11-26T09:14:58.732683+00:00",
+  "status": "correction_candidate_pending_acceptance",
+  "approval": "No new gate or deployment authorised; reviewer/owner acceptance pending",
+  "supersedes_sha256": "5ad9b27243d7726cc3600b7dc1298aa750b015b12063c1aa95e79da42550e13e",
+  "change_policy": "New explicit version and diff required for further changes. No silent ground-truth changes.",
+  "results": null
+}

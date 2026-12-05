@@ -1,0 +1,136 @@
+{
+  "recorded_at": "2026-12-04T23:20:52.315063+00:00",
+  "baseline": "3c5cda0d694262c76b9f9213088b3db52b135677",
+  "parent_snapshot_sha256": "579187e86666a817a2639794bdfe231db4f5be652bf016b99bf544c23db21777",
+  "files": [
+    {
+      "path": "tools/review/tier.mjs",
+      "sha256": "5f392f95789baa3357098526dbe178c6644fe0e1311a422eb3ead7cbc1c5287d",
+      "bytes": 30325,
+      "parent_sha256": "5c2871b87e889361dc3bfddac19a10d71cb025e04d03422b350f6e666c5364d1"
+    },
+    {
+      "path": "tools/review/safe-errors.mjs",
+      "sha256": "693a9eefa976cff5cda0e141e9f71ae48d10cb9514dba3062d5694bd4a7155e2",
+      "bytes": 3906,
+      "parent_sha256": "ea0e339b4d97656d1d2ef50b3a3116bc34e9c1b9e6d494f29ac3f81a56b2b1d4"
+    },
+    {
+      "path": "tools/review/generate-s04c-rerun.mjs",
+      "sha256": "d1273b067f551373e41e25c11ca65f4e50cf5af2ae8400153008d652204d6940",
+      "bytes": 3720,
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/s04c-rerun.test.mjs",
+      "sha256": "993979408490dc6fb2ec13a6fe675c7174649e0cb10d43d344ffda7002c64596",
+      "bytes": 17190,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/S04C-RERUN-REVIEW.md",
+      "sha256": "444ffa0bb989a02a5f8d4fc5a680d6e887fadb683c0a8516a554a21ae04dced5",
+      "bytes": 9152,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/s04c-rerun-tests.tap",
+      "sha256": "6a9fa1bd16470803f7ad35cee5efaafe0f6b7db1042edaca05eed92a01fbf9c9",
+      "bytes": 38503,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/s04c-rerun-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/s04c-rerun-tests.json",
+      "sha256": "4874a758555339b70d1dc5d50ab1b59398fca29a414490e4a8f43fb44b8bc158",
+      "bytes": 891,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/s04c-rerun-protected-inputs.json",
+      "sha256": "21c5b526e8f2e5cb666fbb33be6706f78233f9dd78f3103cfbeadd0135b0ca80",
+      "bytes": 12378,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/s04c-rerun-secret-scan.json",
+      "sha256": "c84bcf1fad7ef1a39dcd2782cf4ac63b0b1a58eed31c2b88bd9ca59902bcd1cf",
+      "bytes": 438,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/s04c-rerun-from-3c5cda0.patch",
+      "sha256": "32f613f544c3f72e8afd97425cdba0eb3cabbd2232bc34420fc059f33107c531",
+      "bytes": 44784,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/s04c-rerun-initial.tap",
+      "sha256": "bb9ec33fedadd18d47844d5d2a9569841ce7da9308e0fd0bbc00308a41e4d016",
+      "bytes": 4641,
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/s04c-rerun-initial.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "parent_sha256": null
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-12-04T23:16:48.066231+00:00",
+    "source_baseline": "3c5cda0d694262c76b9f9213088b3db52b135677",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tools/test/s04c-rerun.test.mjs",
+      "tools/test/split-next.test.mjs",
+      "tools/test/resilience.test.mjs",
+      "tools/test/urgent-tier.test.mjs",
+      "tools/test/diagnostics-shared.test.mjs",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs"
+    ],
+    "exit_code": 0,
+    "tests": 187,
+    "pass": 187,
+    "fail": 0,
+    "skipped": 0,
+    "new_tests": 23,
+    "tap_sha256": "6a9fa1bd16470803f7ad35cee5efaafe0f6b7db1042edaca05eed92a01fbf9c9",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rpc": "mocked only",
+    "real_signatures": 0,
+    "keystores_accessed": 0,
+    "public_or_fork_transactions": 0,
+    "results": null
+  },
+  "protected_files_unchanged": 97,
+  "expected": {
+    "fixture": "S04/C",
+    "vaults": 1,
+    "transactions": 8,
+    "funding_units": "100000",
+    "total_gas_ceiling": "6200000",
+    "existing_reservations_owner_reported_wei": "409500000000000000",
+    "cap_wei": "500000000000000000",
+    "illustrative_quote_wei_per_gas": "1000000000",
+    "price_ceiling_wei_per_gas": "2000000000",
+    "extra_ceiling_wei": "12400000000000000",
+    "cumulative_ceiling_wei": "421900000000000000"
+  },
+  "real_original_evidence_read_or_written": false,
+  "real_live_ledger_read_or_written": false,
+  "public_rpc_calls": 0,
+  "real_signatures": 0,
+  "keystores_accessed": 0,
+  "transactions": 0,
+  "commits_created": 0,
+  "results": null
+}

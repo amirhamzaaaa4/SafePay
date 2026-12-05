@@ -1,0 +1,8 @@
+--- a/tools/toolchain/package.json
++++ b/tools/toolchain/package.json
+@@ -7,3 +7,4 @@
+     "@foundry-rs/forge-win32-amd64": "1.7.1",
+-    "solc": "0.8.24"
++    "solc": "0.8.24",
++    "viem": "2.58.6"
+   }

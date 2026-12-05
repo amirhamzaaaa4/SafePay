@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-11-27T00:48:25.142310+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "tests": 69,
+  "passed": 69,
+  "failed": 0,
+  "new_cases": 41,
+  "existing_runner_scoring_cases": 28,
+  "rpc_used": "mocked_only",
+  "real_signing": false,
+  "public_deployment": false,
+  "local_constructor_simulation": true,
+  "source_sha256": {
+    "runner/journal.mjs": "09c3ae963e9785c8e1b8e2aa69be9bc39c7114b70076345d4de4740dd437ecd0",
+    "runner/public/adapter.mjs": "cf6084680386e201bacd2a6577822665c7e13ea7e9309da9cfbfdb7231d526ce",
+    "runner/public/evidence.mjs": "496af79418d60bf3150b7f20c02c58c8069bc22e8efe6cf6f56fdae610a87a00",
+    "tools/review/core.mjs": "52336de4e60b9bbf7c36c36b9e9337e903674d7697144a9b59126a812a1196a2",
+    "tools/review/deploy.mjs": "027caafdc844bece09e8ae9e181c45b3a60c0f3e637d0f92a91d6fffb305ccc0",
+    "tools/review/evidence-store.mjs": "a01ea5d2564d2d9ea3cc3e07e3425d057ff2395e61e3ae86f273ff15af5d3ee4",
+    "tools/review/local-build.mjs": "2541e2295a66f9d58d808ae166bf9106600867350f9e8ade02266329c6805384",
+    "tools/review/owner-host.mjs": "9196a5043c7cfea92f01c83f08a63b594ee131eeac093ba0e3aef3a41d608564",
+    "tools/review/verify-deployment.mjs": "9d54ec470195ac650ca292f0d6a21086f1556e009c35a0e82f1331a40c84cbc4",
+    "tools/test/public-tooling.test.mjs": "61cd6e6fe473d7e201c673a7deb1e9a81c86ac9c7896e6141680c4b73a789b0e"
+  },
+  "raw_tap_sha256": "49c74e39c14dc45097b247b82a9efa5d2f49037679323b3461d1d6302fc73c6c",
+  "limitations": "External wallet bridge/recovery mocked. No deployment CLI or live public adapter execution. Not independent review."
+}

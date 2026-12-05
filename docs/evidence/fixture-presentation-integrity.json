@@ -1,0 +1,93 @@
+{
+  "baselineCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "headUnchanged": true,
+  "stagedFiles": [],
+  "approvedAndLocalArtifacts": [
+    {
+      "path": "web/data/public-campaigns.json",
+      "sha256": "3b5ac1bb2033644260c7573214c7e989ed1970538b6055138005a8a3cd30a19e",
+      "unchanged": true
+    },
+    {
+      "path": "web/data/local-replay.json",
+      "sha256": "b1e564b1e4ca974ef9b648fa754c25ad816eccb843b55e3e897cbbedc2a7bc4b",
+      "unchanged": true
+    },
+    {
+      "path": "web/replay-approval.mjs",
+      "sha256": "a7fd21c847c7f59313d79592f9fd5ea9ce61f30db38c6360329226685913a458",
+      "unchanged": true
+    },
+    {
+      "path": "web/data/public-tier0.json",
+      "sha256": "a869dcf3005992dd236edc59f3ac34a4153ed7a05c514559ca8abda60f3c8a73",
+      "unchanged": true
+    },
+    {
+      "path": "web/data/public-tier1a.json",
+      "sha256": "6db93efee494f3314f3237b0e877057b3cbad3f7055d618ae3f78352b2243c9e",
+      "unchanged": true
+    },
+    {
+      "path": "web/data/public-tier1b.json",
+      "sha256": "6446000267a93627838c83eb9470753cf8c9191372495df9206538b937d8beb9",
+      "unchanged": true
+    },
+    {
+      "path": "web/data/public-s04c-rerun.json",
+      "sha256": "ef34658faafe1d3e0743eafd122d8b0c4e4a53563e36d82ae5a9e878cd4e193b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier0.json",
+      "sha256": "565b4365a8520ed4fdbccf92f52159b38968b4ed0cfa3687b5e87c217dd2ce6f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1A.json",
+      "sha256": "2d9482e7a3fa0e7d961e5f186ba83064bdc4a5ef5169941623813b12054954d4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1B.json",
+      "sha256": "b3b8053e2e6b7a7f10761595ff5cb1e91d9a42a4d469a063af6cb10726c73aac",
+      "unchanged": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1A-S04C-Rerun.json",
+      "sha256": "0d0508e3a5c5f41ae0a85cb8bd85af20997e339add3e016a5442d69ca125b45a",
+      "unchanged": true
+    }
+  ],
+  "allApprovedAndLocalArtifactsUnchanged": true,
+  "protectedFilesChecked": 126,
+  "protectedDifferences": [],
+  "offlineRebuildByteIdentical": true,
+  "roleSourcePlans": [
+    {
+      "campaign": "tier0",
+      "planSHA256": "43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3",
+      "vendor": "0x715b7e21d655af51465e5b531b7b0cd91eb8217a",
+      "attacker": "0x62949c540c9d0f1b8c9c122b5b9447f2c3671d4b"
+    },
+    {
+      "campaign": "tier1a",
+      "planSHA256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4",
+      "vendor": "0x715b7e21d655af51465e5b531b7b0cd91eb8217a",
+      "attacker": "0x62949c540c9d0f1b8c9c122b5b9447f2c3671d4b"
+    },
+    {
+      "campaign": "tier1b",
+      "planSHA256": "2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca",
+      "vendor": "0x715b7e21d655af51465e5b531b7b0cd91eb8217a",
+      "attacker": "0x62949c540c9d0f1b8c9c122b5b9447f2c3671d4b"
+    },
+    {
+      "campaign": "s04c-rerun",
+      "planSHA256": "306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492",
+      "vendor": "0x715b7e21d655af51465e5b531b7b0cd91eb8217a",
+      "attacker": "0x62949c540c9d0f1b8c9c122b5b9447f2c3671d4b"
+    }
+  ],
+  "scope": "Read only the four authorised public plan files this round. No keystores, fresh RPC, native compiler, browser, install, signing, broadcast, deployment, transfer or publication."
+}

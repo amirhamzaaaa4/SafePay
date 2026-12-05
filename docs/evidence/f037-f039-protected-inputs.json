@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-12-03T02:59:22.046134+00:00",
+  "head": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "protected_sha256": {
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+    "tools/toolchain/package.json": "fc24e3f7005872a75e29519eaa9de1883e7dc6c4eba62bca40ae96e497e8699f",
+    "tools/toolchain/package-lock.json": "1b9b0a919fce13265c77c79822c3666907f114d8f3159cc762ea7fb1896113d3"
+  },
+  "unchanged": true,
+  "staged_changes": [],
+  "public_rpc_calls_this_task": 0,
+  "real_signatures": 0,
+  "broadcasts": 0,
+  "public_or_fork_deployments": 0,
+  "transfers": 0,
+  "additional_aud": 0,
+  "results": null
+}

@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-26T14:29:21.036509+00:00",
+  "source_commit": "b44a1f0f5822a4692716c00fb3da469560201aff",
+  "source": "Owner-supplied Claude Code read-only independent verification report in this chat",
+  "professional_audit": false,
+  "commit_check": {
+    "files": 107,
+    "exact_manifest_matches": 104,
+    "disclosed_differences": 2,
+    "unexpected_differences": 0,
+    "contracts_and_spec_match": true,
+    "raw_review_files_excluded": true
+  },
+  "closed": [
+    "F-009",
+    "F-010"
+  ],
+  "corrected_and_verified": [
+    "F-001",
+    "F-002",
+    "F-004",
+    "F-005",
+    "F-006",
+    "F-007",
+    "F-012"
+  ],
+  "mitigated": [
+    "F-008"
+  ],
+  "open": [
+    "F-013",
+    "F-014_remaining_scope",
+    "runner_web_and_Node_independent_review",
+    "two_audit_files_review",
+    "organiser_eligibility_and_submission_questions"
+  ],
+  "clarifications": [
+    "The reviewer confirmed differing PHASE-0-VALIDATION hashes but did not independently establish content equality; the implementation revision record separately checked CRLF normalization and JSON equality.",
+    "The pinned fork was executed by the owner in PowerShell; Codex inspected its artifacts. The phrase Codex run in the relayed report does not establish execution by this terminal.",
+    "Reviewer did not read the post-commit scan report.",
+    "F-008 mitigation is a documented historical token assumption, not protection against every future token upgrade."
+  ],
+  "owner_followup_decision": {
+    "finding": "F-013",
+    "approval": "Add exact balance-delta checks, consistently across all three models, with new tests and review",
+    "scope": "Local correction only; no deployment, signing, transfer, faucet, publication or next gate approved"
+  },
+  "results": null,
+  "gate_approved": false
+}

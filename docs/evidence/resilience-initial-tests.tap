@@ -1,0 +1,280 @@
+TAP version 13
+# Subtest: F-027 read RPC retries transient failure at most three times
+ok 1 - F-027 read RPC retries transient failure at most three times
+  ---
+  duration_ms: 17.6433
+  type: 'test'
+  ...
+# Subtest: F-027 hung read has per-attempt and overall deadline
+ok 2 - F-027 hung read has per-attempt and overall deadline
+  ---
+  duration_ms: 30.9046
+  type: 'test'
+  ...
+# Subtest: F-027 broadcast never retries even on timeout
+ok 3 - F-027 broadcast never retries even on timeout
+  ---
+  duration_ms: 15.5879
+  type: 'test'
+  ...
+# Subtest: F-027 simulation revert is not a transient retry
+ok 4 - F-027 simulation revert is not a transient retry
+  ---
+  duration_ms: 0.7294
+  type: 'test'
+  ...
+# Subtest: F-027 ledger binds costs within reserved ceilings without double count
+ok 5 - F-027 ledger binds costs within reserved ceilings without double count
+  ---
+  duration_ms: 55.6785
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: after_deploy
+ok 6 - F-027 resume reconciles without resend: after_deploy
+  ---
+  duration_ms: 21418.2773
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: before_payment
+ok 7 - F-027 resume reconciles without resend: before_payment
+  ---
+  duration_ms: 25251.9055
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: during_setup
+ok 8 - F-027 resume reconciles without resend: during_setup
+  ---
+  duration_ms: 21611.6798
+  type: 'test'
+  ...
+# Subtest: F-027 pending broadcast stays pending/manual, then resumes once confirmed without another deploy
+ok 9 - F-027 pending broadcast stays pending/manual, then resumes once confirmed without another deploy
+  ---
+  duration_ms: 16816.0891
+  type: 'test'
+  ...
+# Subtest: F-027 uncertain unbroadcast step refuses automatic resend
+ok 10 - F-027 uncertain unbroadcast step refuses automatic resend
+  ---
+  duration_ms: 497.7777
+  type: 'test'
+  ...
+# Subtest: F-027 resume loads and rechecks completed fixtures and immutable evidence
+ok 11 - F-027 resume loads and rechecks completed fixtures and immutable evidence
+  ---
+  duration_ms: 22356.1105
+  type: 'test'
+  ...
+# Subtest: F-027 resume refuses changed commit, plan hash or run identity
+ok 12 - F-027 resume refuses changed commit, plan hash or run identity
+  ---
+  duration_ms: 737.1739
+  type: 'test'
+  ...
+# Subtest: F-027 worst-case tier ceiling refusal occurs before first deployment
+ok 13 - F-027 worst-case tier ceiling refusal occurs before first deployment
+  ---
+  duration_ms: 319.8032
+  type: 'test'
+  ...
+# Subtest: F-027 preflight includes existing reservations and survives restart without double count
+ok 14 - F-027 preflight includes existing reservations and survives restart without double count
+  ---
+  duration_ms: 265.9527
+  type: 'test'
+  ...
+# Subtest: F-027 journal read-only reconciliation never prepares or retries an unbroadcast intent
+ok 15 - F-027 journal read-only reconciliation never prepares or retries an unbroadcast intent
+  ---
+  duration_ms: 54.6678
+  type: 'test'
+  ...
+# Subtest: F-027 production recovery helper is read-only and verifies a mined deployment
+ok 16 - F-027 production recovery helper is read-only and verifies a mined deployment
+  ---
+  duration_ms: 9.7458
+  type: 'test'
+  ...
+# Subtest: F-027 production recovery refuses pending and unbroadcast records without writes
+ok 17 - F-027 production recovery refuses pending and unbroadcast records without writes
+  ---
+  duration_ms: 16.5788
+  type: 'test'
+  ...
+# Subtest: F-029 plan declares alias ownership unverified
+ok 18 - F-029 plan declares alias ownership unverified
+  ---
+  duration_ms: 182.4611
+  type: 'test'
+  ...
+# Subtest: F-028 forbidden module detector covers ws/isows and HTTP/WebSocket transports
+ok 19 - F-028 forbidden module detector covers ws/isows and HTTP/WebSocket transports
+  ---
+  duration_ms: 0.9614
+  type: 'test'
+  ...
+# Subtest: F-023 each setup action has explicit dependency order and activation notBefore
+ok 20 - F-023 each setup action has explicit dependency order and activation notBefore
+  ---
+  duration_ms: 8.162
+  type: 'test'
+  ...
+# Subtest: F-023 activate waits until readyAt + 2 seconds
+ok 21 - F-023 activate waits until readyAt + 2 seconds
+  ---
+  duration_ms: 8.8437
+  type: 'test'
+  ...
+# Subtest: F-023 cancel after activation and duplicate proposal refused
+ok 22 - F-023 cancel after activation and duplicate proposal refused
+  ---
+  duration_ms: 4.3138
+  type: 'test'
+  ...
+# Subtest: F-023 expired or near-expiry approval and agent refused
+ok 23 - F-023 expired or near-expiry approval and agent refused
+  ---
+  duration_ms: 3.6345
+  type: 'test'
+  ...
+# Subtest: F-023 owner liquidity and explicit simulation before nonce
+ok 24 - F-023 owner liquidity and explicit simulation before nonce
+  ---
+  duration_ms: 3.7184
+  type: 'test'
+  ...
+# Subtest: F-023 out-of-order action consumes no nonce or gas reservation
+ok 25 - F-023 out-of-order action consumes no nonce or gas reservation
+  ---
+  duration_ms: 18.6533
+  type: 'test'
+  ...
+# Subtest: F-023 early activation consumes no nonce or gas reservation
+ok 26 - F-023 early activation consumes no nonce or gas reservation
+  ---
+  duration_ms: 17.66
+  type: 'test'
+  ...
+# Subtest: F-024 reduced tier plan is spec-derived, 30 vaults, 3 tUSD8, separate suites
+ok 27 - F-024 reduced tier plan is spec-derived, 30 vaults, 3 tUSD8, separate suites
+  ---
+  duration_ms: 49.3327
+  type: 'test'
+  ...
+# Subtest: F-024 typed tier confirmation binds all required fields and exact file hash
+ok 28 - F-024 typed tier confirmation binds all required fields and exact file hash
+  ---
+  duration_ms: 104.8725
+  type: 'test'
+  ...
+# Subtest: F-024 plan alteration or omitted action refused
+ok 29 - F-024 plan alteration or omitted action refused
+  ---
+  duration_ms: 83.3882
+  type: 'test'
+  ...
+# Subtest: F-024 refuses pipeline with under 15 minutes before expiry
+ok 30 - F-024 refuses pipeline with under 15 minutes before expiry
+  ---
+  duration_ms: 2.6924
+  type: 'test'
+  ...
+# Subtest: F-024 executor disabled without separate scope/public/signing/broadcast approval
+ok 31 - F-024 executor disabled without separate scope/public/signing/broadcast approval
+  ---
+  duration_ms: 1.2782
+  type: 'test'
+  ...
+# Subtest: F-024 mock tier is sequential JIT: deploy, setup, verify, pay, then next vault
+ok 32 - F-024 mock tier is sequential JIT: deploy, setup, verify, pay, then next vault
+  ---
+  duration_ms: 15364.6811
+  type: 'test'
+  ...
+# Subtest: F-024 changed plan aborts before next dispatch
+ok 33 - F-024 changed plan aborts before next dispatch
+  ---
+  duration_ms: 434.2941
+  type: 'test'
+  ...
+# Subtest: F-024 starting an existing tier run refuses before another deployment
+ok 34 - F-024 starting an existing tier run refuses before another deployment
+  ---
+  duration_ms: 19033.0415
+  type: 'test'
+  ...
+# Subtest: F-026 throwaway V3 scrypt/AES/MAC round-trip and no plaintext in ciphertext record
+ok 35 - F-026 throwaway V3 scrypt/AES/MAC round-trip and no plaintext in ciphertext record
+  ---
+  duration_ms: 539.0674
+  type: 'test'
+  ...
+# Subtest: F-026 wrong password/address and weak scrypt are refused with sanitized errors
+ok 36 - F-026 wrong password/address and weak scrypt are refused with sanitized errors
+  ---
+  duration_ms: 756.4432
+  type: 'test'
+  ...
+# Subtest: F-026 altered keystore MAC/ciphertext refused
+ok 37 - F-026 altered keystore MAC/ciphertext refused
+  ---
+  duration_ms: 524.1883
+  type: 'test'
+  ...
+# Subtest: F-026 repository keystore and unapproved generation refused before writing
+ok 38 - F-026 repository keystore and unapproved generation refused before writing
+  ---
+  duration_ms: 25.4042
+  type: 'test'
+  ...
+# Subtest: F-026 no TTY/environment fallback and no library use before approvals
+ok 39 - F-026 no TTY/environment fallback and no library use before approvals
+  ---
+  duration_ms: 1.3217
+  type: 'test'
+  ...
+# Subtest: F-026 signer policy rejects wrong chain/from/to/data/value and gas cap without signing
+ok 40 - F-026 signer policy rejects wrong chain/from/to/data/value and gas cap without signing
+  ---
+  duration_ms: 2.2881
+  type: 'test'
+  ...
+# Subtest: F-026 external encrypted keystore reads only the expected throwaway account
+ok 41 - F-026 external encrypted keystore reads only the expected throwaway account
+  ---
+  duration_ms: 799.7551
+  type: 'test'
+  ...
+# Subtest: F-024 signing permit binds current step, is single-use and expires with the tier
+ok 42 - F-024 signing permit binds current step, is single-use and expires with the tier
+  ---
+  duration_ms: 17569.836
+  type: 'test'
+  ...
+# Subtest: Lockfile proposal default preparation is offline and does not install or alter actual manifests
+ok 43 - Lockfile proposal default preparation is offline and does not install or alter actual manifests
+  ---
+  duration_ms: 21.2914
+  type: 'test'
+  ...
+# Subtest: F-026 hidden TTY handles UTF-8 fragments, backspace, and restores mode without echo
+ok 44 - F-026 hidden TTY handles UTF-8 fragments, backspace, and restores mode without echo
+  ---
+  duration_ms: 6.5928
+  type: 'test'
+  ...
+# Subtest: F-023 seed requires a live agent and unexpired approved invoice
+ok 45 - F-023 seed requires a live agent and unexpired approved invoice
+  ---
+  duration_ms: 7.5017
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 109903.7739

@@ -1,0 +1,103 @@
+{
+  "recorded_at": "2026-11-26T14:42:44.997Z",
+  "scope": "Agent RPC preflight only; no Forge invocation or canonical report replacement",
+  "fork_run": false,
+  "signing": false,
+  "broadcast": false,
+  "ok": false,
+  "error": "dns_failure",
+  "detail": {
+    "code": "ENOTFOUND"
+  },
+  "reads": [
+    {
+      "method": "eth_chainId",
+      "params": [],
+      "budget_ms": 45000,
+      "attempts": [
+        {
+          "number": 1,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T14:42:43.402Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 63,
+          "ended_at": "2026-11-26T14:42:43.467Z"
+        },
+        {
+          "number": 2,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T14:42:43.974Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 5,
+          "ended_at": "2026-11-26T14:42:43.979Z"
+        },
+        {
+          "number": 3,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 3,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T14:42:44.990Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 5,
+          "ended_at": "2026-11-26T14:42:44.996Z"
+        }
+      ],
+      "status": "failed",
+      "failure": {
+        "kind": "dns_failure",
+        "detail": {
+          "code": "ENOTFOUND"
+        }
+      }
+    }
+  ],
+  "limits": {
+    "endpoint": "https://rpc-test.qday.info",
+    "request_timeout_ms": 30000,
+    "max_attempts_per_read": 3,
+    "logical_read_budget_ms": 45000,
+    "total_budget_ms": 60000,
+    "interval_ms": 150,
+    "concurrency": 1
+  }
+}

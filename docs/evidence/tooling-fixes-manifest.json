@@ -1,0 +1,248 @@
+{
+  "recorded_at": "2026-11-27T01:26:29.150855+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "git_index_empty": true,
+  "review_status": "uncommitted_candidate_pending_independent_review",
+  "tests": {
+    "recorded_at": "2026-11-27T01:25:51.631187+00:00",
+    "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "kind": "author_run_offline_and_mock_tooling_tests",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs"
+    ],
+    "passed": 130,
+    "failed": 0,
+    "skipped": 0,
+    "breakdown": {
+      "existing_journal_and_scoring": 28,
+      "rpc_probe": 19,
+      "public_tooling": 40,
+      "review_corrections": 43
+    },
+    "tap_sha256": "47c002b8c82eadc8b6122dcf0db319f626062af98e6cc75992d232f8833b29a1",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime_state": "OS temp directories outside repository; no writes under outputs/",
+    "real_network_calls": false,
+    "real_signatures": false,
+    "public_broadcasts": false,
+    "local_evm_constructor_simulations": [
+      "A",
+      "B",
+      "C"
+    ],
+    "contract_suite_rerun": false,
+    "fork_rerun": false,
+    "independent_review": "pending",
+    "results": null
+  },
+  "dependency": {
+    "owner_choice": "Option A proposal only; package and full lockfile need separate approval",
+    "candidate": "viem@2.58.6",
+    "installed": false,
+    "complete_lockfile_diff": "BLOCKED_registry_DNS_ENOTFOUND",
+    "real_toolchain_manifests_changed": false
+  },
+  "files": [
+    {
+      "path": "docs/POST-F013-TOOLING-REVIEW.md",
+      "status": "new_uncommitted",
+      "sha256": "372d306e96ab40544799c4738b494cdb22eed9ebd13c3f6ce20965ace40cd736",
+      "bytes": 10797
+    },
+    {
+      "path": "docs/REVIEW-SUMMARY.md",
+      "status": "modified_tracked",
+      "sha256": "091fcb120e140df05c0cef8542ce43b6519085786c8cba09684a2f54e466b850",
+      "bytes": 5272
+    },
+    {
+      "path": "docs/dependency-proposals/SIGNER-OPTIONS.md",
+      "status": "new_uncommitted",
+      "sha256": "16df4b63e3bd2f7fb661af1336360b38c66ecddd93c94ee2b925a61932caed3c",
+      "bytes": 3465
+    },
+    {
+      "path": "docs/dependency-proposals/viem-2.58.6-manifest-proposal.diff",
+      "status": "new_uncommitted",
+      "sha256": "3c8ff5547d0201d32a417dde6b7c48127792576e810c15b6b4fd90bcc3d386a3",
+      "bytes": 205
+    },
+    {
+      "path": "docs/dependency-proposals/viem-2.58.6-source.json",
+      "status": "new_uncommitted",
+      "sha256": "ec3c2402c09f7e4a6e16231c5b6bd727d40eff36eaec2a566cb104a28bbb8761",
+      "bytes": 7969
+    },
+    {
+      "path": "docs/evidence/revision-15e501c.json",
+      "status": "new_uncommitted",
+      "sha256": "b4f84de841da5fad30b26758399c468904ad0968cac01c30995f23096c980b02",
+      "bytes": 1567
+    },
+    {
+      "path": "docs/evidence/tooling-fixes-protected-inputs.json",
+      "status": "new_uncommitted",
+      "sha256": "9809323a4b474f4b52dfdb9bf96dca9f9725af6b100704539e0c6dd59128448e",
+      "bytes": 2120
+    },
+    {
+      "path": "docs/evidence/tooling-fixes-secret-scan.json",
+      "status": "new_uncommitted",
+      "sha256": "fc58f492cd6efe980f2aa2c5e66d6814e72a8b6d7c0aedb5eb6b8a171023b178",
+      "bytes": 448
+    },
+    {
+      "path": "docs/evidence/tooling-fixes-tests.json",
+      "status": "new_uncommitted",
+      "sha256": "a630dd4959e1d7593cc658100811d0e0634b6d6fc28a6510559875a59f24cd96",
+      "bytes": 1194
+    },
+    {
+      "path": "docs/evidence/tooling-fixes-tests.stderr.txt",
+      "status": "new_uncommitted",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/evidence/tooling-fixes-tests.tap",
+      "status": "new_uncommitted",
+      "sha256": "47c002b8c82eadc8b6122dcf0db319f626062af98e6cc75992d232f8833b29a1",
+      "bytes": 22306
+    },
+    {
+      "path": "runner/journal.mjs",
+      "status": "modified_tracked",
+      "sha256": "dfd2251a25cf553da831348576ecff102025c66ee23cfaebd247f5590d0e9414",
+      "bytes": 10500
+    },
+    {
+      "path": "runner/public/adapter.mjs",
+      "status": "new_uncommitted",
+      "sha256": "a45f6c0a907b3b560419b1f897e2889ce98ab00c30b5ca01fb91f0e6a16e5453",
+      "bytes": 8954
+    },
+    {
+      "path": "runner/public/campaign.mjs",
+      "status": "new_uncommitted",
+      "sha256": "62344b31ac06531cfa036557c85b368e9efa7e6460175764371db387b4e2831d",
+      "bytes": 10747
+    },
+    {
+      "path": "runner/public/evidence.mjs",
+      "status": "new_uncommitted",
+      "sha256": "496af79418d60bf3150b7f20c02c58c8069bc22e8efe6cf6f56fdae610a87a00",
+      "bytes": 4741
+    },
+    {
+      "path": "runner/public/scoring.mjs",
+      "status": "new_uncommitted",
+      "sha256": "fca2746b6054b1c3d28a3efc2cd36d994b157e6e5eac53c7c841d41370ee9c8d",
+      "bytes": 3098
+    },
+    {
+      "path": "runner/test/journal.test.mjs",
+      "status": "modified_tracked",
+      "sha256": "d43f12ea637878a632833ca69f586928fcee8f743d5c1ce78af64df1cc4bd248",
+      "bytes": 7462
+    },
+    {
+      "path": "tools/review/core.mjs",
+      "status": "new_uncommitted",
+      "sha256": "9e4a3bc7a80e8f28c900d83ec593d2250a3489d0fc68f78c349da780d3fab8d2",
+      "bytes": 7709
+    },
+    {
+      "path": "tools/review/deploy.mjs",
+      "status": "new_uncommitted",
+      "sha256": "1c7f8088742c6aaa87ff78fc152d20c41d222df0d54f35f01c41a570497736cd",
+      "bytes": 7201
+    },
+    {
+      "path": "tools/review/evidence-store.mjs",
+      "status": "new_uncommitted",
+      "sha256": "2f1e041ba87ef740dc391958391758fe1fd986dfafb968d318abe3c9dbaf52dc",
+      "bytes": 3046
+    },
+    {
+      "path": "tools/review/gas-ledger.mjs",
+      "status": "new_uncommitted",
+      "sha256": "d087b48dd2f85b2630da6d65d64260cb4aeb965ba35a3b360071d3fa4844b9f2",
+      "bytes": 1895
+    },
+    {
+      "path": "tools/review/local-build.mjs",
+      "status": "new_uncommitted",
+      "sha256": "55b2af0712df655e23939c74a2c82205f6f31634f4ae0957f1f3f3db18877776",
+      "bytes": 3578
+    },
+    {
+      "path": "tools/review/owner-host.mjs",
+      "status": "new_uncommitted",
+      "sha256": "67480a59940c3fed9a00a8e46b5fde9d713a051d2363d18dc0508e8976bb5e69",
+      "bytes": 1581
+    },
+    {
+      "path": "tools/review/probe-node-shapes.mjs",
+      "status": "new_uncommitted",
+      "sha256": "0856f0e8d7190db07aee1b64f90b451ea332445696dca18bc26f454cea5b1589",
+      "bytes": 3443
+    },
+    {
+      "path": "tools/review/receipts.mjs",
+      "status": "new_uncommitted",
+      "sha256": "e775f9920437fa9aaf211f3a8ea37a8a36bfc0e2db6fc7fd3ea9c90e0ab88959",
+      "bytes": 2079
+    },
+    {
+      "path": "tools/review/setup.mjs",
+      "status": "new_uncommitted",
+      "sha256": "63510559d985a133ce33911ccc7f23a8cb7fa858fd332807885fd0ae939a56e8",
+      "bytes": 9536
+    },
+    {
+      "path": "tools/review/state-path.mjs",
+      "status": "new_uncommitted",
+      "sha256": "ce4034491b0c15a5d55b3cd1bf554d0e42887105181878372b7fca4a1367e8e0",
+      "bytes": 934
+    },
+    {
+      "path": "tools/review/verify-deployment.mjs",
+      "status": "new_uncommitted",
+      "sha256": "1f6c9ad5ea12e5778980714de778e98721009bcd4c8246379b11fe366f5688d7",
+      "bytes": 3287
+    },
+    {
+      "path": "tools/test/public-tooling.test.mjs",
+      "status": "new_uncommitted",
+      "sha256": "86411941e5d1a5ffb886a56de6865322f5dcd00a59437cec53cbe8e680c7fb55",
+      "bytes": 13443
+    },
+    {
+      "path": "tools/test/tooling-review-fixes.test.mjs",
+      "status": "new_uncommitted",
+      "sha256": "f3a9cd9aeab931683161d6fea5a78156f7e685068f947586036dafa833c32f02",
+      "bytes": 20302
+    },
+    {
+      "path": "docs/review-diffs/tooling-review-fixes-15e501c.patch",
+      "status": "new_uncommitted",
+      "sha256": "8b3337c6262e9f50ce09aeffd2ed26c2375c1a48dc89b30ecd623d067deceb64",
+      "bytes": 175919
+    }
+  ],
+  "self_hash": "Manifest excludes itself to avoid a recursive hash; exact manifest SHA supplied separately",
+  "notes": [
+    "Diff text normalizes CRLF for readability; SHA-256 entries hash exact bytes",
+    "This candidate includes prior post-F-013 uncommitted tooling and these fixes, compared to committed baseline 15e501c",
+    "Historical manifests, prior failed migration TAP, outputs and local raw review files are not relabelled as current evidence",
+    "No public RPC, deployment, signing, broadcast, transfer, faucet, install, stage, commit, push or publication"
+  ],
+  "results": null
+}

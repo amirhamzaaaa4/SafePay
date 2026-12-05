@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "evidence_kind": "public_tier_replay",
+  "chainId": 44005,
+  "validation": { "ownerValidated": false, "reviewerValidated": false },
+  "status": "pending validation",
+  "rows": [],
+  "results": null,
+  "note": "No public tier evidence has been imported. This file is separate from the local replay."
+}

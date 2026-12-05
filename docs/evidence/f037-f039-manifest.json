@@ -1,0 +1,513 @@
+{
+  "recorded_at": "2026-12-03T03:01:00.410982+00:00",
+  "committed_contract_baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "immediate_parent_snapshot": "docs/review-baseline/f037-f039-parent.json",
+  "immediate_parent_sha256": "0096b569b3d485c2012f19202fdbe95998dcfd8981170f6913ecb931fa0e2f8c",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "fb2ef5d33d34347b4313d25c6eac234d387e2fccaba49928712f84f33b30f145",
+      "bytes": 11339,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "8581930d4df0c821db71d2b3e8f8bfc0b221507efde0298ace4fa198fa705375"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "47670f1b62d27605837d3135ce58b2a07ffd44bcc31e5d7127b0e18fade5a123",
+      "bytes": 7934,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "473c1d1d23b2bc01927590cc2ad48f8662e7d84d9989de46e68fba40d9b058ca"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "e7abde6c8c0a9e232c2ee648d568e55c730be37c9accc4377bf23255199b6834",
+      "bytes": 9469,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "b08f1a827e1bead5b18cc2cfcdcdea7b9527c6942e95ca43ce7a369fd0fdd6a3"
+    },
+    {
+      "path": "docs/F037-F039-REVIEW.md",
+      "sha256": "51ea2de936a3413e757d427eaeea1fa2b716cbc6739c1d4a7ed2e17f150de1a4",
+      "bytes": 7012,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/OWNER-RUNBOOK.md",
+      "sha256": "32a1419ebdf0fb7433aad31e98fffbf52c22523ecf931864eb5d42c3de6ba531",
+      "bytes": 20034,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "0737223a753d925920b3cd92b8a953a3b8a2d13d486f3d1cf15772bc7113272f"
+    },
+    {
+      "path": "docs/REVIEW-SUMMARY.md",
+      "sha256": "d4b663b13135e850b26ad9c8e81e124042896e70e24a66251e0ed38a3bfa0a3a",
+      "bytes": 5334,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "091fcb120e140df05c0cef8542ce43b6519085786c8cba09684a2f54e466b850"
+    },
+    {
+      "path": "docs/TOKEN-ASSUMPTIONS.md",
+      "sha256": "3ada5f0704996e045a85b6e6ea4142c9f606643b6cc4735ecdc672ef0588ff92",
+      "bytes": 9428,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "c795c4558a03dfeac55eea31f41093ac010be08ba4d5c794eabfdf484d09b1f0"
+    },
+    {
+      "path": "docs/evidence/f037-f039-protected-inputs.json",
+      "sha256": "09e12f739e09e214881df00a7bbf063faddf611a8afc6121ec77ea82d6ed2549",
+      "bytes": 1010,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/f037-f039-secret-scan.json",
+      "sha256": "c956367ccacaa0affe16f7ea8372f45f378e5549e5ed0744a3582c8e97352a7d",
+      "bytes": 438,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/f037-f039-tests.json",
+      "sha256": "859fef15ba09f5acd72de1ff701cdb6d29d84bcc6ab9046b7b71a5f4328d2a04",
+      "bytes": 1121,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/f037-f039-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/f037-f039-tests.tap",
+      "sha256": "74bf6b5ad49030c8922a5f87c04415ce7d3e780e4b89086913c500408df21cba",
+      "bytes": 56154,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/evidence/presentation-static-check.json",
+      "sha256": "0a42d50a464b3c9ae66c9e39997441bfdbd855ba7f255bf9c50d1696d13959f7",
+      "bytes": 1279,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-diagnostics-from-parent.patch",
+      "sha256": "1b6c497adb720c1514ce3bb7cc3ceec124b529d1ac4b1734ffb90283e8563f3e",
+      "bytes": 169279,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-expanded.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-expanded.tap",
+      "sha256": "a7bbce2e86b6d51595dbac036e5a7d8a46d1828d45c54596249c31d073d5a46a",
+      "bytes": 7353,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-from-parent.patch",
+      "sha256": "74bb16508727f4376ff0f28583157cd462068c210a63fe3db58729aa7ed2577b",
+      "bytes": 263047,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-initial-green.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-initial-green.tap",
+      "sha256": "33a755e0bd1dd778f595ebb0a2a8019a08603800c6efdd60c991f2bea3c6c688",
+      "bytes": 1664,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-pre-final-tests.json",
+      "sha256": "87c69c7e05173a3851eb9874ffa3c3ec31175dc0fd80cd44184b90f4a0483669",
+      "bytes": 991,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-pre-final-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-pre-final-tests.tap",
+      "sha256": "97377f90f769ae58be576669931c94fe93249f6bef5c3a7526d40035c0534d0f",
+      "bytes": 55086,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-red.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f037-f039-red.tap",
+      "sha256": "cc69e0de422f7f5f6869629889176964e7defbad0aa773467f2157eebeeeb1f2",
+      "bytes": 6928,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/f039-terminal-from-parent.patch",
+      "sha256": "aa139e5de833f52e70c974e2940d3fbbce0a62fdc111576d60596c3f2ae697d5",
+      "bytes": 103214,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "docs/review-diffs/presentation-docs-from-parent.patch",
+      "sha256": "d16c0c8bdf0565bb14bf31d87f6360ac5c82e614c21623b038cc834fd4598af5",
+      "bytes": 62050,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "runner/journal.mjs",
+      "sha256": "dcf709075631ca7b47cd3edc5b46cac174398581aaf4a90da84d3c75db5882a1",
+      "bytes": 11814,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "a9691a09353759ebba594bb6daa36f99f41c1d76014d73ea8c28352d44f5566c"
+    },
+    {
+      "path": "runner/public/adapter.mjs",
+      "sha256": "84aa80364773e2f534395a1ad64087f856d766c01786bfaaf11bec6b7b98ee77",
+      "bytes": 10253,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "03c6c24e4cb42d95f78a2dbc47b44db9f95856f1d63d83bb871fa8b49fe74f4e"
+    },
+    {
+      "path": "runner/public/campaign.mjs",
+      "sha256": "0206b904d7466eaabb90e946fdfcf0aa47f7885c5a3b82d7b90b6ffe8c44986f",
+      "bytes": 11441,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "62344b31ac06531cfa036557c85b368e9efa7e6460175764371db387b4e2831d"
+    },
+    {
+      "path": "runner/public/evidence.mjs",
+      "sha256": "76e7781248045ed56b95c80c3f63749cabc1a884d624c644ff1f523bd7db1766",
+      "bytes": 5376,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "496af79418d60bf3150b7f20c02c58c8069bc22e8efe6cf6f56fdae610a87a00"
+    },
+    {
+      "path": "runner/public/scoring.mjs",
+      "sha256": "0aa3a13c17a5a04de4ac6648157d4e6cb804150c770b78283f15301cf8fbb104",
+      "bytes": 3234,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "fca2746b6054b1c3d28a3efc2cd36d994b157e6e5eac53c7c841d41370ee9c8d"
+    },
+    {
+      "path": "tools/build-offline-preview.mjs",
+      "sha256": "0f520075e0d6076c94ffdb580203a55c97bb40eb5d4b673d01b437696f231b6e",
+      "bytes": 2453,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "4d44f22bfed83563a5009c472620d98581d58b3d728ee672fc800919dab070d5"
+    },
+    {
+      "path": "tools/build-public-replay.mjs",
+      "sha256": "0a18f7f53fb1392796b4249e4503c11aad7e9fde511a9801eb6cb11f049064e7",
+      "bytes": 7212,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "d7cd69abe91ca6204b92c8b8a5afcbb32ebc63cbb0f26cf6e6a83f7faf0e37ed"
+    },
+    {
+      "path": "tools/review/core.mjs",
+      "sha256": "18859e5e281e5020cf1f0fa0b344c13a8b272ab8fd87aebaf169b576023be7fa",
+      "bytes": 10075,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "a09cf5cffaa7ad9e2d56a5d542d4ae8fcb13d6ee5fa057457a9e9ab173173081"
+    },
+    {
+      "path": "tools/review/deploy.mjs",
+      "sha256": "81e03370ea1a8bf5b287382cc76271bb48811d2a582fd85d752d93a0edf39fc7",
+      "bytes": 7566,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "1c7f8088742c6aaa87ff78fc152d20c41d222df0d54f35f01c41a570497736cd"
+    },
+    {
+      "path": "tools/review/evidence-store.mjs",
+      "sha256": "061795e1849451984a8f7975b5d109b9bce2f41ef124f56cc89a723c866a4c7e",
+      "bytes": 3466,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "30355ec10c93fd100abc6bbc9658c3a3836999f27469c1d4bace006a79e0e704"
+    },
+    {
+      "path": "tools/review/gas-ledger.mjs",
+      "sha256": "153a167970abc01e7b069721ad0db22255607d74a8e5b7e7a8881a31cc753bb4",
+      "bytes": 3623,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "ecd3e6499549116e43eab38c2a4783ceb6f3b27c79f3d671212addecbcace873"
+    },
+    {
+      "path": "tools/review/keystore-wallet.mjs",
+      "sha256": "74f97d9f898f86fa61ca998263d9a82bd06e11de03dee76f9e16ffa01afec22e",
+      "bytes": 3143,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "3f99f7056741f8e1c08a7372860ea2d5008171e3497dc93672dd5c056a6318c2"
+    },
+    {
+      "path": "tools/review/local-build.mjs",
+      "sha256": "bfd811d05d24fffa58981de56ba379c9416821125e53110ef0e75f681c692eb2",
+      "bytes": 3669,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "55b2af0712df655e23939c74a2c82205f6f31634f4ae0957f1f3f3db18877776"
+    },
+    {
+      "path": "tools/review/readiness.mjs",
+      "sha256": "afd3ab4615cf7f52579df32ec1888f750cebaecd17a1400e810bf0282fc8527f",
+      "bytes": 3341,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "acabadbade3f200cb1d84d6dd5fd27ae75db945869cefceb094bb57e41682092"
+    },
+    {
+      "path": "tools/review/receipts.mjs",
+      "sha256": "e006a6e1850e678558b214dfcf37f8966e2be8ecd714adc7d472927c45209b39",
+      "bytes": 2348,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "e775f9920437fa9aaf211f3a8ea37a8a36bfc0e2db6fc7fd3ea9c90e0ab88959"
+    },
+    {
+      "path": "tools/review/run-tier.mjs",
+      "sha256": "5235721a2fdf63d97f07d64dd0e80cfaad682f3372517129412b4723dbfef4fd",
+      "bytes": 4113,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "a5ad02aecfbaf1d1ce7f0f8385edb5a128ceab02bd4d59b97b01a36dd879e970"
+    },
+    {
+      "path": "tools/review/safe-errors.mjs",
+      "sha256": "ea0e339b4d97656d1d2ef50b3a3116bc34e9c1b9e6d494f29ac3f81a56b2b1d4",
+      "bytes": 3892,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/review/setup.mjs",
+      "sha256": "3a8f20444591ac1005c4a877ed425cd5849c38c159f89a51973e4eb4e088b613",
+      "bytes": 12509,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "421fd395844920727128048f80f1762ac7df605432ca0d307119a1398e5256bf"
+    },
+    {
+      "path": "tools/review/state-path.mjs",
+      "sha256": "e4a55afb362820518b6f5164d069632c3e03b5e23af39a3db54e782feeb5d31c",
+      "bytes": 1041,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "ce4034491b0c15a5d55b3cd1bf554d0e42887105181878372b7fca4a1367e8e0"
+    },
+    {
+      "path": "tools/review/tier-gas.mjs",
+      "sha256": "a7d88756e7bd85b9afd8d032791d81b0576d05b65f9f245455e06888fcd84265",
+      "bytes": 1496,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "a277f3d5fad8cbadfef1539161769a1b4674ba28f73d5b33f50638f200da1df8"
+    },
+    {
+      "path": "tools/review/tier-host.mjs",
+      "sha256": "c3c3c987f589c22a585dea12cffb9bfa1420c41569427d346c26ea302a471263",
+      "bytes": 2873,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "dfa07cef17719511de2103f71cd3f7d11be98fa4812ee7aa07c613d098d2a300"
+    },
+    {
+      "path": "tools/review/tier-reconcile.mjs",
+      "sha256": "aa86d9f0a2048a6d5db280c9a6d9fba686192ab24853ad2193b80474bd047633",
+      "bytes": 5122,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "9232460b9d46f9f4d26085a74d0e013cd54053c0c2bb6f78c2daa6ea2dbc93df"
+    },
+    {
+      "path": "tools/review/tier-state.mjs",
+      "sha256": "ac8d155b4e5159a6847da1bfa331786ef587da8654dab4d8c573dbb4b95ce697",
+      "bytes": 3533,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "c448cc20fde96c68c9c92fbd3567c5c4bac6eed6d077baa72a28b23cd822aefb"
+    },
+    {
+      "path": "tools/review/tier.mjs",
+      "sha256": "5c2871b87e889361dc3bfddac19a10d71cb025e04d03422b350f6e666c5364d1",
+      "bytes": 24323,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "0f05c2a8a1c601a7e8c0853cb2bfd0d9e404b07b681546e64eb014fe6a56a3e6"
+    },
+    {
+      "path": "tools/review/verify-deployment.mjs",
+      "sha256": "4e773ae38fea1dc63d22ec6984935465d209f5485c24b819b18ff8065f3f9c83",
+      "bytes": 3576,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "1f6c9ad5ea12e5778980714de778e98721009bcd4c8246379b11fe366f5688d7"
+    },
+    {
+      "path": "tools/test/diagnostics-shared.test.mjs",
+      "sha256": "1c4e7136c6663ef6fa9d891af337ba15e1af94bddc6fa19cdced64250a23016e",
+      "bytes": 15043,
+      "change": "new",
+      "parent_sha256": null
+    },
+    {
+      "path": "tools/test/split-next.test.mjs",
+      "sha256": "3eb7d82a98c10d15a94aca1c86e36b648d37beece7b2f5f847401965953bc8e8",
+      "bytes": 13826,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "49a0db2ee46505b6e019040492266f4131e6818ded3212f6c4f4232d02577aeb"
+    },
+    {
+      "path": "web/index.html",
+      "sha256": "effa6f06bb8b9ee01d59aff9eefe0c492530c80dd5639dc5a19f7bae19944f84",
+      "bytes": 4979,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "71198573553b6e0ef7b3f35375eb7762ad96b060d8e6594ceb42d710d475766c"
+    },
+    {
+      "path": "web/offline-preview.html",
+      "sha256": "df127c55f150b03d09fea6d8f04983669bcf3637ebb7ab2eae11b7e67ba5d12c",
+      "bytes": 119828,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "ae157d3d2c131b9c413d286c4675b6210b1527cbfb32e0ab1f198ad0c2659c67"
+    },
+    {
+      "path": "web/public-replay.mjs",
+      "sha256": "6dc854404f883feb6b807468550c02d6994d05242115c75f15ae6c2fb87ca192",
+      "bytes": 2741,
+      "change": "modified_since_parent_candidate",
+      "parent_sha256": "5db4f57f7f292d85baf3d770573448b7c6bfb3e728017763816cbde0ca052e66"
+    }
+  ],
+  "tests": {
+    "recorded_at": "2026-12-03T02:58:02.071910+00:00",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs",
+      "tools/test/tier-custody.test.mjs",
+      "tools/test/resilience.test.mjs",
+      "tools/test/split-next.test.mjs",
+      "tools/test/urgent-tier.test.mjs",
+      "tools/test/diagnostics-shared.test.mjs",
+      "tools/test/viem-approved-integration.test.mjs"
+    ],
+    "exit_code": 0,
+    "tests": 293,
+    "pass": 292,
+    "fail": 0,
+    "skipped": 1,
+    "new_targeted_tests": 40,
+    "red_reproduction": {
+      "tests": 7,
+      "pass": 0,
+      "fail": 7,
+      "tap": "docs/review-diffs/f037-f039-red.tap"
+    },
+    "tap_sha256": "74bf6b5ad49030c8922a5f87c04415ce7d3e780e4b89086913c500408df21cba",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rpc": "mocked only",
+    "signing_test": "disabled",
+    "public_execution": false,
+    "results": null
+  },
+  "presentation_static_checks": {
+    "recorded_at": "2026-12-03T02:53:27.159027+00:00",
+    "status": "passed_static_html_utf8_csp_check",
+    "files": {
+      "web/index.html": {
+        "utf8": true,
+        "mojibake_detected": false
+      },
+      "web/offline-preview.html": {
+        "utf8": true,
+        "mojibake_detected": false,
+        "inline_hashes": [
+          {
+            "tag": "style",
+            "id": null,
+            "sha256_base64": "OjJihmMOCCCGYSDj/k51EFYOPdbi4zD0WzWOaql9Dn0="
+          },
+          {
+            "tag": "script",
+            "id": "embedded-evidence",
+            "sha256_base64": "seVkseTKl075tkj6dUwlrYFuzLhDtV4+iXy77cKnvEs="
+          },
+          {
+            "tag": "script",
+            "id": null,
+            "sha256_base64": "TbN8EhdO0EOmHz6sRYvBpeIVcxD4377ldd6mDnRmjhE="
+          },
+          {
+            "tag": "script",
+            "id": "embedded-public-evidence",
+            "sha256_base64": "DUQSQ7xannDK82leHc9tjqqW5167ZjgSr9P1Ig1OiLw="
+          },
+          {
+            "tag": "script",
+            "id": null,
+            "sha256_base64": "ixkf3oglg3P0zAk/rnS45nVfGkfT2FcwuIB+f7H7GwQ="
+          }
+        ],
+        "external_scripts": 0,
+        "fetch_calls": 0,
+        "module_syntax": "pass"
+      }
+    },
+    "browser_visual_check": false,
+    "public_network": false
+  },
+  "protected_inputs": {
+    "recorded_at": "2026-12-03T02:59:22.046134+00:00",
+    "head": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+    "protected_sha256": {
+      "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+      "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+      "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+      "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+      "tools/toolchain/package.json": "fc24e3f7005872a75e29519eaa9de1883e7dc6c4eba62bca40ae96e497e8699f",
+      "tools/toolchain/package-lock.json": "1b9b0a919fce13265c77c79822c3666907f114d8f3159cc762ea7fb1896113d3"
+    },
+    "unchanged": true,
+    "staged_changes": [],
+    "public_rpc_calls_this_task": 0,
+    "real_signatures": 0,
+    "broadcasts": 0,
+    "public_or_fork_deployments": 0,
+    "transfers": 0,
+    "additional_aud": 0,
+    "results": null
+  },
+  "node_version": "v24.15.0",
+  "scope_notes": [
+    "F-037/F-039 build-for-review; not independently closed",
+    "F-038 remains blocked; no rehearsal was run",
+    "Focused diffs overlap; full patch is the complete candidate change",
+    "Documentation-only/UI patch available separately"
+  ],
+  "additional_aud": 0,
+  "results": null
+}

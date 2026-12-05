@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-27T07:18:13.332118+00:00",
+  "kind": "owner_relayed_independent_ai_reviewer_report",
+  "reviewer": "Claude Code; AI-assisted reviewer, not a professional audit",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "candidate_manifest_sha256": "4605c7b533e5d34a382fe303787ce6b21f31cbda9737a5f320b14eb14fd4e606",
+  "provenance": "Report pasted by owner; independent TAP/scratch artifacts were not supplied or accessed",
+  "reported_run": {
+    "started_brisbane": "2026-11-27 11:37",
+    "node": "v24.15.0",
+    "test_files": [
+      "runner/test/journal.test.mjs",
+      "runner/test/scoring.test.mjs",
+      "tools/test/public-tooling.test.mjs",
+      "tools/test/tooling-review-fixes.test.mjs",
+      "tools/test/rpc-probe.test.mjs"
+    ],
+    "passed": 130,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "exit_code": 0,
+    "stderr_empty": true,
+    "duration_about_seconds": 11,
+    "scratch_source_differences_reported": 0,
+    "solc_sha256_prefix": "580ee56b",
+    "tap_sha256_prefix": "a5553044",
+    "full_tap_sha256": null,
+    "full_tap_artifact_received": false,
+    "network_calls_reported": false
+  },
+  "reported_dispositions": {
+    "F-017": "fixed_static_and_independent_tests",
+    "F-018": "fixed_static_and_independent_tests",
+    "F-019": "fixed_static_and_independent_tests",
+    "F-020": "fixed_static_and_independent_tests",
+    "F-023": "OPEN_setup_readiness_gating_not_built",
+    "F-024": "OPEN_throughput_and_per_action_confirmation",
+    "F-025": "OPEN_S06_not_publicly_runnable",
+    "F-026": "OPEN_key_custody"
+  },
+  "current_candidate_manifest_recheck": {
+    "files": 31,
+    "mismatches": 0
+  },
+  "contract_suite_and_fork_rerun": false,
+  "public_execution_authorised": false,
+  "results": null
+}

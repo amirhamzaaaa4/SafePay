@@ -1,0 +1,1 @@
+{"test/fork/RealTokenFork.t.sol:RealTokenForkTest":{"duration":"47s 466ms 21µs 900ns","test_results":{"testPinnedRealTokenBalanceDeltas()":{"status":"Success","reason":null,"counterexample":null,"logs":[],"decoded_logs":[],"kind":{"Unit":{"gas":2025789}},"traces":[],"labeled_addresses":{},"duration":"47s 465ms 483µs 300ns","breakpoints":{},"gas_snapshots":{}}},"warnings":[]}}

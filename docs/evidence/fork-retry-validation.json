@@ -1,0 +1,106 @@
+{
+  "recorded_at": "2026-11-26T14:45:20.411243+00:00",
+  "status": "retry_wrapper_tested_real_candidate_fork_still_pending",
+  "parent_commit": "b44a1f0f5822a4692716c00fb3da469560201aff",
+  "source_commit": null,
+  "owner_attempt": {
+    "summary_sha256": "909912b1b999209b6d1e9ae68a31b6c66873c7344f8bb800789e99ab3f72ddac",
+    "status": "blocked_before_Forge",
+    "error": "TimeoutError",
+    "old_request_timeout_ms": 10000,
+    "forge_launched": false,
+    "tests": 0,
+    "archive": "docs/evidence/fork-history/909912b1b999209b6d1e9ae68a31b6c66873c7344f8bb800789e99ab3f72ddac"
+  },
+  "wrapper_limits": {
+    "request_timeout_ms": 30000,
+    "max_attempts_per_read": 3,
+    "logical_read_budget_ms": 45000,
+    "pin_phase_budget_ms": 60000,
+    "forge_timeout_ms": 180000,
+    "configured_network_and_process_budget_ms": 300000,
+    "overhead_excluded": true
+  },
+  "chain_and_pin_must_match": true,
+  "previous_evidence_preserved": true,
+  "exclusive_report_lock": true,
+  "tests": {
+    "offline_node_tests": 31,
+    "failed": 0,
+    "separate_mocked_wrapper_integration": "passed",
+    "real_fork": "not_run_by_agent"
+  },
+  "latest_agent_diagnostic": {
+    "error": "dns_failure",
+    "attempts": 3,
+    "canonical_owner_report_replaced": false
+  },
+  "contract_sources_unchanged_since_89_pass_run": true,
+  "benchmark_sha256": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+  "results": null,
+  "independent_review": "pending",
+  "deployment_performed": false,
+  "signing": false,
+  "broadcast": false,
+  "secret_scan": "PASS_PATTERN_SCAN",
+  "staging_or_commit_performed": false,
+  "local_review_patch_sha256": "fd99f20c83acbc0fe3c18e0b8e608a6d4be660881e245b40cd3e088141645e38",
+  "files": [
+    {
+      "path": "tools/check-fork.mjs",
+      "sha256": "af13bad47441c5505dc2d6f72ed64985adc804558d12f54769cb9f5268183ba1"
+    },
+    {
+      "path": "tools/lib/fork-pin.mjs",
+      "sha256": "ccb5202ac758c9e816d74ee3f6568bc609b0f45c8b0ee0d5753f7133eeb8ed37"
+    },
+    {
+      "path": "tools/lib/rpc-read-client.mjs",
+      "sha256": "eafbb9125127ad23c9c083eed5f0d07beb8fdccbb386069f0a443ea76e85077d"
+    },
+    {
+      "path": "tools/test/fork-pin.test.mjs",
+      "sha256": "a666d8aea73e6dba15ea17c23ef64cd70e7115be2c408d381eada5e28e19eff4"
+    },
+    {
+      "path": "tools/test/rpc-probe.test.mjs",
+      "sha256": "5e91316d1cb1a2b005ecef8a2783346be09fad6f0a829af35c0e49eecc10ffe5"
+    },
+    {
+      "path": "docs/evidence/fork-pin-test-summary.json",
+      "sha256": "69458cf18cbc2354cee48249c7947cd588acab6af5bc9fa6970c4c8100948e4f"
+    },
+    {
+      "path": "docs/evidence/fork-pin-tests.tap",
+      "sha256": "a4a5572938a92c49384b411dbe6d78a31219590bc6f0bceb64daf789d1bd761e"
+    },
+    {
+      "path": "docs/evidence/fork-pin-tests.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/evidence/fork-wrapper-offline-test.json",
+      "sha256": "0cbc8ce80b07bd7c42d48bc6059e5ccf441ebd53feae02218d641c5bffa37f78"
+    },
+    {
+      "path": "docs/evidence/f013/fork-agent-retry-diagnostic.json",
+      "sha256": "708d499bfeb55d6e233de0cf7a1ceacbe9d76d57df9407d39e3356acdd7c1f5b"
+    },
+    {
+      "path": "docs/PROBE-CONNECTIVITY.md",
+      "sha256": "798c0e1dbdbbc4743473413aeca3427fc23604ab7c9d7f0b84eaee6ebbf42f9c"
+    },
+    {
+      "path": "docs/F013-EXACT-TRANSFERS.md",
+      "sha256": "336e5edbb12ef48b1665e5b48f2b235a849bdef3e97d3d8c29a453cf70027433"
+    },
+    {
+      "path": "docs/TOKEN-ASSUMPTIONS.md",
+      "sha256": "c0df824ca52e210367cf59929f1695c28a532aa9a82c816689ac03a2534defaa"
+    },
+    {
+      "path": "docs/evidence/fork-retry-secret-scan.json",
+      "sha256": "89b9a98c215c785baec3d5f2751af067d9320ce44bdfff8980895c458fa3435d"
+    }
+  ]
+}

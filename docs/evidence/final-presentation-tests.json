@@ -1,0 +1,21 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "tools/test/final-presentation.test.mjs"
+  ],
+  "exitCode": 0,
+  "summary": [
+    "# tests 24",
+    "# suites 0",
+    "# pass 24",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0"
+  ],
+  "tapSHA256": "3c6745aecfa6ef7001082d236e2ec8a2b284f864b20ffc5e8798bc8403c50419",
+  "stderrBytes": 0,
+  "scope": "Saved JSON, fake DOM, mock requests, node syntax checks; no native compiler, network, wallet or validation attestations."
+}

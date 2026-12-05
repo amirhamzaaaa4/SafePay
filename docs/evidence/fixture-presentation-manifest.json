@@ -1,0 +1,83 @@
+{
+  "baselineCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "scope": "Only files changed/new since the owner-approved figures candidate at the start of this presentation round. This self-referential manifest is excluded from its own hash list.",
+  "files": [
+    {
+      "path": "README.md",
+      "status": "modified",
+      "beforeSHA256": "f5f8ee836edf9fc6c114ae9c59cafade1fb5128af5cb2e0baeb1e954610a8998",
+      "sha256": "2e0bcaba6fbe314b1989c3109b67d43d2608d5b3f03e887d7dc51896e9e33c9d",
+      "bytes": 13931
+    },
+    {
+      "path": "docs/FIXTURE-PRESENTATION-REPORT.md",
+      "status": "new",
+      "beforeSHA256": null,
+      "sha256": "17aee4c2dbf203621b7ac4c139449fc1625ade6cf7adfc29640cf0ca918c3c34",
+      "bytes": 6250
+    },
+    {
+      "path": "docs/evidence/fixture-presentation-details.json",
+      "status": "new",
+      "beforeSHA256": null,
+      "sha256": "274d032f95de81648b1c0065a5c9fed615ba36affc1a7ec62f574849275a2ac7",
+      "bytes": 12012
+    },
+    {
+      "path": "docs/evidence/fixture-presentation-integrity.json",
+      "status": "new",
+      "beforeSHA256": null,
+      "sha256": "d44bf047a9c6c681151cb2b75d9055b145da7500d80485452144aa7c1297f01c",
+      "bytes": 3523
+    },
+    {
+      "path": "docs/evidence/fixture-presentation-tests.json",
+      "status": "new",
+      "beforeSHA256": null,
+      "sha256": "f2f261446a8cad74d1145137f0fe83e019c511a83afa13dc8a1cd4c5bd2dc7b0",
+      "bytes": 638
+    },
+    {
+      "path": "tools/build-offline-preview.mjs",
+      "status": "modified",
+      "beforeSHA256": "0d435044f94fec1a91048d319e345aa0fad5687ddae058d789ee98a88ad57493",
+      "sha256": "227cc869c786e8927ff607dc30dc76ec2ff9038eb09d211bc5320f1bd1d480a6",
+      "bytes": 2939
+    },
+    {
+      "path": "tools/test/fixture-presentation.test.mjs",
+      "status": "new",
+      "beforeSHA256": null,
+      "sha256": "be6d45e551aa2b99f52c8f901e40d71c6bf270b64fae5d70345536842c25614c",
+      "bytes": 9404
+    },
+    {
+      "path": "web/app.mjs",
+      "status": "modified",
+      "beforeSHA256": "98a50b34afcd207b2fc2d6064b97c9399a17fd22b852384ef52c0f76f541cf76",
+      "sha256": "681c212b8dbecb927de14640ca5ebaa7561f2f3c8f09be405cb5ccc420cbbb3d",
+      "bytes": 7190
+    },
+    {
+      "path": "web/index.html",
+      "status": "modified",
+      "beforeSHA256": "f570444f7743e5d588c63c0be4b2f6bfbc283d2cde32713e45081e5a218691e0",
+      "sha256": "d898fd44b9b61ac2c4629c80661e9cd195c47abdc4ef36ae7a600e4ba9b415c7",
+      "bytes": 5399
+    },
+    {
+      "path": "web/offline-preview.html",
+      "status": "modified",
+      "beforeSHA256": "f870d6a84ba97239807ca1375343c4166ad684a0ace4aa2c3ee99bcd8204cbf7",
+      "sha256": "e5739b8d20c63681f06e37ae7c942a3eb7b4914e84cb66a6a376d374aabbc2c8",
+      "bytes": 269852
+    },
+    {
+      "path": "web/public-replay.mjs",
+      "status": "modified",
+      "beforeSHA256": "8aa9f9903d72f7ae93128ba95505396169931608e658ce168b3036c94be366b6",
+      "sha256": "ddf6cc76260484bbfde8683c45fca51112237ee1523d9e264c6d8a3892ae59c9",
+      "bytes": 17460
+    }
+  ]
+}

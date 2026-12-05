@@ -1,0 +1,37 @@
+{
+  "label": "LOCAL FORK",
+  "recordedAt": "2026-12-03T02:37:34.989356+00:00",
+  "status": "blocked_environment_not_rehearsed",
+  "safeCode": "F038_PUBLIC_READ_PREFLIGHT_BLOCKED",
+  "fixture": null,
+  "step": "environment.public_rpc_preflight",
+  "head": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "files": [
+    {
+      "path": "docs/evidence/f038-environment-20261203.json",
+      "sha256": "75875fc427c4c985c53e56168c566e31fa5f2c5c7a63cb94908d66adc221fc46",
+      "bytes": 779
+    },
+    {
+      "path": "docs/F038-LOCAL-FORK-BLOCKED.md",
+      "sha256": "b19e67981141897b7b43e23eb10cf89435c95880c107930067065b53ce801b57",
+      "bytes": 7690
+    }
+  ],
+  "protectedSha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+    "tools/toolchain/package.json": "fc24e3f7005872a75e29519eaa9de1883e7dc6c4eba62bca40ae96e497e8699f",
+    "tools/toolchain/package-lock.json": "1b9b0a919fce13265c77c79822c3666907f114d8f3159cc762ea7fb1896113d3"
+  },
+  "fullRun": null,
+  "beforeBroadcastResume": null,
+  "afterBroadcastResume": null,
+  "localGasUsed": null,
+  "signatures": 0,
+  "publicBroadcasts": 0,
+  "localBroadcasts": 0,
+  "results": null
+}

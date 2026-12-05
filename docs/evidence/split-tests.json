@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-11-30T05:10:25.819339+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs",
+    "tools/test/public-tooling.test.mjs",
+    "tools/test/tooling-review-fixes.test.mjs",
+    "tools/test/rpc-probe.test.mjs",
+    "tools/test/tier-custody.test.mjs",
+    "tools/test/resilience.test.mjs",
+    "tools/test/split-next.test.mjs",
+    "tools/test/viem-approved-integration.test.mjs"
+  ],
+  "total": 194,
+  "passed": 193,
+  "failed": 0,
+  "skipped": 1,
+  "skipped_reason": "Real viem signing test intentionally disabled under current no-signing instruction",
+  "new_tests": 17,
+  "tap_sha256": "79017aad4c7b77169728b4a2805d66dd441f1af14c878e2fccd9faba9b03091e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "signatures_created": 0,
+  "public_broadcasts": 0,
+  "public_deployments": 0,
+  "token_transfers": 0,
+  "rpc_in_tests": "mocked; separate authorised shape attempt recorded elsewhere",
+  "browser_visual_test": false,
+  "results": null
+}

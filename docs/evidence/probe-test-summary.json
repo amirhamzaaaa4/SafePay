@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-11-26T09:41:48.294Z",
+  "tests": 19,
+  "passed": 19,
+  "failed": 0,
+  "network_used": false,
+  "synthetic_identity_fixtures": true,
+  "saved_bytecode_check": "Offline self-consistency of owner-supplied partial bytes only, not a new RPC verification",
+  "f008_status": "OPEN",
+  "source_sha256": {
+    "tools/probe-token.mjs": "509720019ac3dd706763ee38921121833291f6d656b22edd8d655c7530431e64",
+    "tools/lib/rpc-read-client.mjs": "eafbb9125127ad23c9c083eed5f0d07beb8fdccbb386069f0a443ea76e85077d",
+    "tools/lib/token-probe-core.mjs": "b69ed6d604589dac752c2798c3d7b443657dab2a269c0ce824cb1e009b170aa9",
+    "tools/test/rpc-probe.test.mjs": "5e91316d1cb1a2b005ecef8a2783346be09fad6f0a829af35c0e49eecc10ffe5"
+  }
+}

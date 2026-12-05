@@ -1,0 +1,20 @@
+{
+  "status": "superseded_initial_adapter_failure",
+  "exit_code": 1,
+  "lock_sha256": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26",
+  "signing_performed": false,
+  "rpc_calls": false,
+  "broadcast": false,
+  "key_generation_reached": false,
+  "source_files": [
+    "tools/toolchain/node_modules/viem/_cjs/utils/index.js",
+    "tools/toolchain/node_modules/viem/_cjs/utils/rpc/webSocket.js"
+  ],
+  "tap_sha256": "d8a283814f06c16ec5d410e7869c50e8eb6ca8e6e1476020936ba551415456ee",
+  "scope": "offline throwaway key only, owner authorised after confirming installation",
+  "initial_reported_reason": "Documented viem/utils barrel imports RPC and WebSocket helpers; guard remains intact",
+  "initial_interpretation_incorrect": true,
+  "actual_initial_cause": "viem/utils does not export recoverTransactionAddress; required export check failed, not the transport guard",
+  "resolution": "Compose documented viem parseTransaction/serializeTransaction/keccak256/recoverAddress primitives, as in viem own transaction recovery helper; real offline test passes",
+  "later_evidence": "docs/evidence/viem-real-sign-recover.tap"
+}

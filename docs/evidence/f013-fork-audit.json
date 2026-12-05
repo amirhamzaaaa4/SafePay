@@ -1,0 +1,70 @@
+{
+  "recorded_at": "2026-11-26T14:53:39.392690+00:00",
+  "status": "owner_run_modified_source_fork_evidence_consistent_pending_independent_review",
+  "parent_commit": "b44a1f0f5822a4692716c00fb3da469560201aff",
+  "source_commit": null,
+  "source_hash_mismatches": [],
+  "fork_tests_passed": 1,
+  "fork_scope": "SafePayVault settlement using historical real-token state; baseline A/B exact-delta coverage is in the separate offline suite",
+  "chain": 44005,
+  "block": 4161683,
+  "block_hash": "0xb6e7a3ad93541e0a0c10f39ea3d2a9db0393692248adf0ca979d7e4d817f061a",
+  "header_reads": [
+    {
+      "phase": "live_pin_before",
+      "method": "eth_chainId",
+      "attempts": 1,
+      "status": "success"
+    },
+    {
+      "phase": "live_pin_before",
+      "method": "eth_getBlockByNumber",
+      "attempts": 1,
+      "status": "success"
+    },
+    {
+      "phase": "live_pin_after",
+      "method": "eth_chainId",
+      "attempts": 1,
+      "status": "success"
+    },
+    {
+      "phase": "live_pin_after",
+      "method": "eth_getBlockByNumber",
+      "attempts": 1,
+      "status": "success"
+    }
+  ],
+  "artifact_sha256": {
+    "fork-test-summary.json": "78e0fa72e25b1d9e16ded490df32448542eec85ce71fc53c948751757d2fe713",
+    "fork-tests.raw.txt": "633e4b99c56de588d1ce610a8caa4411d2e5d8fdeedbfa2af3b46094e0668148",
+    "fork-tests.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "archived_summary_directory": "docs/evidence/fork-history/78e0fa72e25b1d9e16ded490df32448542eec85ce71fc53c948751757d2fe713",
+  "source_sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/test/helpers/TestBase.sol": "2bd9e94cfdff3f3cbc3683d47b382d521c896b8c14503a9b54ef1fb823f3a891",
+    "contracts/test/fork/RealTokenFork.t.sol": "db7a361d2ac2a733b5e4911f0c89ca5d98390d1cdff6a1e3a2e793cd20aa1a94",
+    "contracts/foundry.toml": "fb04c934ef32b77af8dd1786d9d9bf8361b6e9188bbfbcb7dfda727c742889d2",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+    "tools/check-fork.mjs": "af13bad47441c5505dc2d6f72ed64985adc804558d12f54769cb9f5268183ba1",
+    "tools/lib/fork-pin.mjs": "ccb5202ac758c9e816d74ee3f6568bc609b0f45c8b0ee0d5753f7133eeb8ed37",
+    "tools/lib/rpc-read-client.mjs": "eafbb9125127ad23c9c083eed5f0d07beb8fdccbb386069f0a443ea76e85077d"
+  },
+  "offline_contract_tests": 89,
+  "offline_rpc_and_fork_pin_tests": 31,
+  "original_raw_f008_status": "OPEN_pending_pinned_fork_or_independent_review",
+  "current_disposition": "Fork requirement met for this exact working source; independent F-013/wrapper review remains pending; external token trust remains.",
+  "results": null,
+  "signing": false,
+  "broadcast": false,
+  "public_transfers": false,
+  "gate_approval": false,
+  "limitations": [
+    "Offline consistency inspection of the owner-run artifacts, not an independent RPC execution by Codex.",
+    "Working source is uncommitted; passing tests do not constitute security clearance.",
+    "Balance reporting, token upgrades and token-admin behavior remain external trust assumptions."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "owner_relayed_independent_reviewer_result",
+  "verdict": "CONDITIONAL_design_accepted_no_critical_or_high_reported",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "reported_tests": {
+    "passed": 156,
+    "failed": 0,
+    "skipped": 0,
+    "tap_sha256_prefix": "a206997b",
+    "full_tap_supplied": false
+  },
+  "source_matching": "Owner reports all 56 .mjs and protected inputs matched; no raw independent source inventory supplied",
+  "new_F027_F030_changes_covered": false,
+  "public_execution_authorised": false,
+  "results": null
+}

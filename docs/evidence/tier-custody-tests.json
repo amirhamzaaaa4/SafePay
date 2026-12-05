@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-11-27T07:39:16.001060+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "kind": "author_run_offline_mock_tier_custody_tests",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs",
+    "tools/test/public-tooling.test.mjs",
+    "tools/test/tooling-review-fixes.test.mjs",
+    "tools/test/rpc-probe.test.mjs",
+    "tools/test/tier-custody.test.mjs"
+  ],
+  "passed": 156,
+  "failed": 0,
+  "skipped": 0,
+  "previous_tests": 130,
+  "added_tests": 26,
+  "tap_sha256": "d75d499bb3e41e67ef8813464e3ffd78239d7bd820fae829eb44bc7db2fdf98f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "real_signatures": false,
+  "viem_loaded": false,
+  "real_public_rpc": false,
+  "library_install": false,
+  "dedicated_account_creation": false,
+  "crypto_test_keys": "random throwaway keys only; in-memory and encrypted OS temp fixtures, never repo plaintext",
+  "contract_suite_rerun": false,
+  "fork_rerun": false,
+  "independent_review_of_new_code": "pending",
+  "results": null
+}

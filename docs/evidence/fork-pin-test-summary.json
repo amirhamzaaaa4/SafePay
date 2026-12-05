@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-11-26T14:44:52.504362+00:00",
+  "tests": 31,
+  "passed": 31,
+  "failed": 0,
+  "new_fork_pin_cases": 12,
+  "existing_probe_cases": 19,
+  "network_used": false,
+  "source_sha256": {
+    "tools/check-fork.mjs": "af13bad47441c5505dc2d6f72ed64985adc804558d12f54769cb9f5268183ba1",
+    "tools/lib/fork-pin.mjs": "ccb5202ac758c9e816d74ee3f6568bc609b0f45c8b0ee0d5753f7133eeb8ed37",
+    "tools/lib/rpc-read-client.mjs": "eafbb9125127ad23c9c083eed5f0d07beb8fdccbb386069f0a443ea76e85077d",
+    "tools/test/fork-pin.test.mjs": "a666d8aea73e6dba15ea17c23ef64cd70e7115be2c408d381eada5e28e19eff4",
+    "tools/test/rpc-probe.test.mjs": "5e91316d1cb1a2b005ecef8a2783346be09fad6f0a829af35c0e49eecc10ffe5"
+  },
+  "tap_sha256": "a4a5572938a92c49384b411dbe6d78a31219590bc6f0bceb64daf789d1bd761e",
+  "limitations": "Mocked network tests only; no actual fork, signer or broadcast. Separate integration fixture uses mocked wrong-chain RPC."
+}

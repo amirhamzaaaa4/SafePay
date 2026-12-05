@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: fork pin checks fixed chain before exact historical header
+ok 1 - fork pin checks fixed chain before exact historical header
+  ---
+  duration_ms: 38.5885
+  type: 'test'
+  ...
+# Subtest: fork pin retries a transient header timeout and preserves failed attempt
+ok 2 - fork pin retries a transient header timeout and preserves failed attempt
+  ---
+  duration_ms: 1.7109
+  type: 'test'
+  ...
+# Subtest: fork pin bounds persistent timeout retries and never returns success
+ok 3 - fork pin bounds persistent timeout retries and never returns success
+  ---
+  duration_ms: 0.8766
+  type: 'test'
+  ...
+# Subtest: fork pin retains DNS diagnosis instead of calling it a test failure
+ok 4 - fork pin retains DNS diagnosis instead of calling it a test failure
+  ---
+  duration_ms: 1.0507
+  type: 'test'
+  ...
+# Subtest: wrong chain stops before any header read
+ok 5 - wrong chain stops before any header read
+  ---
+  duration_ms: 0.8745
+  type: 'test'
+  ...
+# Subtest: wrong pinned number fails closed without treating it as transient
+ok 6 - wrong pinned number fails closed without treating it as transient
+  ---
+  duration_ms: 1.0784
+  type: 'test'
+  ...
+# Subtest: wrong pinned hash fails closed without treating it as transient
+ok 7 - wrong pinned hash fails closed without treating it as transient
+  ---
+  duration_ms: 0.9123
+  type: 'test'
+  ...
+# Subtest: wrong JSON-RPC request ID fails without retry
+ok 8 - wrong JSON-RPC request ID fails without retry
+  ---
+  duration_ms: 0.7543
+  type: 'test'
+  ...
+# Subtest: temporary HTTP failure retries while preserving the original status
+ok 9 - temporary HTTP failure retries while preserving the original status
+  ---
+  duration_ms: 0.8091
+  type: 'test'
+  ...
+# Subtest: each pending attempt is checkpointed before the network request
+ok 10 - each pending attempt is checkpointed before the network request
+  ---
+  duration_ms: 0.579
+  type: 'test'
+  ...
+# Subtest: 60-second phase budget bounds slow successful chain read plus header retries
+ok 11 - 60-second phase budget bounds slow successful chain read plus header retries
+  ---
+  duration_ms: 1.6684
+  type: 'test'
+  ...
+# Subtest: missing or malformed expected hash cannot create a successful pin
+ok 12 - missing or malformed expected hash cannot create a successful pin
+  ---
+  duration_ms: 0.6004
+  type: 'test'
+  ...
+# Subtest: read methods only and fixed official endpoint
+ok 13 - read methods only and fixed official endpoint
+  ---
+  duration_ms: 37.1928
+  type: 'test'
+  ...
+# Subtest: timeout retries are bounded and every failure is recorded
+ok 14 - timeout retries are bounded and every failure is recorded
+  ---
+  duration_ms: 0.7742
+  type: 'test'
+  ...
+# Subtest: DNS failure stays distinct from server timeout
+ok 15 - DNS failure stays distinct from server timeout
+  ---
+  duration_ms: 0.7611
+  type: 'test'
+  ...
+# Subtest: temporary HTTP failure can retry without hiding original response
+ok 16 - temporary HTTP failure can retry without hiding original response
+  ---
+  duration_ms: 1.8196
+  type: 'test'
+  ...
+# Subtest: JSON-RPC errors and wrong request IDs are not silently accepted
+ok 17 - JSON-RPC errors and wrong request IDs are not silently accepted
+  ---
+  duration_ms: 2.0928
+  type: 'test'
+  ...
+# Subtest: hard run budget stops retries and clamps the last request timeout
+ok 18 - hard run budget stops retries and clamps the last request timeout
+  ---
+  duration_ms: 2.3489
+  type: 'test'
+  ...
+# Subtest: a successful response arriving beyond the run budget is rejected
+ok 19 - a successful response arriving beyond the run budget is rejected
+  ---
+  duration_ms: 2.1691
+  type: 'test'
+  ...
+# Subtest: one slow read cannot consume the entire run budget
+ok 20 - one slow read cannot consume the entire run budget
+  ---
+  duration_ms: 0.8844
+  type: 'test'
+  ...
+# Subtest: concurrent calls are rejected rather than sent together
+ok 21 - concurrent calls are rejected rather than sent together
+  ---
+  duration_ms: 0.7677
+  type: 'test'
+  ...
+# Subtest: pending attempt checkpoint occurs before the network call
+ok 22 - pending attempt checkpoint occurs before the network call
+  ---
+  duration_ms: 0.8936
+  type: 'test'
+  ...
+# Subtest: limits cannot be widened beyond configured bounds
+ok 23 - limits cannot be widened beyond configured bounds
+  ---
+  duration_ms: 0.4538
+  type: 'test'
+  ...
+# Subtest: saved proxy bytecode independently hashes to the saved partial result
+ok 24 - saved proxy bytecode independently hashes to the saved partial result
+  ---
+  duration_ms: 3.5086
+  type: 'test'
+  ...
+# Subtest: runtime slot analysis selects both ZeppelinOS SLOAD constants
+ok 25 - runtime slot analysis selects both ZeppelinOS SLOAD constants
+  ---
+  duration_ms: 0.8868
+  type: 'test'
+  ...
+# Subtest: address-word decoding does not invent zero or malformed addresses
+ok 26 - address-word decoding does not invent zero or malformed addresses
+  ---
+  duration_ms: 0.2756
+  type: 'test'
+  ...
+# Subtest: mock success corroborates slots/getters/code/pin but never closes F-008
+ok 27 - mock success corroborates slots/getters/code/pin but never closes F-008
+  ---
+  duration_ms: 5.2147
+  type: 'test'
+  ...
+# Subtest: failed storage reads preserve getters and permit later metadata reads
+ok 28 - failed storage reads preserve getters and permit later metadata reads
+  ---
+  duration_ms: 1.1156
+  type: 'test'
+  ...
+# Subtest: conflicting getter and slot cannot identify proxy controllers
+ok 29 - conflicting getter and slot cannot identify proxy controllers
+  ---
+  duration_ms: 0.786
+  type: 'test'
+  ...
+# Subtest: pin change invalidates identity evidence
+ok 30 - pin change invalidates identity evidence
+  ---
+  duration_ms: 0.786
+  type: 'test'
+  ...
+# Subtest: wrong chain stops before token or storage reads
+ok 31 - wrong chain stops before token or storage reads
+  ---
+  duration_ms: 0.3715
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 222.8988

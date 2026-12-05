@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-11-26T14:35:33.711Z",
+  "status": "blocked_or_failed",
+  "f008_status": "OPEN_pending_pinned_fork_or_independent_review",
+  "results": null,
+  "local_simulation_only": true,
+  "remote_rpc_read_only": true,
+  "signing": false,
+  "broadcast": false,
+  "public_transfers": false,
+  "source_commit": null,
+  "probe_sha256": "e847333b9522cb518278cdc9b93f8659d0164dbc99a5d13af92f47dae71416b7",
+  "requested_block": 4161683,
+  "recorded_probe_block_hash": "0xb6e7a3ad93541e0a0c10f39ea3d2a9db0393692248adf0ca979d7e4d817f061a",
+  "live_pin_before": {
+    "ok": false,
+    "error": "TimeoutError"
+  },
+  "live_pin_after": {
+    "ok": false,
+    "not_run": true
+  },
+  "source_sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/test/helpers/TestBase.sol": "2bd9e94cfdff3f3cbc3683d47b382d521c896b8c14503a9b54ef1fb823f3a891",
+    "contracts/test/fork/RealTokenFork.t.sol": "db7a361d2ac2a733b5e4911f0c89ca5d98390d1cdff6a1e3a2e793cd20aa1a94",
+    "contracts/foundry.toml": "fb04c934ef32b77af8dd1786d9d9bf8361b6e9188bbfbcb7dfda727c742889d2",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63"
+  },
+  "tests": [],
+  "process_error": "PIN_RECHECK_FAILED",
+  "exit_code": null,
+  "source_unchanged": true
+}

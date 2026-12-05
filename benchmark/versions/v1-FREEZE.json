@@ -1,0 +1,8 @@
+{
+  "spec": "benchmark/scenarios.json",
+  "sha256": "5ad9b27243d7726cc3600b7dc1298aa750b015b12063c1aa95e79da42550e13e",
+  "frozen_at": "2026-11-26T07:50:41.961584+00:00",
+  "approval": "User authorised proceeding after Phase 0; 2026-11-26",
+  "change_policy": "Do not alter silently. Version changes explicitly and rerun affected results.",
+  "results": "not_run"
+}

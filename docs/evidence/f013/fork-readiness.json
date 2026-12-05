@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-11-26T14:31:40.468Z",
+  "rpc": "https://rpc-test.qday.info",
+  "method": "eth_getBlockByNumber",
+  "block": 4161683,
+  "fork_run": false,
+  "signing": false,
+  "broadcast": false,
+  "status": "blocked_rpc_read",
+  "error": "ENOTFOUND"
+}

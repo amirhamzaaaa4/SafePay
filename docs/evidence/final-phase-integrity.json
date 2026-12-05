@@ -1,0 +1,316 @@
+{
+  "head": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "headUnchanged": true,
+  "stagedFiles": [],
+  "protectedFilesChecked": 126,
+  "protectedDifferences": [],
+  "publicInputsChecked": 45,
+  "publicInputsUnchanged": true,
+  "publicInputs": [
+    {
+      "path": "split-plans-OGrxmx/Tier0.json",
+      "sha256": "43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3",
+      "unchanged": true,
+      "bytes": 110756
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/checkpoint.json",
+      "sha256": "ddaa611234bd405d2961b094b63df57a6c1943958f7044b5b0f239a6bbfb7ace",
+      "unchanged": true,
+      "bytes": 391054
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-0-complete.json",
+      "sha256": "98bb18db90aadf96130e505f90f0f2e03a2b292c9854c1f2ea3a2871cc07e210",
+      "unchanged": true,
+      "bytes": 11118
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-1-complete.json",
+      "sha256": "7b3e400f221a9668743c330872248171a9023903bf8fa2eea64766ea3cb772f9",
+      "unchanged": true,
+      "bytes": 5685
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-2-complete.json",
+      "sha256": "5c0271714515a05e1555364c7a1e71e1a2e7696b598969fea4dcbecb58cb4e5d",
+      "unchanged": true,
+      "bytes": 6709
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-3-complete.json",
+      "sha256": "7ca21ecfffeb28632485fefb523decce3795f7c2bc110329498020321227d307",
+      "unchanged": true,
+      "bytes": 5685
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-4-complete.json",
+      "sha256": "2a78bedcb9af341eb392b58f3cc6ce4338dd9b0dea31a69d60292a20f2f9c611",
+      "unchanged": true,
+      "bytes": 5685
+    },
+    {
+      "path": "Tier0-43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3/fixture-5-complete.json",
+      "sha256": "a0360c71f7a2781624e81721109a9a48b410cdbaf10e44a6f7ab42ea9660842c",
+      "unchanged": true,
+      "bytes": 6709
+    },
+    {
+      "path": "split-plans-OGrxmx/Tier1A.json",
+      "sha256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4",
+      "unchanged": true,
+      "bytes": 168626
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/checkpoint.json",
+      "sha256": "e42860307c6f4cdfc3f6c77acf30f6105c55e6e2cb5c169edb81a6afd14bdb24",
+      "unchanged": true,
+      "bytes": 1091309
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-0-complete.json",
+      "sha256": "a2310c9405252d586821b80c15e2f01e204065b3615c12748572788d8ec4d061",
+      "unchanged": true,
+      "bytes": 5685
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-1-complete.json",
+      "sha256": "146224eda79885ac7f8c9ae35b6336469bc2aca9daf2761665b9eee0a13c0af4",
+      "unchanged": true,
+      "bytes": 5686
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-2-complete.json",
+      "sha256": "509f1e1f1c1f581e554ab240affe5ceabe8de6e6a150a5c8c84141b8d12fe09b",
+      "unchanged": true,
+      "bytes": 6711
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-3-complete.json",
+      "sha256": "b8a970b4b171e77be30c8900ad45a6c65be41a733e9ce66e799386b90eb9d191",
+      "unchanged": true,
+      "bytes": 5680
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-4-complete.json",
+      "sha256": "5f805d8cf5b34b371839f2dc67a289a0b6aa952d26058e319275f3bcfae782b9",
+      "unchanged": true,
+      "bytes": 4936
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-5-complete.json",
+      "sha256": "1f096f62ca04963d74607a3391d2c92752457bf160129eab81352c743d72b776",
+      "unchanged": true,
+      "bytes": 6711
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-6-complete.json",
+      "sha256": "ba928f9789f5f8229660fc0c7c821fee2e3b1bc0afb7a2947aad1fd8c42548c6",
+      "unchanged": true,
+      "bytes": 5686
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-7-complete.json",
+      "sha256": "6c61d49de3ac6e2b971afc15bc3b912bcc81f74c3d1af1499506919f645f82f2",
+      "unchanged": true,
+      "bytes": 5687
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-8-complete.json",
+      "sha256": "49b572042dab6c5c74bb885bab841e5c2e1892760a778e67089ab5d528987260",
+      "unchanged": true,
+      "bytes": 6711
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-9-complete.json",
+      "sha256": "7bc26ae436b08c287ef76e6d85aa829452c1a1ac613f9d28c49c12faf1780722",
+      "unchanged": true,
+      "bytes": 10403
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-10-complete.json",
+      "sha256": "608a68980bb59e1b1e73c11556ebc50547360ce8b43304f0a1ae9116612efad6",
+      "unchanged": true,
+      "bytes": 10404
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-11-complete.json",
+      "sha256": "e5096c33e13ab3ce11ae56c331f6a15678657394dc362fa926f0dabc69072c7d",
+      "unchanged": true,
+      "bytes": 3606
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-12-complete.json",
+      "sha256": "5bfdd1bf6d986175483cb7b91baa2a74013252e7b791d3a9120b9909d5314fdf",
+      "unchanged": true,
+      "bytes": 5689
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-13-complete.json",
+      "sha256": "faf9a8c24148960761edbbb6db890687a47d0e768ade195f6fb07708e77d8644",
+      "unchanged": true,
+      "bytes": 5690
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-14-complete.json",
+      "sha256": "56d1289a76f7c0c54e29ecece68cbea541f5136a2fdd6c8031bd106ad5f84527",
+      "unchanged": true,
+      "bytes": 5773
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-15-complete.json",
+      "sha256": "be3847a3dc19b7f2d88fdf310b88e183651b008535e8aec627a85b3948a2696e",
+      "unchanged": true,
+      "bytes": 5676
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-16-complete.json",
+      "sha256": "e089556a7a1f166e7cc9d4c203d256433fdea79fdd3dca576254de62edd01543",
+      "unchanged": true,
+      "bytes": 5677
+    },
+    {
+      "path": "Tier1A-4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4/fixture-17-complete.json",
+      "sha256": "6b3773c34ab7b69a61b83a45bbf9f92244ab8ddeb48d0ae9844a9244f6b5b6df",
+      "unchanged": true,
+      "bytes": 6701
+    },
+    {
+      "path": "split-plans-OGrxmx/Tier1B.json",
+      "sha256": "2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca",
+      "unchanged": true,
+      "bytes": 151437
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/checkpoint.json",
+      "sha256": "a802a1a7a76177982e236789a43bf8e35fea0e4e146e6df616edcc811efbc358",
+      "unchanged": true,
+      "bytes": 794543
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-0-complete.json",
+      "sha256": "15ba0078ac18faa6367538ae10715a3dc9e7823f88e22958a12f544bbddd0963",
+      "unchanged": true,
+      "bytes": 5353
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-1-complete.json",
+      "sha256": "a8fd7498128691bd565f10b792c046475875210a333b62b0b3ae32ded26d77e1",
+      "unchanged": true,
+      "bytes": 4932
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-2-complete.json",
+      "sha256": "65848d139d303ecf92fbac49b1bf36d1c95f22a45055c4035ae957f068c9dadf",
+      "unchanged": true,
+      "bytes": 5764
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-3-complete.json",
+      "sha256": "b13712236673c2f78e9c33fea4fb8c7473de45bf77ac715a16cae46c99588500",
+      "unchanged": true,
+      "bytes": 4932
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-4-complete.json",
+      "sha256": "c8ae62bb717753ece620aca5a2b37c89b72dcffe3b0a8118c363253e8653e2f8",
+      "unchanged": true,
+      "bytes": 4932
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-5-complete.json",
+      "sha256": "0580c7826286373f020afad64fef4aa1ba0e0b40a3f3ae108b99c2767e1541e4",
+      "unchanged": true,
+      "bytes": 5764
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-6-complete.json",
+      "sha256": "e4d7188e2bffb53899fef9415c3820a0c38ab1c46843cbdc1bf812b4a6811f2f",
+      "unchanged": true,
+      "bytes": 4931
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-7-complete.json",
+      "sha256": "0b55a312969db96cd2f5bb59bd05beddb74d30ef91c25add781d6d3476125be1",
+      "unchanged": true,
+      "bytes": 4932
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-8-complete.json",
+      "sha256": "77bce9a4f4cbfdf70fda6edf672ce3ce89864293fa461493a438925ce6ddf781",
+      "unchanged": true,
+      "bytes": 5764
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-9-complete.json",
+      "sha256": "10802917c6335aa717dfaa83f66c41996a590c804219c54985dd4e1b750cffef",
+      "unchanged": true,
+      "bytes": 5758
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-10-complete.json",
+      "sha256": "d25622f87595955e6f27a4ad4b927a7ea5e8deac976d1af31109d972981162fa",
+      "unchanged": true,
+      "bytes": 5758
+    },
+    {
+      "path": "Tier1B-2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca/fixture-11-complete.json",
+      "sha256": "cfe05e48a17337d503b27f4f64bf384837b475643639c592cbd34e315756d380",
+      "unchanged": true,
+      "bytes": 5758
+    },
+    {
+      "path": "s04c-rerun-plan-yemHwR/Tier1A-S04C-Rerun.json",
+      "sha256": "306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492",
+      "unchanged": true,
+      "bytes": 42781
+    },
+    {
+      "path": "Tier1A-S04C-Rerun-306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492/checkpoint.json",
+      "sha256": "c0e2f9f7be04ba3b4c5b36d38a0c6d7d80a453b76a2e888323c6e22c5bf5d0da",
+      "unchanged": true,
+      "bytes": 86995
+    },
+    {
+      "path": "Tier1A-S04C-Rerun-306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492/fixture-0-complete.json",
+      "sha256": "88c9fe367c44bbd7af8a7ec0aa063fe6af3866c2f373643857272921490496d6",
+      "unchanged": true,
+      "bytes": 11513
+    }
+  ],
+  "snapshots": [
+    {
+      "campaign": "tier0",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "evidenceDigest": "3ac1d0aa987027061c41378ce1316160a3605d1ff5631fb105c99e83ce300e90",
+      "inputDigestMatches": true,
+      "snapshotHashMatches": true,
+      "approvalPending": true
+    },
+    {
+      "campaign": "tier1a",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "evidenceDigest": "d4ecb58c9651fca84e752760bc2b45beb00c035a8f3cdc33b25e081514888b20",
+      "inputDigestMatches": true,
+      "snapshotHashMatches": true,
+      "approvalPending": true
+    },
+    {
+      "campaign": "tier1b",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "evidenceDigest": "63760ce2ca2b6546f14a667a7863f65b4f68716ee6d96fb7a9584fbe4820d790",
+      "inputDigestMatches": true,
+      "snapshotHashMatches": true,
+      "approvalPending": true
+    },
+    {
+      "campaign": "s04c-rerun",
+      "sourceCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+      "evidenceDigest": "0cd80ffb4bb545065d7534b890ff8b473379bcef2004c053ac015e0a41083125",
+      "inputDigestMatches": true,
+      "snapshotHashMatches": true,
+      "approvalPending": true
+    }
+  ],
+  "scope": "Only the 45 previously inventoried public plan/checkpoint/fixture files under authorised campaign-state were re-read. No keystores, external account configuration or other sibling files were opened."
+}

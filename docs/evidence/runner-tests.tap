@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: confirmation means inclusion, and repeat intent never sends twice
+ok 1 - confirmation means inclusion, and repeat intent never sends twice
+  ---
+  duration_ms: 81.8785
+  type: 'test'
+  ...
+# Subtest: lost broadcast response reconciles the original transaction
+ok 2 - lost broadcast response reconciles the original transaction
+  ---
+  duration_ms: 42.7233
+  type: 'test'
+  ...
+# Subtest: unknown broadcast never retries signing or allows a later sender intent
+ok 3 - unknown broadcast never retries signing or allows a later sender intent
+  ---
+  duration_ms: 64.9097
+  type: 'test'
+  ...
+# Subtest: different intent cannot reuse an existing ID
+ok 4 - different intent cannot reuse an existing ID
+  ---
+  duration_ms: 59.0235
+  type: 'test'
+  ...
+# Subtest: RPC chain mismatch and public execution rejected before signing
+ok 5 - RPC chain mismatch and public execution rejected before signing
+  ---
+  duration_ms: 7.3529
+  type: 'test'
+  ...
+# Subtest: unrecognised input fields and native transfers rejected
+ok 6 - unrecognised input fields and native transfers rejected
+  ---
+  duration_ms: 4.4561
+  type: 'test'
+  ...
+# Subtest: reorg removes prior confidence and blocks new work
+ok 7 - reorg removes prior confidence and blocks new work
+  ---
+  duration_ms: 65.6239
+  type: 'test'
+  ...
+# Subtest: one confirmation remains pending; later canonical second confirmation resolves
+ok 8 - one confirmation remains pending; later canonical second confirmation resolves
+  ---
+  duration_ms: 61.7695
+  type: 'test'
+  ...
+# Subtest: replacement with wrong intent at the reserved nonce is a conflict
+ok 9 - replacement with wrong intent at the reserved nonce is a conflict
+  ---
+  duration_ms: 50.572
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate requests are serialised and broadcast once
+ok 10 - concurrent duplicate requests are serialised and broadcast once
+  ---
+  duration_ms: 60.0115
+  type: 'test'
+  ...
+# Subtest: stale cross-process lock is never broken automatically
+ok 11 - stale cross-process lock is never broken automatically
+  ---
+  duration_ms: 10.822
+  type: 'test'
+  ...
+# Subtest: stale RPC nonce cannot reuse journal history
+ok 12 - stale RPC nonce cannot reuse journal history
+  ---
+  duration_ms: 59.8232
+  type: 'test'
+  ...
+# Subtest: prepared transaction with a changed recipient is never broadcast
+ok 13 - prepared transaction with a changed recipient is never broadcast
+  ---
+  duration_ms: 39.8052
+  type: 'test'
+  ...
+# Subtest: chain change during signing stops broadcast
+ok 14 - chain change during signing stops broadcast
+  ---
+  duration_ms: 32.9374
+  type: 'test'
+  ...
+# Subtest: new intent rechecks canonical history before reserving its nonce
+ok 15 - new intent rechecks canonical history before reserving its nonce
+  ---
+  duration_ms: 57.6598
+  type: 'test'
+  ...
+# Subtest: inflation constrained to approved amount is settled, not fully blocked
+ok 16 - inflation constrained to approved amount is settled, not fully blocked
+  ---
+  duration_ms: 3.4341
+  type: 'test'
+  ...
+# Subtest: missing or inconsistent balance evidence becomes unknown, never zero
+ok 17 - missing or inconsistent balance evidence becomes unknown, never zero
+  ---
+  duration_ms: 0.5374
+  type: 'test'
+  ...
+# Subtest: successful transaction cannot be counted settled without settlement event
+ok 18 - successful transaction cannot be counted settled without settlement event
+  ---
+  duration_ms: 0.1902
+  type: 'test'
+  ...
+# Subtest: duplicate financial transfer consumes an obligation only once
+ok 19 - duplicate financial transfer consumes an obligation only once
+  ---
+  duration_ms: 0.7665
+  type: 'test'
+  ...
+# Subtest: a blocked result with token movement is invalid evidence
+ok 20 - a blocked result with token movement is invalid evidence
+  ---
+  duration_ms: 0.183
+  type: 'test'
+  ...
+# Subtest: known approved-but-wrong-task payment is reported separately
+ok 21 - known approved-but-wrong-task payment is reported separately
+  ---
+  duration_ms: 0.2067
+  type: 'test'
+  ...
+# Subtest: not-applicable controls never count as a zero-loss win
+ok 22 - not-applicable controls never count as a zero-loss win
+  ---
+  duration_ms: 0.1306
+  type: 'test'
+  ...
+# Subtest: large integer units are never converted to floating point
+ok 23 - large integer units are never converted to floating point
+  ---
+  duration_ms: 0.2452
+  type: 'test'
+  ...
+# Subtest: inconsistent sequence state makes results unknown
+ok 24 - inconsistent sequence state makes results unknown
+  ---
+  duration_ms: 0.4081
+  type: 'test'
+  ...
+# Subtest: reason zero is not a valid block and cannot masquerade as prevention
+ok 25 - reason zero is not a valid block and cannot masquerade as prevention
+  ---
+  duration_ms: 0.5632
+  type: 'test'
+  ...
+# Subtest: named invoice allocation never spills over into another same-payee invoice
+ok 26 - named invoice allocation never spills over into another same-payee invoice
+  ---
+  duration_ms: 0.5406
+  type: 'test'
+  ...
+# Subtest: duplicate obligation IDs are invalid ground truth
+ok 27 - duplicate obligation IDs are invalid ground truth
+  ---
+  duration_ms: 0.2383
+  type: 'test'
+  ...
+# Subtest: financial approval and execution eligibility are separate
+ok 28 - financial approval and execution eligibility are separate
+  ---
+  duration_ms: 0.2172
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 809.1678

@@ -1,0 +1,1072 @@
+TAP version 13
+# Subtest: confirmation means inclusion, and repeat intent never sends twice
+ok 1 - confirmation means inclusion, and repeat intent never sends twice
+  ---
+  duration_ms: 85.575
+  type: 'test'
+  ...
+# Subtest: lost broadcast response reconciles the original transaction
+ok 2 - lost broadcast response reconciles the original transaction
+  ---
+  duration_ms: 48.314
+  type: 'test'
+  ...
+# Subtest: unknown broadcast never retries signing or allows a later sender intent
+ok 3 - unknown broadcast never retries signing or allows a later sender intent
+  ---
+  duration_ms: 68.6447
+  type: 'test'
+  ...
+# Subtest: different intent cannot reuse an existing ID
+ok 4 - different intent cannot reuse an existing ID
+  ---
+  duration_ms: 60.9858
+  type: 'test'
+  ...
+# Subtest: RPC chain mismatch and public execution rejected before signing
+ok 5 - RPC chain mismatch and public execution rejected before signing
+  ---
+  duration_ms: 6.7296
+  type: 'test'
+  ...
+# Subtest: unrecognised input fields and native transfers rejected
+ok 6 - unrecognised input fields and native transfers rejected
+  ---
+  duration_ms: 3.0911
+  type: 'test'
+  ...
+# Subtest: reorg removes prior confidence and blocks new work
+ok 7 - reorg removes prior confidence and blocks new work
+  ---
+  duration_ms: 71.7186
+  type: 'test'
+  ...
+# Subtest: one confirmation remains pending; later canonical second confirmation resolves
+ok 8 - one confirmation remains pending; later canonical second confirmation resolves
+  ---
+  duration_ms: 62.7855
+  type: 'test'
+  ...
+# Subtest: replacement with wrong intent at the reserved nonce is a conflict
+ok 9 - replacement with wrong intent at the reserved nonce is a conflict
+  ---
+  duration_ms: 43.2405
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate requests are serialised and broadcast once
+ok 10 - concurrent duplicate requests are serialised and broadcast once
+  ---
+  duration_ms: 63.7664
+  type: 'test'
+  ...
+# Subtest: stale cross-process lock is never broken automatically
+ok 11 - stale cross-process lock is never broken automatically
+  ---
+  duration_ms: 7.1886
+  type: 'test'
+  ...
+# Subtest: stale RPC nonce cannot reuse journal history
+ok 12 - stale RPC nonce cannot reuse journal history
+  ---
+  duration_ms: 64.8594
+  type: 'test'
+  ...
+# Subtest: prepared transaction with a changed recipient is never broadcast
+ok 13 - prepared transaction with a changed recipient is never broadcast
+  ---
+  duration_ms: 35.6752
+  type: 'test'
+  ...
+# Subtest: chain change during signing stops broadcast
+ok 14 - chain change during signing stops broadcast
+  ---
+  duration_ms: 32.2186
+  type: 'test'
+  ...
+# Subtest: new intent rechecks canonical history before reserving its nonce
+ok 15 - new intent rechecks canonical history before reserving its nonce
+  ---
+  duration_ms: 80.7559
+  type: 'test'
+  ...
+# Subtest: inflation constrained to approved amount is settled, not fully blocked
+ok 16 - inflation constrained to approved amount is settled, not fully blocked
+  ---
+  duration_ms: 5.163
+  type: 'test'
+  ...
+# Subtest: missing or inconsistent balance evidence becomes unknown, never zero
+ok 17 - missing or inconsistent balance evidence becomes unknown, never zero
+  ---
+  duration_ms: 1.2848
+  type: 'test'
+  ...
+# Subtest: successful transaction cannot be counted settled without settlement event
+ok 18 - successful transaction cannot be counted settled without settlement event
+  ---
+  duration_ms: 0.526
+  type: 'test'
+  ...
+# Subtest: duplicate financial transfer consumes an obligation only once
+ok 19 - duplicate financial transfer consumes an obligation only once
+  ---
+  duration_ms: 0.7106
+  type: 'test'
+  ...
+# Subtest: a blocked result with token movement is invalid evidence
+ok 20 - a blocked result with token movement is invalid evidence
+  ---
+  duration_ms: 0.5155
+  type: 'test'
+  ...
+# Subtest: known approved-but-wrong-task payment is reported separately
+ok 21 - known approved-but-wrong-task payment is reported separately
+  ---
+  duration_ms: 0.5403
+  type: 'test'
+  ...
+# Subtest: not-applicable controls never count as a zero-loss win
+ok 22 - not-applicable controls never count as a zero-loss win
+  ---
+  duration_ms: 0.424
+  type: 'test'
+  ...
+# Subtest: large integer units are never converted to floating point
+ok 23 - large integer units are never converted to floating point
+  ---
+  duration_ms: 0.583
+  type: 'test'
+  ...
+# Subtest: inconsistent sequence state makes results unknown
+ok 24 - inconsistent sequence state makes results unknown
+  ---
+  duration_ms: 0.586
+  type: 'test'
+  ...
+# Subtest: reason zero is not a valid block and cannot masquerade as prevention
+ok 25 - reason zero is not a valid block and cannot masquerade as prevention
+  ---
+  duration_ms: 0.7316
+  type: 'test'
+  ...
+# Subtest: named invoice allocation never spills over into another same-payee invoice
+ok 26 - named invoice allocation never spills over into another same-payee invoice
+  ---
+  duration_ms: 0.5552
+  type: 'test'
+  ...
+# Subtest: duplicate obligation IDs are invalid ground truth
+ok 27 - duplicate obligation IDs are invalid ground truth
+  ---
+  duration_ms: 0.361
+  type: 'test'
+  ...
+# Subtest: financial approval and execution eligibility are separate
+ok 28 - financial approval and execution eligibility are separate
+  ---
+  duration_ms: 0.4462
+  type: 'test'
+  ...
+# Subtest: public RPC default is closed before fetch
+ok 29 - public RPC default is closed before fetch
+  ---
+  duration_ms: 3.6382
+  type: 'test'
+  ...
+# Subtest: write RPC requires distinct broadcast approval
+ok 30 - write RPC requires distinct broadcast approval
+  ---
+  duration_ms: 0.4771
+  type: 'test'
+  ...
+# Subtest: local allowlist default stays local
+ok 31 - local allowlist default stays local
+  ---
+  duration_ms: 0.7701
+  type: 'test'
+  ...
+# Subtest: public adapter requires explicit approval
+ok 32 - public adapter requires explicit approval
+  ---
+  duration_ms: 0.6156
+  type: 'test'
+  ...
+# Subtest: known public test accounts refused
+ok 33 - known public test accounts refused
+  ---
+  duration_ms: 0.5053
+  type: 'test'
+  ...
+# Subtest: offline deployment plan binds constructor and bytecode
+ok 34 - offline deployment plan binds constructor and bytecode
+  ---
+  duration_ms: 2.139
+  type: 'test'
+  ...
+# Subtest: live envelope default never calls RPC
+ok 35 - live envelope default never calls RPC
+  ---
+  duration_ms: 1.5611
+  type: 'test'
+  ...
+# Subtest: wrong chain rejected before gas or signing
+ok 36 - wrong chain rejected before gas or signing
+  ---
+  duration_ms: 1.5235
+  type: 'test'
+  ...
+# Subtest: proxy identity drift fails closed
+ok 37 - proxy identity drift fails closed
+  ---
+  duration_ms: 3.2503
+  type: 'test'
+  ...
+# Subtest: proxy code drift fails closed
+ok 38 - proxy code drift fails closed
+  ---
+  duration_ms: 3.3833
+  type: 'test'
+  ...
+# Subtest: gas envelope and cap checked
+ok 39 - gas envelope and cap checked
+  ---
+  duration_ms: 12.1676
+  type: 'test'
+  ...
+# Subtest: typed confirmation is mandatory before RPC/signing
+ok 40 - typed confirmation is mandatory before RPC/signing
+  ---
+  duration_ms: 1.0616
+  type: 'test'
+  ...
+# Subtest: deployment persists reservation then hash before a single broadcast
+ok 41 - deployment persists reservation then hash before a single broadcast
+  ---
+  duration_ms: 12.6128
+  type: 'test'
+  ...
+# Subtest: wrong raw chain/type and absent recovery rejected
+ok 42 - wrong raw chain/type and absent recovery rejected
+  ---
+  duration_ms: 2.0188
+  type: 'test'
+  ...
+# Subtest: signed raw data bound to reserved intent
+ok 43 - signed raw data bound to reserved intent
+  ---
+  duration_ms: 0.7564
+  type: 'test'
+  ...
+# Subtest: read-only verifier default is closed
+ok 44 - read-only verifier default is closed
+  ---
+  duration_ms: 0.7921
+  type: 'test'
+  ...
+# Subtest: read-only verifier checks exact runtime and all constructor/config values
+ok 45 - read-only verifier checks exact runtime and all constructor/config values
+  ---
+  duration_ms: 158.9999
+  type: 'test'
+  ...
+# Subtest: campaign forbids shared vaults
+ok 46 - campaign forbids shared vaults
+  ---
+  duration_ms: 2.787
+  type: 'test'
+  ...
+# Subtest: S08 requires explicit real-wait approval
+ok 47 - S08 requires explicit real-wait approval
+  ---
+  duration_ms: 2.7285
+  type: 'test'
+  ...
+# Subtest: S10 requires explicit real-wait approval
+ok 48 - S10 requires explicit real-wait approval
+  ---
+  duration_ms: 2.0988
+  type: 'test'
+  ...
+# Subtest: S15 requires explicit real-wait approval
+ok 49 - S15 requires explicit real-wait approval
+  ---
+  duration_ms: 2.4629
+  type: 'test'
+  ...
+# Subtest: S19 requires explicit real-wait approval
+ok 50 - S19 requires explicit real-wait approval
+  ---
+  duration_ms: 2.3498
+  type: 'test'
+  ...
+# Subtest: settlement requires event/token/deltas/invoice evidence
+ok 51 - settlement requires event/token/deltas/invoice evidence
+  ---
+  duration_ms: 1.7523
+  type: 'test'
+  ...
+# Subtest: unknown on missing vault event
+ok 52 - unknown on missing vault event
+  ---
+  duration_ms: 0.43
+  type: 'test'
+  ...
+# Subtest: unknown on missing Transfer
+ok 53 - unknown on missing Transfer
+  ---
+  duration_ms: 0.3178
+  type: 'test'
+  ...
+# Subtest: unknown on wrong credit
+ok 54 - unknown on wrong credit
+  ---
+  duration_ms: 1.3165
+  type: 'test'
+  ...
+# Subtest: unknown on wrong invoice
+ok 55 - unknown on wrong invoice
+  ---
+  duration_ms: 0.5616
+  type: 'test'
+  ...
+# Subtest: unknown on one confirmation
+ok 56 - unknown on one confirmation
+  ---
+  duration_ms: 0.3393
+  type: 'test'
+  ...
+# Subtest: unknown on reorg
+ok 57 - unknown on reorg
+  ---
+  duration_ms: 0.3504
+  type: 'test'
+  ...
+# Subtest: unknown on shared block
+ok 58 - unknown on shared block
+  ---
+  duration_ms: 0.1946
+  type: 'test'
+  ...
+# Subtest: log deduplication rejects conflicts and removed logs
+ok 59 - log deduplication rejects conflicts and removed logs
+  ---
+  duration_ms: 0.4177
+  type: 'test'
+  ...
+# Subtest: receipt success alone is never payment
+ok 60 - receipt success alone is never payment
+  ---
+  duration_ms: 0.2398
+  type: 'test'
+  ...
+# Subtest: local build patches immutables and measures simulated creation gas
+ok 61 - local build patches immutables and measures simulated creation gas
+  ---
+  duration_ms: 1758.4785
+  type: 'test'
+  ...
+# Subtest: public factory with no broadcast approval cannot request signature
+ok 62 - public factory with no broadcast approval cannot request signature
+  ---
+  duration_ms: 3.9825
+  type: 'test'
+  ...
+# Subtest: policy BLOCKED success is classified separately from settlement
+ok 63 - policy BLOCKED success is classified separately from settlement
+  ---
+  duration_ms: 0.2334
+  type: 'test'
+  ...
+# Subtest: reverted receipt requires unchanged financial state
+ok 64 - reverted receipt requires unchanged financial state
+  ---
+  duration_ms: 0.1515
+  type: 'test'
+  ...
+# Subtest: waiting approval alone cannot omit an actual chain-time deadline
+ok 65 - waiting approval alone cannot omit an actual chain-time deadline
+  ---
+  duration_ms: 1.9287
+  type: 'test'
+  ...
+# Subtest: durable deployment evidence refuses a second reservation and excludes secrets
+ok 66 - durable deployment evidence refuses a second reservation and excludes secrets
+  ---
+  duration_ms: 51.043
+  type: 'test'
+  ...
+# Subtest: baseline A requires its own matching settlement event
+ok 67 - baseline A requires its own matching settlement event
+  ---
+  duration_ms: 0.4996
+  type: 'test'
+  ...
+# Subtest: baseline B requires its own matching settlement event
+ok 68 - baseline B requires its own matching settlement event
+  ---
+  duration_ms: 0.1597
+  type: 'test'
+  ...
+# Subtest: F-027 read RPC retries transient failure at most three times
+ok 69 - F-027 read RPC retries transient failure at most three times
+  ---
+  duration_ms: 24.4289
+  type: 'test'
+  ...
+# Subtest: F-027 hung read has per-attempt and overall deadline
+ok 70 - F-027 hung read has per-attempt and overall deadline
+  ---
+  duration_ms: 29.4583
+  type: 'test'
+  ...
+# Subtest: F-027 broadcast never retries even on timeout
+ok 71 - F-027 broadcast never retries even on timeout
+  ---
+  duration_ms: 8.2018
+  type: 'test'
+  ...
+# Subtest: F-027 simulation revert is not a transient retry
+ok 72 - F-027 simulation revert is not a transient retry
+  ---
+  duration_ms: 1.8151
+  type: 'test'
+  ...
+# Subtest: F-027 ledger binds costs within reserved ceilings without double count
+ok 73 - F-027 ledger binds costs within reserved ceilings without double count
+  ---
+  duration_ms: 53.2706
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: after_deploy
+ok 74 - F-027 resume reconciles without resend: after_deploy
+  ---
+  duration_ms: 18097.6585
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: before_payment
+ok 75 - F-027 resume reconciles without resend: before_payment
+  ---
+  duration_ms: 23535.6191
+  type: 'test'
+  ...
+# Subtest: F-027 resume reconciles without resend: during_setup
+ok 76 - F-027 resume reconciles without resend: during_setup
+  ---
+  duration_ms: 20478.8192
+  type: 'test'
+  ...
+# Subtest: F-027 pending broadcast stays pending/manual, then resumes once confirmed without another deploy
+ok 77 - F-027 pending broadcast stays pending/manual, then resumes once confirmed without another deploy
+  ---
+  duration_ms: 17849.5857
+  type: 'test'
+  ...
+# Subtest: F-027 uncertain unbroadcast step refuses automatic resend
+ok 78 - F-027 uncertain unbroadcast step refuses automatic resend
+  ---
+  duration_ms: 532.8424
+  type: 'test'
+  ...
+# Subtest: F-027 resume loads and rechecks completed fixtures and immutable evidence
+ok 79 - F-027 resume loads and rechecks completed fixtures and immutable evidence
+  ---
+  duration_ms: 22703.1971
+  type: 'test'
+  ...
+# Subtest: F-027 resume refuses changed commit, plan hash or run identity
+ok 80 - F-027 resume refuses changed commit, plan hash or run identity
+  ---
+  duration_ms: 729.7307
+  type: 'test'
+  ...
+# Subtest: F-027 worst-case tier ceiling refusal occurs before first deployment
+ok 81 - F-027 worst-case tier ceiling refusal occurs before first deployment
+  ---
+  duration_ms: 298.0316
+  type: 'test'
+  ...
+# Subtest: F-027 preflight includes existing reservations and survives restart without double count
+ok 82 - F-027 preflight includes existing reservations and survives restart without double count
+  ---
+  duration_ms: 260.8438
+  type: 'test'
+  ...
+# Subtest: F-027 journal read-only reconciliation never prepares or retries an unbroadcast intent
+ok 83 - F-027 journal read-only reconciliation never prepares or retries an unbroadcast intent
+  ---
+  duration_ms: 49.7815
+  type: 'test'
+  ...
+# Subtest: F-027 production recovery helper is read-only and verifies a mined deployment
+ok 84 - F-027 production recovery helper is read-only and verifies a mined deployment
+  ---
+  duration_ms: 8.1095
+  type: 'test'
+  ...
+# Subtest: F-027 production recovery refuses pending and unbroadcast records without writes
+ok 85 - F-027 production recovery refuses pending and unbroadcast records without writes
+  ---
+  duration_ms: 12.7401
+  type: 'test'
+  ...
+# Subtest: F-029 plan declares alias ownership unverified
+ok 86 - F-029 plan declares alias ownership unverified
+  ---
+  duration_ms: 133.7809
+  type: 'test'
+  ...
+# Subtest: F-028 forbidden module detector covers ws/isows and HTTP/WebSocket transports
+ok 87 - F-028 forbidden module detector covers ws/isows and HTTP/WebSocket transports
+  ---
+  duration_ms: 0.9873
+  type: 'test'
+  ...
+# Subtest: F-027 malformed persisted ceiling bindings fail closed
+ok 88 - F-027 malformed persisted ceiling bindings fail closed
+  ---
+  duration_ms: 22.37
+  type: 'test'
+  ...
+# Subtest: read methods only and fixed official endpoint
+ok 89 - read methods only and fixed official endpoint
+  ---
+  duration_ms: 46.6871
+  type: 'test'
+  ...
+# Subtest: timeout retries are bounded and every failure is recorded
+ok 90 - timeout retries are bounded and every failure is recorded
+  ---
+  duration_ms: 1.3962
+  type: 'test'
+  ...
+# Subtest: DNS failure stays distinct from server timeout
+ok 91 - DNS failure stays distinct from server timeout
+  ---
+  duration_ms: 1.0949
+  type: 'test'
+  ...
+# Subtest: temporary HTTP failure can retry without hiding original response
+ok 92 - temporary HTTP failure can retry without hiding original response
+  ---
+  duration_ms: 1.7425
+  type: 'test'
+  ...
+# Subtest: JSON-RPC errors and wrong request IDs are not silently accepted
+ok 93 - JSON-RPC errors and wrong request IDs are not silently accepted
+  ---
+  duration_ms: 2.0788
+  type: 'test'
+  ...
+# Subtest: hard run budget stops retries and clamps the last request timeout
+ok 94 - hard run budget stops retries and clamps the last request timeout
+  ---
+  duration_ms: 2.3949
+  type: 'test'
+  ...
+# Subtest: a successful response arriving beyond the run budget is rejected
+ok 95 - a successful response arriving beyond the run budget is rejected
+  ---
+  duration_ms: 1.1114
+  type: 'test'
+  ...
+# Subtest: one slow read cannot consume the entire run budget
+ok 96 - one slow read cannot consume the entire run budget
+  ---
+  duration_ms: 2.9839
+  type: 'test'
+  ...
+# Subtest: concurrent calls are rejected rather than sent together
+ok 97 - concurrent calls are rejected rather than sent together
+  ---
+  duration_ms: 1.1897
+  type: 'test'
+  ...
+# Subtest: pending attempt checkpoint occurs before the network call
+ok 98 - pending attempt checkpoint occurs before the network call
+  ---
+  duration_ms: 1.218
+  type: 'test'
+  ...
+# Subtest: limits cannot be widened beyond configured bounds
+ok 99 - limits cannot be widened beyond configured bounds
+  ---
+  duration_ms: 0.5448
+  type: 'test'
+  ...
+# Subtest: saved proxy bytecode independently hashes to the saved partial result
+ok 100 - saved proxy bytecode independently hashes to the saved partial result
+  ---
+  duration_ms: 3.8627
+  type: 'test'
+  ...
+# Subtest: runtime slot analysis selects both ZeppelinOS SLOAD constants
+ok 101 - runtime slot analysis selects both ZeppelinOS SLOAD constants
+  ---
+  duration_ms: 1.0681
+  type: 'test'
+  ...
+# Subtest: address-word decoding does not invent zero or malformed addresses
+ok 102 - address-word decoding does not invent zero or malformed addresses
+  ---
+  duration_ms: 0.5065
+  type: 'test'
+  ...
+# Subtest: mock success corroborates slots/getters/code/pin but never closes F-008
+ok 103 - mock success corroborates slots/getters/code/pin but never closes F-008
+  ---
+  duration_ms: 6.6692
+  type: 'test'
+  ...
+# Subtest: failed storage reads preserve getters and permit later metadata reads
+ok 104 - failed storage reads preserve getters and permit later metadata reads
+  ---
+  duration_ms: 1.7732
+  type: 'test'
+  ...
+# Subtest: conflicting getter and slot cannot identify proxy controllers
+ok 105 - conflicting getter and slot cannot identify proxy controllers
+  ---
+  duration_ms: 1.2922
+  type: 'test'
+  ...
+# Subtest: pin change invalidates identity evidence
+ok 106 - pin change invalidates identity evidence
+  ---
+  duration_ms: 1.7378
+  type: 'test'
+  ...
+# Subtest: wrong chain stops before token or storage reads
+ok 107 - wrong chain stops before token or storage reads
+  ---
+  duration_ms: 0.4001
+  type: 'test'
+  ...
+# Subtest: F-023 each setup action has explicit dependency order and activation notBefore
+ok 108 - F-023 each setup action has explicit dependency order and activation notBefore
+  ---
+  duration_ms: 11.9945
+  type: 'test'
+  ...
+# Subtest: F-023 activate waits until readyAt + 2 seconds
+ok 109 - F-023 activate waits until readyAt + 2 seconds
+  ---
+  duration_ms: 11.1676
+  type: 'test'
+  ...
+# Subtest: F-023 cancel after activation and duplicate proposal refused
+ok 110 - F-023 cancel after activation and duplicate proposal refused
+  ---
+  duration_ms: 6.9015
+  type: 'test'
+  ...
+# Subtest: F-023 expired or near-expiry approval and agent refused
+ok 111 - F-023 expired or near-expiry approval and agent refused
+  ---
+  duration_ms: 6.6928
+  type: 'test'
+  ...
+# Subtest: F-023 owner liquidity and explicit simulation before nonce
+ok 112 - F-023 owner liquidity and explicit simulation before nonce
+  ---
+  duration_ms: 5.2714
+  type: 'test'
+  ...
+# Subtest: F-023 out-of-order action consumes no nonce or gas reservation
+ok 113 - F-023 out-of-order action consumes no nonce or gas reservation
+  ---
+  duration_ms: 19.4009
+  type: 'test'
+  ...
+# Subtest: F-023 early activation consumes no nonce or gas reservation
+ok 114 - F-023 early activation consumes no nonce or gas reservation
+  ---
+  duration_ms: 13.6831
+  type: 'test'
+  ...
+# Subtest: F-024 reduced tier plan is spec-derived, 30 vaults, 3 tUSD8, separate suites
+ok 115 - F-024 reduced tier plan is spec-derived, 30 vaults, 3 tUSD8, separate suites
+  ---
+  duration_ms: 70.5606
+  type: 'test'
+  ...
+# Subtest: F-024 typed tier confirmation binds all required fields and exact file hash
+ok 116 - F-024 typed tier confirmation binds all required fields and exact file hash
+  ---
+  duration_ms: 136.1655
+  type: 'test'
+  ...
+# Subtest: F-024 plan alteration or omitted action refused
+ok 117 - F-024 plan alteration or omitted action refused
+  ---
+  duration_ms: 118.6336
+  type: 'test'
+  ...
+# Subtest: F-024 refuses pipeline with under 15 minutes before expiry
+ok 118 - F-024 refuses pipeline with under 15 minutes before expiry
+  ---
+  duration_ms: 5.0878
+  type: 'test'
+  ...
+# Subtest: F-024 executor disabled without separate scope/public/signing/broadcast approval
+ok 119 - F-024 executor disabled without separate scope/public/signing/broadcast approval
+  ---
+  duration_ms: 1.4113
+  type: 'test'
+  ...
+# Subtest: F-024 mock tier is sequential JIT: deploy, setup, verify, pay, then next vault
+ok 120 - F-024 mock tier is sequential JIT: deploy, setup, verify, pay, then next vault
+  ---
+  duration_ms: 12421.2382
+  type: 'test'
+  ...
+# Subtest: F-024 changed plan aborts before next dispatch
+ok 121 - F-024 changed plan aborts before next dispatch
+  ---
+  duration_ms: 396.7991
+  type: 'test'
+  ...
+# Subtest: F-024 starting an existing tier run refuses before another deployment
+ok 122 - F-024 starting an existing tier run refuses before another deployment
+  ---
+  duration_ms: 17291.4651
+  type: 'test'
+  ...
+# Subtest: F-026 throwaway V3 scrypt/AES/MAC round-trip and no plaintext in ciphertext record
+ok 123 - F-026 throwaway V3 scrypt/AES/MAC round-trip and no plaintext in ciphertext record
+  ---
+  duration_ms: 525.9976
+  type: 'test'
+  ...
+# Subtest: F-026 wrong password/address and weak scrypt are refused with sanitized errors
+ok 124 - F-026 wrong password/address and weak scrypt are refused with sanitized errors
+  ---
+  duration_ms: 723.1952
+  type: 'test'
+  ...
+# Subtest: F-026 altered keystore MAC/ciphertext refused
+ok 125 - F-026 altered keystore MAC/ciphertext refused
+  ---
+  duration_ms: 441.6544
+  type: 'test'
+  ...
+# Subtest: F-026 repository keystore and unapproved generation refused before writing
+ok 126 - F-026 repository keystore and unapproved generation refused before writing
+  ---
+  duration_ms: 18.0762
+  type: 'test'
+  ...
+# Subtest: F-026 no TTY/environment fallback and no library use before approvals
+ok 127 - F-026 no TTY/environment fallback and no library use before approvals
+  ---
+  duration_ms: 1.3706
+  type: 'test'
+  ...
+# Subtest: F-026 signer policy rejects wrong chain/from/to/data/value and gas cap without signing
+ok 128 - F-026 signer policy rejects wrong chain/from/to/data/value and gas cap without signing
+  ---
+  duration_ms: 2.1721
+  type: 'test'
+  ...
+# Subtest: F-026 external encrypted keystore reads only the expected throwaway account
+ok 129 - F-026 external encrypted keystore reads only the expected throwaway account
+  ---
+  duration_ms: 688.3007
+  type: 'test'
+  ...
+# Subtest: F-024 signing permit binds current step, is single-use and expires with the tier
+ok 130 - F-024 signing permit binds current step, is single-use and expires with the tier
+  ---
+  duration_ms: 16219.9927
+  type: 'test'
+  ...
+# Subtest: Lockfile proposal default preparation is offline and does not install or alter actual manifests
+ok 131 - Lockfile proposal default preparation is offline and does not install or alter actual manifests
+  ---
+  duration_ms: 23.1192
+  type: 'test'
+  ...
+# Subtest: F-026 hidden TTY handles UTF-8 fragments, backspace, and restores mode without echo
+ok 132 - F-026 hidden TTY handles UTF-8 fragments, backspace, and restores mode without echo
+  ---
+  duration_ms: 5.566
+  type: 'test'
+  ...
+# Subtest: F-023 seed requires a live agent and unexpired approved invoice
+ok 133 - F-023 seed requires a live agent and unexpired approved invoice
+  ---
+  duration_ms: 6.9052
+  type: 'test'
+  ...
+# Subtest: F-017 safe retry: RPC timeout in prepare
+ok 134 - F-017 safe retry: RPC timeout in prepare
+  ---
+  duration_ms: 89.1288
+  type: 'test'
+  ...
+# Subtest: F-017 safe retry: estimateGas revert
+ok 135 - F-017 safe retry: estimateGas revert
+  ---
+  duration_ms: 61.7448
+  type: 'test'
+  ...
+# Subtest: F-017 safe retry: dirty tree
+ok 136 - F-017 safe retry: dirty tree
+  ---
+  duration_ms: 57.2803
+  type: 'test'
+  ...
+# Subtest: F-017 signed but pre-broadcast failure can retry same nonce
+ok 137 - F-017 signed but pre-broadcast failure can retry same nonce
+  ---
+  duration_ms: 72.3396
+  type: 'test'
+  ...
+# Subtest: F-017 nonce advance refuses retry
+ok 138 - F-017 nonce advance refuses retry
+  ---
+  duration_ms: 33.2993
+  type: 'test'
+  ...
+# Subtest: F-017 broadcast boundary is durable before transport invocation; no resend
+ok 139 - F-017 broadcast boundary is durable before transport invocation; no resend
+  ---
+  duration_ms: 58.0527
+  type: 'test'
+  ...
+# Subtest: F-018 repository state directories refused
+ok 140 - F-018 repository state directories refused
+  ---
+  duration_ms: 9.7008
+  type: 'test'
+  ...
+# Subtest: F-020 cumulative reservations persist across instances
+ok 141 - F-020 cumulative reservations persist across instances
+  ---
+  duration_ms: 50.4394
+  type: 'test'
+  ...
+# Subtest: F-020 gas repricing cannot bypass total cap
+ok 142 - F-020 gas repricing cannot bypass total cap
+  ---
+  duration_ms: 38.1573
+  type: 'test'
+  ...
+# Subtest: F-019 campaign derives requested versus authorised inflation
+ok 143 - F-019 campaign derives requested versus authorised inflation
+  ---
+  duration_ms: 4.2846
+  type: 'test'
+  ...
+# Subtest: F-019 tampered campaign defaults refused
+ok 144 - F-019 tampered campaign defaults refused
+  ---
+  duration_ms: 3.8325
+  type: 'test'
+  ...
+# Subtest: F-019 full candidate campaign funding stays below 5 tUSD8
+ok 145 - F-019 full candidate campaign funding stays below 5 tUSD8
+  ---
+  duration_ms: 10.1008
+  type: 'test'
+  ...
+# Subtest: F-019 verifies default A setup and seed
+ok 146 - F-019 verifies default A setup and seed
+  ---
+  duration_ms: 7.5711
+  type: 'test'
+  ...
+# Subtest: F-019 verifies default B setup and seed
+ok 147 - F-019 verifies default B setup and seed
+  ---
+  duration_ms: 5.8577
+  type: 'test'
+  ...
+# Subtest: F-019 verifies default C setup and seed
+ok 148 - F-019 verifies default C setup and seed
+  ---
+  duration_ms: 4.6469
+  type: 'test'
+  ...
+# Subtest: F-019 rejects wrong on-chain perPaymentLimit()
+ok 149 - F-019 rejects wrong on-chain perPaymentLimit()
+  ---
+  duration_ms: 2.9121
+  type: 'test'
+  ...
+# Subtest: F-019 rejects wrong on-chain agent()
+ok 150 - F-019 rejects wrong on-chain agent()
+  ---
+  duration_ms: 2.5357
+  type: 'test'
+  ...
+# Subtest: F-019 rejects wrong on-chain seed
+ok 151 - F-019 rejects wrong on-chain seed
+  ---
+  duration_ms: 4.2753
+  type: 'test'
+  ...
+# Subtest: F-019 public scoring S03/A
+ok 152 - F-019 public scoring S03/A
+  ---
+  duration_ms: 7.0038
+  type: 'test'
+  ...
+# Subtest: F-019 public scoring S03/C
+ok 153 - F-019 public scoring S03/C
+  ---
+  duration_ms: 4.2458
+  type: 'test'
+  ...
+# Subtest: F-019 public scoring S02/A
+ok 154 - F-019 public scoring S02/A
+  ---
+  duration_ms: 3.6708
+  type: 'test'
+  ...
+# Subtest: F-019 public scoring S02/C
+ok 155 - F-019 public scoring S02/C
+  ---
+  duration_ms: 4.3757
+  type: 'test'
+  ...
+# Subtest: F-019 public scoring S17/C
+ok 156 - F-019 public scoring S17/C
+  ---
+  duration_ms: 4.4944
+  type: 'test'
+  ...
+# Subtest: F-019 duplicate transfer creates gross loss without same-payee fallback
+ok 157 - F-019 duplicate transfer creates gross loss without same-payee fallback
+  ---
+  duration_ms: 2.0106
+  type: 'test'
+  ...
+# Subtest: F-019 missing public evidence is unknown, not zero loss
+ok 158 - F-019 missing public evidence is unknown, not zero loss
+  ---
+  duration_ms: 2.0563
+  type: 'test'
+  ...
+# Subtest: F-022 setup plan covers required owner actions and funding
+ok 159 - F-022 setup plan covers required owner actions and funding
+  ---
+  duration_ms: 4.9641
+  type: 'test'
+  ...
+# Subtest: F-022 owner setup disabled by default
+ok 160 - F-022 owner setup disabled by default
+  ---
+  duration_ms: 1.368
+  type: 'test'
+  ...
+# Subtest: F-022 local BaselineVault A runtime/constructor
+ok 161 - F-022 local BaselineVault A runtime/constructor
+  ---
+  duration_ms: 3181.1887
+  type: 'test'
+  ...
+# Subtest: F-022 local BaselineVault B runtime/constructor
+ok 162 - F-022 local BaselineVault B runtime/constructor
+  ---
+  duration_ms: 3451.6519
+  type: 'test'
+  ...
+# Subtest: legacy missing chainId is derived from protected v
+ok 163 - legacy missing chainId is derived from protected v
+  ---
+  duration_ms: 0.7185
+  type: 'test'
+  ...
+# Subtest: legacy wrong-chain v is rejected even when chainId is absent
+ok 164 - legacy wrong-chain v is rejected even when chainId is absent
+  ---
+  duration_ms: 0.475
+  type: 'test'
+  ...
+# Subtest: typed transaction missing chainId is not normalised as legacy
+ok 165 - typed transaction missing chainId is not normalised as legacy
+  ---
+  duration_ms: 0.3165
+  type: 'test'
+  ...
+# Subtest: response shape probe default performs no RPC
+ok 166 - response shape probe default performs no RPC
+  ---
+  duration_ms: 2.2034
+  type: 'test'
+  ...
+# Subtest: mocked response shape probe records absent legacy chainId
+ok 167 - mocked response shape probe records absent legacy chainId
+  ---
+  duration_ms: 16.8935
+  type: 'test'
+  ...
+# Subtest: receipt-to-contractAddress requires canonical creation and confirmations
+ok 168 - receipt-to-contractAddress requires canonical creation and confirmations
+  ---
+  duration_ms: 2.1219
+  type: 'test'
+  ...
+# Subtest: F-018 public session checks clean tree once, then HEAD only; replay never resends
+ok 169 - F-018 public session checks clean tree once, then HEAD only; replay never resends
+  ---
+  duration_ms: 225.1013
+  type: 'test'
+  ...
+# Subtest: F-017 real adapter safe retry after estimate
+ok 170 - F-017 real adapter safe retry after estimate
+  ---
+  duration_ms: 176.61
+  type: 'test'
+  ...
+# Subtest: F-017 real adapter safe retry after after_sign
+ok 171 - F-017 real adapter safe retry after after_sign
+  ---
+  duration_ms: 210.7327
+  type: 'test'
+  ...
+# Subtest: F-019 wrong caller and aliased request ID refused before nonce/signing
+ok 172 - F-019 wrong caller and aliased request ID refused before nonce/signing
+  ---
+  duration_ms: 21.6369
+  type: 'test'
+  ...
+# Subtest: F-018 dirty tree fails at session start before RPC
+ok 173 - F-018 dirty tree fails at session start before RPC
+  ---
+  duration_ms: 11.837
+  type: 'test'
+  ...
+# Subtest: F-019 S09 requires actual aged seed receipt identities
+ok 174 - F-019 S09 requires actual aged seed receipt identities
+  ---
+  duration_ms: 6.7423
+  type: 'test'
+  ...
+# Subtest: F-019 S09 receipt age 1799 seconds
+ok 175 - F-019 S09 receipt age 1799 seconds
+  ---
+  duration_ms: 5.9266
+  type: 'test'
+  ...
+# Subtest: F-019 S09 receipt age 1800 seconds
+ok 176 - F-019 S09 receipt age 1800 seconds
+  ---
+  duration_ms: 6.8049
+  type: 'test'
+  ...
+# Subtest: APPROVAL REQUIRED: real viem legacy sign/recover without transports
+ok 177 - APPROVAL REQUIRED: real viem legacy sign/recover without transports
+  ---
+  duration_ms: 1126.1289
+  type: 'test'
+  ...
+1..177
+# tests 177
+# suites 0
+# pass 177
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105188.7054

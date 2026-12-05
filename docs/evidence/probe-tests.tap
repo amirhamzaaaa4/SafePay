@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: read methods only and fixed official endpoint
+ok 1 - read methods only and fixed official endpoint
+  ---
+  duration_ms: 18.3889
+  type: 'test'
+  ...
+# Subtest: timeout retries are bounded and every failure is recorded
+ok 2 - timeout retries are bounded and every failure is recorded
+  ---
+  duration_ms: 0.4145
+  type: 'test'
+  ...
+# Subtest: DNS failure stays distinct from server timeout
+ok 3 - DNS failure stays distinct from server timeout
+  ---
+  duration_ms: 0.3243
+  type: 'test'
+  ...
+# Subtest: temporary HTTP failure can retry without hiding original response
+ok 4 - temporary HTTP failure can retry without hiding original response
+  ---
+  duration_ms: 0.5374
+  type: 'test'
+  ...
+# Subtest: JSON-RPC errors and wrong request IDs are not silently accepted
+ok 5 - JSON-RPC errors and wrong request IDs are not silently accepted
+  ---
+  duration_ms: 0.8033
+  type: 'test'
+  ...
+# Subtest: hard run budget stops retries and clamps the last request timeout
+ok 6 - hard run budget stops retries and clamps the last request timeout
+  ---
+  duration_ms: 1.2539
+  type: 'test'
+  ...
+# Subtest: a successful response arriving beyond the run budget is rejected
+ok 7 - a successful response arriving beyond the run budget is rejected
+  ---
+  duration_ms: 0.5143
+  type: 'test'
+  ...
+# Subtest: one slow read cannot consume the entire run budget
+ok 8 - one slow read cannot consume the entire run budget
+  ---
+  duration_ms: 1.3584
+  type: 'test'
+  ...
+# Subtest: concurrent calls are rejected rather than sent together
+ok 9 - concurrent calls are rejected rather than sent together
+  ---
+  duration_ms: 0.4126
+  type: 'test'
+  ...
+# Subtest: pending attempt checkpoint occurs before the network call
+ok 10 - pending attempt checkpoint occurs before the network call
+  ---
+  duration_ms: 0.4622
+  type: 'test'
+  ...
+# Subtest: limits cannot be widened beyond configured bounds
+ok 11 - limits cannot be widened beyond configured bounds
+  ---
+  duration_ms: 0.1772
+  type: 'test'
+  ...
+# Subtest: saved proxy bytecode independently hashes to the saved partial result
+ok 12 - saved proxy bytecode independently hashes to the saved partial result
+  ---
+  duration_ms: 1.6389
+  type: 'test'
+  ...
+# Subtest: runtime slot analysis selects both ZeppelinOS SLOAD constants
+ok 13 - runtime slot analysis selects both ZeppelinOS SLOAD constants
+  ---
+  duration_ms: 0.4247
+  type: 'test'
+  ...
+# Subtest: address-word decoding does not invent zero or malformed addresses
+ok 14 - address-word decoding does not invent zero or malformed addresses
+  ---
+  duration_ms: 0.1495
+  type: 'test'
+  ...
+# Subtest: mock success corroborates slots/getters/code/pin but never closes F-008
+ok 15 - mock success corroborates slots/getters/code/pin but never closes F-008
+  ---
+  duration_ms: 2.3397
+  type: 'test'
+  ...
+# Subtest: failed storage reads preserve getters and permit later metadata reads
+ok 16 - failed storage reads preserve getters and permit later metadata reads
+  ---
+  duration_ms: 0.6243
+  type: 'test'
+  ...
+# Subtest: conflicting getter and slot cannot identify proxy controllers
+ok 17 - conflicting getter and slot cannot identify proxy controllers
+  ---
+  duration_ms: 0.4983
+  type: 'test'
+  ...
+# Subtest: pin change invalidates identity evidence
+ok 18 - pin change invalidates identity evidence
+  ---
+  duration_ms: 0.4946
+  type: 'test'
+  ...
+# Subtest: wrong chain stops before token or storage reads
+ok 19 - wrong chain stops before token or storage reads
+  ---
+  duration_ms: 0.2104
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 124.5589

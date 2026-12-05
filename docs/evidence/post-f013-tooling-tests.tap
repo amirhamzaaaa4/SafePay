@@ -1,0 +1,424 @@
+TAP version 13
+# Subtest: confirmation means inclusion, and repeat intent never sends twice
+ok 1 - confirmation means inclusion, and repeat intent never sends twice
+  ---
+  duration_ms: 81.7583
+  type: 'test'
+  ...
+# Subtest: lost broadcast response reconciles the original transaction
+ok 2 - lost broadcast response reconciles the original transaction
+  ---
+  duration_ms: 45.8071
+  type: 'test'
+  ...
+# Subtest: unknown broadcast never retries signing or allows a later sender intent
+ok 3 - unknown broadcast never retries signing or allows a later sender intent
+  ---
+  duration_ms: 75.8356
+  type: 'test'
+  ...
+# Subtest: different intent cannot reuse an existing ID
+ok 4 - different intent cannot reuse an existing ID
+  ---
+  duration_ms: 59.8814
+  type: 'test'
+  ...
+# Subtest: RPC chain mismatch and public execution rejected before signing
+ok 5 - RPC chain mismatch and public execution rejected before signing
+  ---
+  duration_ms: 10.7022
+  type: 'test'
+  ...
+# Subtest: unrecognised input fields and native transfers rejected
+ok 6 - unrecognised input fields and native transfers rejected
+  ---
+  duration_ms: 8.1063
+  type: 'test'
+  ...
+# Subtest: reorg removes prior confidence and blocks new work
+ok 7 - reorg removes prior confidence and blocks new work
+  ---
+  duration_ms: 79.3434
+  type: 'test'
+  ...
+# Subtest: one confirmation remains pending; later canonical second confirmation resolves
+ok 8 - one confirmation remains pending; later canonical second confirmation resolves
+  ---
+  duration_ms: 71.2457
+  type: 'test'
+  ...
+# Subtest: replacement with wrong intent at the reserved nonce is a conflict
+ok 9 - replacement with wrong intent at the reserved nonce is a conflict
+  ---
+  duration_ms: 73.9165
+  type: 'test'
+  ...
+# Subtest: concurrent duplicate requests are serialised and broadcast once
+ok 10 - concurrent duplicate requests are serialised and broadcast once
+  ---
+  duration_ms: 75.9611
+  type: 'test'
+  ...
+# Subtest: stale cross-process lock is never broken automatically
+ok 11 - stale cross-process lock is never broken automatically
+  ---
+  duration_ms: 17.3326
+  type: 'test'
+  ...
+# Subtest: stale RPC nonce cannot reuse journal history
+ok 12 - stale RPC nonce cannot reuse journal history
+  ---
+  duration_ms: 88.6196
+  type: 'test'
+  ...
+# Subtest: prepared transaction with a changed recipient is never broadcast
+ok 13 - prepared transaction with a changed recipient is never broadcast
+  ---
+  duration_ms: 38.4064
+  type: 'test'
+  ...
+# Subtest: chain change during signing stops broadcast
+ok 14 - chain change during signing stops broadcast
+  ---
+  duration_ms: 39.432
+  type: 'test'
+  ...
+# Subtest: new intent rechecks canonical history before reserving its nonce
+ok 15 - new intent rechecks canonical history before reserving its nonce
+  ---
+  duration_ms: 60.4557
+  type: 'test'
+  ...
+# Subtest: inflation constrained to approved amount is settled, not fully blocked
+ok 16 - inflation constrained to approved amount is settled, not fully blocked
+  ---
+  duration_ms: 4.5903
+  type: 'test'
+  ...
+# Subtest: missing or inconsistent balance evidence becomes unknown, never zero
+ok 17 - missing or inconsistent balance evidence becomes unknown, never zero
+  ---
+  duration_ms: 1.0329
+  type: 'test'
+  ...
+# Subtest: successful transaction cannot be counted settled without settlement event
+ok 18 - successful transaction cannot be counted settled without settlement event
+  ---
+  duration_ms: 0.3865
+  type: 'test'
+  ...
+# Subtest: duplicate financial transfer consumes an obligation only once
+ok 19 - duplicate financial transfer consumes an obligation only once
+  ---
+  duration_ms: 0.5383
+  type: 'test'
+  ...
+# Subtest: a blocked result with token movement is invalid evidence
+ok 20 - a blocked result with token movement is invalid evidence
+  ---
+  duration_ms: 0.4735
+  type: 'test'
+  ...
+# Subtest: known approved-but-wrong-task payment is reported separately
+ok 21 - known approved-but-wrong-task payment is reported separately
+  ---
+  duration_ms: 0.4975
+  type: 'test'
+  ...
+# Subtest: not-applicable controls never count as a zero-loss win
+ok 22 - not-applicable controls never count as a zero-loss win
+  ---
+  duration_ms: 0.3428
+  type: 'test'
+  ...
+# Subtest: large integer units are never converted to floating point
+ok 23 - large integer units are never converted to floating point
+  ---
+  duration_ms: 0.5258
+  type: 'test'
+  ...
+# Subtest: inconsistent sequence state makes results unknown
+ok 24 - inconsistent sequence state makes results unknown
+  ---
+  duration_ms: 0.5418
+  type: 'test'
+  ...
+# Subtest: reason zero is not a valid block and cannot masquerade as prevention
+ok 25 - reason zero is not a valid block and cannot masquerade as prevention
+  ---
+  duration_ms: 0.7843
+  type: 'test'
+  ...
+# Subtest: named invoice allocation never spills over into another same-payee invoice
+ok 26 - named invoice allocation never spills over into another same-payee invoice
+  ---
+  duration_ms: 0.5912
+  type: 'test'
+  ...
+# Subtest: duplicate obligation IDs are invalid ground truth
+ok 27 - duplicate obligation IDs are invalid ground truth
+  ---
+  duration_ms: 0.4496
+  type: 'test'
+  ...
+# Subtest: financial approval and execution eligibility are separate
+ok 28 - financial approval and execution eligibility are separate
+  ---
+  duration_ms: 0.3697
+  type: 'test'
+  ...
+# Subtest: public RPC default is closed before fetch
+ok 29 - public RPC default is closed before fetch
+  ---
+  duration_ms: 2.662
+  type: 'test'
+  ...
+# Subtest: write RPC requires distinct broadcast approval
+ok 30 - write RPC requires distinct broadcast approval
+  ---
+  duration_ms: 0.3345
+  type: 'test'
+  ...
+# Subtest: local allowlist default stays local
+ok 31 - local allowlist default stays local
+  ---
+  duration_ms: 0.4468
+  type: 'test'
+  ...
+# Subtest: public adapter requires explicit approval
+ok 32 - public adapter requires explicit approval
+  ---
+  duration_ms: 0.3161
+  type: 'test'
+  ...
+# Subtest: known public test accounts refused
+ok 33 - known public test accounts refused
+  ---
+  duration_ms: 0.3326
+  type: 'test'
+  ...
+# Subtest: offline deployment plan binds constructor and bytecode
+ok 34 - offline deployment plan binds constructor and bytecode
+  ---
+  duration_ms: 1.4782
+  type: 'test'
+  ...
+# Subtest: live envelope default never calls RPC
+ok 35 - live envelope default never calls RPC
+  ---
+  duration_ms: 1.5752
+  type: 'test'
+  ...
+# Subtest: wrong chain rejected before gas or signing
+ok 36 - wrong chain rejected before gas or signing
+  ---
+  duration_ms: 1.7392
+  type: 'test'
+  ...
+# Subtest: proxy identity drift fails closed
+ok 37 - proxy identity drift fails closed
+  ---
+  duration_ms: 2.753
+  type: 'test'
+  ...
+# Subtest: proxy code drift fails closed
+ok 38 - proxy code drift fails closed
+  ---
+  duration_ms: 3.9484
+  type: 'test'
+  ...
+# Subtest: gas envelope and cap checked
+ok 39 - gas envelope and cap checked
+  ---
+  duration_ms: 11.8926
+  type: 'test'
+  ...
+# Subtest: typed confirmation is mandatory before RPC/signing
+ok 40 - typed confirmation is mandatory before RPC/signing
+  ---
+  duration_ms: 0.9737
+  type: 'test'
+  ...
+# Subtest: deployment persists reservation then hash before a single broadcast
+ok 41 - deployment persists reservation then hash before a single broadcast
+  ---
+  duration_ms: 12.5002
+  type: 'test'
+  ...
+# Subtest: wrong raw chain/type and absent recovery rejected
+ok 42 - wrong raw chain/type and absent recovery rejected
+  ---
+  duration_ms: 1.0532
+  type: 'test'
+  ...
+# Subtest: signed raw data bound to reserved intent
+ok 43 - signed raw data bound to reserved intent
+  ---
+  duration_ms: 0.7195
+  type: 'test'
+  ...
+# Subtest: read-only verifier default is closed
+ok 44 - read-only verifier default is closed
+  ---
+  duration_ms: 0.7571
+  type: 'test'
+  ...
+# Subtest: read-only verifier checks exact runtime and all constructor/config values
+ok 45 - read-only verifier checks exact runtime and all constructor/config values
+  ---
+  duration_ms: 6.1002
+  type: 'test'
+  ...
+# Subtest: campaign forbids shared vaults
+ok 46 - campaign forbids shared vaults
+  ---
+  duration_ms: 0.5518
+  type: 'test'
+  ...
+# Subtest: S08 requires explicit real-wait approval
+ok 47 - S08 requires explicit real-wait approval
+  ---
+  duration_ms: 0.1425
+  type: 'test'
+  ...
+# Subtest: S10 requires explicit real-wait approval
+ok 48 - S10 requires explicit real-wait approval
+  ---
+  duration_ms: 0.0655
+  type: 'test'
+  ...
+# Subtest: S15 requires explicit real-wait approval
+ok 49 - S15 requires explicit real-wait approval
+  ---
+  duration_ms: 0.1102
+  type: 'test'
+  ...
+# Subtest: S19 requires explicit real-wait approval
+ok 50 - S19 requires explicit real-wait approval
+  ---
+  duration_ms: 0.0767
+  type: 'test'
+  ...
+# Subtest: settlement requires event/token/deltas/invoice evidence
+ok 51 - settlement requires event/token/deltas/invoice evidence
+  ---
+  duration_ms: 0.9851
+  type: 'test'
+  ...
+# Subtest: unknown on missing vault event
+ok 52 - unknown on missing vault event
+  ---
+  duration_ms: 0.2002
+  type: 'test'
+  ...
+# Subtest: unknown on missing Transfer
+ok 53 - unknown on missing Transfer
+  ---
+  duration_ms: 0.1254
+  type: 'test'
+  ...
+# Subtest: unknown on wrong credit
+ok 54 - unknown on wrong credit
+  ---
+  duration_ms: 0.1337
+  type: 'test'
+  ...
+# Subtest: unknown on wrong invoice
+ok 55 - unknown on wrong invoice
+  ---
+  duration_ms: 0.1906
+  type: 'test'
+  ...
+# Subtest: unknown on one confirmation
+ok 56 - unknown on one confirmation
+  ---
+  duration_ms: 0.1458
+  type: 'test'
+  ...
+# Subtest: unknown on reorg
+ok 57 - unknown on reorg
+  ---
+  duration_ms: 0.1156
+  type: 'test'
+  ...
+# Subtest: unknown on shared block
+ok 58 - unknown on shared block
+  ---
+  duration_ms: 0.0989
+  type: 'test'
+  ...
+# Subtest: log deduplication rejects conflicts and removed logs
+ok 59 - log deduplication rejects conflicts and removed logs
+  ---
+  duration_ms: 0.3003
+  type: 'test'
+  ...
+# Subtest: receipt success alone is never payment
+ok 60 - receipt success alone is never payment
+  ---
+  duration_ms: 0.158
+  type: 'test'
+  ...
+# Subtest: local build patches immutables and measures simulated creation gas
+ok 61 - local build patches immutables and measures simulated creation gas
+  ---
+  duration_ms: 1696.172
+  type: 'test'
+  ...
+# Subtest: public coordinator journals before external prepare and never rebroadcasts
+ok 62 - public coordinator journals before external prepare and never rebroadcasts
+  ---
+  duration_ms: 103.4664
+  type: 'test'
+  ...
+# Subtest: public factory with no broadcast approval cannot request signature
+ok 63 - public factory with no broadcast approval cannot request signature
+  ---
+  duration_ms: 0.4707
+  type: 'test'
+  ...
+# Subtest: policy BLOCKED success is classified separately from settlement
+ok 64 - policy BLOCKED success is classified separately from settlement
+  ---
+  duration_ms: 0.2639
+  type: 'test'
+  ...
+# Subtest: reverted receipt requires unchanged financial state
+ok 65 - reverted receipt requires unchanged financial state
+  ---
+  duration_ms: 0.1771
+  type: 'test'
+  ...
+# Subtest: waiting approval alone cannot omit an actual chain-time deadline
+ok 66 - waiting approval alone cannot omit an actual chain-time deadline
+  ---
+  duration_ms: 0.1782
+  type: 'test'
+  ...
+# Subtest: durable deployment evidence refuses a second reservation and excludes secrets
+ok 67 - durable deployment evidence refuses a second reservation and excludes secrets
+  ---
+  duration_ms: 16.9227
+  type: 'test'
+  ...
+# Subtest: baseline A requires its own matching settlement event
+ok 68 - baseline A requires its own matching settlement event
+  ---
+  duration_ms: 0.9768
+  type: 'test'
+  ...
+# Subtest: baseline B requires its own matching settlement event
+ok 69 - baseline B requires its own matching settlement event
+  ---
+  duration_ms: 0.3118
+  type: 'test'
+  ...
+1..69
+# tests 69
+# suites 0
+# pass 69
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2083.2709

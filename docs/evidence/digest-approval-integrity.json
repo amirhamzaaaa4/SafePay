@@ -1,0 +1,101 @@
+{
+  "baselineCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "head": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "headUnchanged": true,
+  "stagedFiles": [],
+  "protectedFilesChecked": 126,
+  "protectedDifferences": [],
+  "publicInputsChecked": 45,
+  "publicInputsUnchanged": true,
+  "preservedExceptions": [
+    {
+      "path": "NOTICE.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/F037-F039-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/PHASE-0-REPORT.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/PHASE-1-CHECKPOINT.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/POST-F013-TOOLING-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/RESILIENCE-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/SPLIT-NEXT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/TIER-CUSTODY-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/URGENT-TIER-REVIEW.md",
+      "unchanged": true
+    }
+  ],
+  "deterministicApprovedRebuild": [
+    {
+      "path": "web/data/public-campaigns.json",
+      "sha256": "3b5ac1bb2033644260c7573214c7e989ed1970538b6055138005a8a3cd30a19e",
+      "byteIdentical": true
+    },
+    {
+      "path": "web/offline-preview.html",
+      "sha256": "f870d6a84ba97239807ca1375343c4166ad684a0ace4aa2c3ee99bcd8204cbf7",
+      "byteIdentical": true
+    },
+    {
+      "path": "web/data/public-tier0.json",
+      "sha256": "a869dcf3005992dd236edc59f3ac34a4153ed7a05c514559ca8abda60f3c8a73",
+      "byteIdentical": true
+    },
+    {
+      "path": "web/data/public-tier1a.json",
+      "sha256": "6db93efee494f3314f3237b0e877057b3cbad3f7055d618ae3f78352b2243c9e",
+      "byteIdentical": true
+    },
+    {
+      "path": "web/data/public-tier1b.json",
+      "sha256": "6446000267a93627838c83eb9470753cf8c9191372495df9206538b937d8beb9",
+      "byteIdentical": true
+    },
+    {
+      "path": "web/data/public-s04c-rerun.json",
+      "sha256": "ef34658faafe1d3e0743eafd122d8b0c4e4a53563e36d82ae5a9e878cd4e193b",
+      "byteIdentical": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier0.json",
+      "sha256": "565b4365a8520ed4fdbccf92f52159b38968b4ed0cfa3687b5e87c217dd2ce6f",
+      "byteIdentical": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1A.json",
+      "sha256": "2d9482e7a3fa0e7d961e5f186ba83064bdc4a5ef5169941623813b12054954d4",
+      "byteIdentical": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1B.json",
+      "sha256": "b3b8053e2e6b7a7f10761595ff5cb1e91d9a42a4d469a063af6cb10726c73aac",
+      "byteIdentical": true
+    },
+    {
+      "path": "docs/approvals/public-replays/Tier1A-S04C-Rerun.json",
+      "sha256": "0d0508e3a5c5f41ae0a85cb8bd85af20997e339add3e016a5442d69ca125b45a",
+      "byteIdentical": true
+    }
+  ],
+  "scope": "Offline/read-only public evidence under authorised campaign-state only. No other files under the external testnet directory, no keystores, public RPC, install, signing, broadcast, transfer or deployment."
+}

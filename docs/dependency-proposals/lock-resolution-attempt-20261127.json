@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-11-27T07:18:12.278710+00:00",
+  "candidate": "viem@2.58.6",
+  "mode": "package-lock-only_ignore-scripts_no-audit_no-fund",
+  "status": "blocked_resolution_failed",
+  "exit_code": 1,
+  "scratch": "C:\\Users\\<user>\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a079c884-7386-45a3-91fb-ca321d935d22}\\Temp\\safepay-viem-lock-szjbnapi",
+  "node_modules_created": false,
+  "package_install_performed": false,
+  "lifecycle_scripts_enabled": false,
+  "production_manifests_unchanged": true,
+  "production_sha256": {
+    "package.json": "c00655b395139ec7d451766b7baf6aeb3813b4df89cb60d8846b66b8efb1ccfa",
+    "package-lock.json": "66112b7d8186e601aec37dbe73879b805c51070b20a51f4090e99181b17a4b78"
+  },
+  "registry": "https://registry.npmjs.org",
+  "bounded_timeout_seconds": 50,
+  "fetch_retries": 0,
+  "dns_error": "ENOTFOUND",
+  "results": null
+}

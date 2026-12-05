@@ -1,0 +1,21 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "tools/test/final-presentation.test.mjs",
+    "tools/test/split-next.test.mjs"
+  ],
+  "exitCode": 0,
+  "summary": [
+    "# tests 48",
+    "# pass 48",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0"
+  ],
+  "tapSHA256": "e25a01de84a6ce78d95b772c3cf9dde1fd6fda0250d35dc2a733d803406035f5",
+  "stderrBytes": 0,
+  "scope": "Local artifacts, fake DOM, mock RPC/builders and node syntax checks. No native compiler, public RPC, browser, keystore access or real signing."
+}

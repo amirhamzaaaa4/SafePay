@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "evidence_kind": "separate_public_campaigns",
+  "campaigns": [
+    {
+      "id": "tier0",
+      "tier": "Tier0",
+      "title": "Tier0 - smoke",
+      "role": "original",
+      "snapshot": "/data/public-tier0.json",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3",
+      "evidenceDigest": "3ac1d0aa987027061c41378ce1316160a3605d1ff5631fb105c99e83ce300e90",
+      "snapshotSHA256": "a869dcf3005992dd236edc59f3ac34a4153ed7a05c514559ca8abda60f3c8a73"
+    },
+    {
+      "id": "tier1a",
+      "tier": "Tier1A",
+      "title": "Tier1A - original comparison",
+      "role": "original",
+      "snapshot": "/data/public-tier1a.json",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4",
+      "evidenceDigest": "d4ecb58c9651fca84e752760bc2b45beb00c035a8f3cdc33b25e081514888b20",
+      "snapshotSHA256": "6db93efee494f3314f3237b0e877057b3cbad3f7055d618ae3f78352b2243c9e"
+    },
+    {
+      "id": "tier1b",
+      "tier": "Tier1B",
+      "title": "Tier1B - shared controls",
+      "role": "original",
+      "snapshot": "/data/public-tier1b.json",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca",
+      "evidenceDigest": "63760ce2ca2b6546f14a667a7863f65b4f68716ee6d96fb7a9584fbe4820d790",
+      "snapshotSHA256": "6446000267a93627838c83eb9470753cf8c9191372495df9206538b937d8beb9"
+    },
+    {
+      "id": "s04c-rerun",
+      "tier": "Tier1A-S04C-Rerun",
+      "title": "S04/C - separate follow-up",
+      "role": "follow_up",
+      "snapshot": "/data/public-s04c-rerun.json",
+      "sourceCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+      "planSHA256": "306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492",
+      "evidenceDigest": "0cd80ffb4bb545065d7534b890ff8b473379bcef2004c053ac015e0a41083125",
+      "snapshotSHA256": "ef34658faafe1d3e0743eafd122d8b0c4e4a53563e36d82ae5a9e878cd4e193b",
+      "followUpOf": {
+        "campaign": "tier1a",
+        "fixture": "S04/C",
+        "originalCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+        "originalPlanSHA256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4"
+      }
+    }
+  ],
+  "note": "Four independent snapshots. No pooled totals. Original S04/C stays unverified; rerun is a separate follow-up. Exact evidence digests approved by owner and AI-assisted reviewer; not a professional audit."
+}

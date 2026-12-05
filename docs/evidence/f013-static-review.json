@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-11-26T14:58:32.059898+00:00",
+  "source": "Owner-relayed Claude Code static F-013 review in this chat",
+  "parent_commit": "b44a1f0f5822a4692716c00fb3da469560201aff",
+  "reviewed_contract_sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b"
+  },
+  "verdict": "Static logic sound; no bypass found by reviewer; F-013 mitigated pending independent offline run or explicit owner evidence acceptance",
+  "independent_test_execution": false,
+  "independent_fork_execution": false,
+  "reviewer_hash_checks": {
+    "fork_summary_sha256": "78e0fa72e25b1d9e16ded490df32448542eec85ce71fc53c948751757d2fe713",
+    "recorded_source_fingerprints_match": 10
+  },
+  "dispositions": {
+    "F-013": "MITIGATED_pending_independent_run_or_explicit_owner_acceptance",
+    "F-016": "INFORMATIONAL_hook_token_availability_and_cosmetic_blank_line"
+  },
+  "residuals": [
+    "Balance-reporting honesty and token-admin behavior remain trusted.",
+    "Fee/rebase or hook-driven balance changes can cause payments to revert. General hook-token compatibility is not claimed.",
+    "Owner-only paused withdrawal is unchanged."
+  ],
+  "cosmetic_decision": "Leave source bytes unchanged for the independent rerun; blank line is non-functional.",
+  "next_scope": "Independent offline test rerun in isolated scratch copy; later owner commit and revision verification; runner/web/probe-wrapper review still pending",
+  "existing_owner_authorisation": "Owner previously approved exact balance-delta checks across all models, with new tests and review; this record does not create a new phase or permission grant.",
+  "results": null,
+  "deployment_approved": false,
+  "signing_or_transfer_approved": false,
+  "publication_approved": false
+}

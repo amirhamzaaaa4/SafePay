@@ -1,0 +1,1 @@
+{"status":"blocked_socket_permissions","error":"WinError 10013 on loopback client request","browser_visual_test":false,"server_child_terminated":true,"fallback":"route handler tested in-process without sockets","signing":false,"external_rpc":false}

@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-12-03T02:53:27.159027+00:00",
+  "status": "passed_static_html_utf8_csp_check",
+  "files": {
+    "web/index.html": {
+      "utf8": true,
+      "mojibake_detected": false
+    },
+    "web/offline-preview.html": {
+      "utf8": true,
+      "mojibake_detected": false,
+      "inline_hashes": [
+        {
+          "tag": "style",
+          "id": null,
+          "sha256_base64": "OjJihmMOCCCGYSDj/k51EFYOPdbi4zD0WzWOaql9Dn0="
+        },
+        {
+          "tag": "script",
+          "id": "embedded-evidence",
+          "sha256_base64": "seVkseTKl075tkj6dUwlrYFuzLhDtV4+iXy77cKnvEs="
+        },
+        {
+          "tag": "script",
+          "id": null,
+          "sha256_base64": "TbN8EhdO0EOmHz6sRYvBpeIVcxD4377ldd6mDnRmjhE="
+        },
+        {
+          "tag": "script",
+          "id": "embedded-public-evidence",
+          "sha256_base64": "DUQSQ7xannDK82leHc9tjqqW5167ZjgSr9P1Ig1OiLw="
+        },
+        {
+          "tag": "script",
+          "id": null,
+          "sha256_base64": "ixkf3oglg3P0zAk/rnS45nVfGkfT2FcwuIB+f7H7GwQ="
+        }
+      ],
+      "external_scripts": 0,
+      "fetch_calls": 0,
+      "module_syntax": "pass"
+    }
+  },
+  "browser_visual_check": false,
+  "public_network": false
+}

@@ -1,0 +1,16 @@
+import { spawnSync } from 'node:child_process';
+import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const paths = readdirSync('runner/test').filter(p => p.endsWith('.test.mjs')).map(p => `runner/test/${p}`);
+const result = spawnSync(process.execPath, ['--test', '--test-reporter=tap', ...paths], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
+if (result.error) throw result.error;
+mkdirSync('docs/evidence', { recursive: true });
+writeFileSync('docs/evidence/runner-tests.tap', result.stdout);
+writeFileSync('docs/evidence/runner-tests.stderr.txt', result.stderr);
+const count = label => Number(result.stdout.match(new RegExp(`^# ${label} (\\d+)$`, 'm'))?.[1] ?? NaN);
+const sources = [...readdirSync('runner').filter(p => p.endsWith('.mjs')).map(p => `runner/${p}`), ...paths];
+const summary = { recorded_at: new Date().toISOString(), tests: count('tests'), passed: count('pass'), failed: count('fail'), mock_transport_only: true, real_signing: false, public_network_used: false, independent_G2_G3_review: 'pending', source_sha256: Object.fromEntries(sources.map(p => [p, createHash('sha256').update(readFileSync(p)).digest('hex')])) };
+if (!Number.isInteger(summary.tests)) throw new Error('Missing Node test summary');
+writeFileSync('docs/evidence/runner-test-summary.json', JSON.stringify(summary, null, 2) + '\n');
+console.log(JSON.stringify(summary, null, 2));
+process.exitCode = result.status ?? 1;

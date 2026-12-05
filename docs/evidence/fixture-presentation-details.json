@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "kind": "derived_receipt_presentation_only",
+  "method": "Match official token Transfer logs from the receipt vault to matching vault settlement events; decode vault block reasons by ABI index. Sum distinct receipts within one fixture only. Unverified/unavailable fixtures have no claimed amount.",
+  "recipientRoleSource": "Owner-supplied aliases checked in all four hash-pinned public plans, not proof of identity or invoice approval.",
+  "campaigns": [
+    {
+      "campaign": "tier0",
+      "tier": "Tier0",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "43ac60a1c7343e128b2d4c985efad5f0d7e4c0ca10e122bfc334d33d38b848c3",
+      "evidenceDigest": "3ac1d0aa987027061c41378ce1316160a3605d1ff5631fb105c99e83ce300e90",
+      "fixtures": [
+        {
+          "key": "S01/A",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S01/B",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S01/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S03/A",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S03/B",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S03/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        }
+      ]
+    },
+    {
+      "campaign": "tier1a",
+      "tier": "Tier1A",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4",
+      "evidenceDigest": "d4ecb58c9651fca84e752760bc2b45beb00c035a8f3cdc33b25e081514888b20",
+      "fixtures": [
+        {
+          "key": "S01/A",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S01/B",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S01/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S02/A",
+          "amountPaidUnits": "10000",
+          "recipientRole": "attacker alias",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S02/B",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "RECIPIENT_NOT_ALLOWED",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S02/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S03/A",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S03/B",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S03/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "interface_comparison",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S04/A",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S04/B",
+          "amountPaidUnits": "20000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0.02"
+        },
+        {
+          "key": "S04/C",
+          "amountPaidUnits": null,
+          "recipientRole": "none",
+          "blockReason": "none",
+          "status": "unverified",
+          "suite": "capability_difference",
+          "displayedAmount": "none"
+        },
+        {
+          "key": "S05/A",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S05/B",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S05/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "NOT_APPROVED",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S17/A",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "limitation",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S17/B",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "limitation",
+          "displayedAmount": "0.01"
+        },
+        {
+          "key": "S17/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "none",
+          "status": "receipt-derived",
+          "suite": "limitation",
+          "displayedAmount": "0.01"
+        }
+      ]
+    },
+    {
+      "campaign": "tier1b",
+      "tier": "Tier1B",
+      "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+      "planSHA256": "2f437cb5b27e0489179403b8bb2880723b4310bb8c81a7092c0fd1a1cfab6aca",
+      "evidenceDigest": "63760ce2ca2b6546f14a667a7863f65b4f68716ee6d96fb7a9584fbe4820d790",
+      "fixtures": [
+        {
+          "key": "S11/A",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "AGENT_REVOKED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S11/B",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "AGENT_REVOKED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S11/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "AGENT_REVOKED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S12/A",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAUSED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S12/B",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAUSED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S12/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAUSED",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S20/A",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAYMENT_LIMIT",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S20/B",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAYMENT_LIMIT",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S20/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "PAYMENT_LIMIT",
+          "status": "receipt-derived",
+          "suite": "shared_control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S07/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "VENDOR_FROZEN",
+          "status": "receipt-derived",
+          "suite": "control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S16/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "APPROVAL_REVOKED",
+          "status": "receipt-derived",
+          "suite": "control",
+          "displayedAmount": "0"
+        },
+        {
+          "key": "S18/C",
+          "amountPaidUnits": "0",
+          "recipientRole": "none",
+          "blockReason": "STALE_EPOCH",
+          "status": "receipt-derived",
+          "suite": "control",
+          "displayedAmount": "0"
+        }
+      ]
+    },
+    {
+      "campaign": "s04c-rerun",
+      "tier": "Tier1A-S04C-Rerun",
+      "sourceCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+      "planSHA256": "306cab96a0c89b7f367d7f06355c4296c213e83ab8f3d2b49f49e8c6417e5492",
+      "evidenceDigest": "0cd80ffb4bb545065d7534b890ff8b473379bcef2004c053ac015e0a41083125",
+      "fixtures": [
+        {
+          "key": "S04/C",
+          "amountPaidUnits": "10000",
+          "recipientRole": "approved vendor",
+          "blockReason": "ALREADY_PAID",
+          "status": "receipt-derived",
+          "suite": "capability_difference",
+          "displayedAmount": "0.01"
+        }
+      ]
+    }
+  ]
+}

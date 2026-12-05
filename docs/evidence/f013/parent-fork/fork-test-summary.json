@@ -1,0 +1,95 @@
+{
+  "recorded_at": "2026-11-26T09:51:24.926Z",
+  "status": "passed_local_pinned_fork_pending_review",
+  "f008_status": "OPEN_pending_pinned_fork_or_independent_review",
+  "results": null,
+  "local_simulation_only": true,
+  "remote_rpc_read_only": true,
+  "signing": false,
+  "broadcast": false,
+  "public_transfers": false,
+  "source_commit": null,
+  "probe_sha256": "e847333b9522cb518278cdc9b93f8659d0164dbc99a5d13af92f47dae71416b7",
+  "requested_block": 4161683,
+  "recorded_probe_block_hash": "0xb6e7a3ad93541e0a0c10f39ea3d2a9db0393692248adf0ca979d7e4d817f061a",
+  "live_pin_before": {
+    "ok": true,
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "baseFeePerGas": "0x7",
+        "difficulty": "0x0",
+        "extraData": "0x",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x0",
+        "hash": "0xb6e7a3ad93541e0a0c10f39ea3d2a9db0393692248adf0ca979d7e4d817f061a",
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "miner": "0x6476bbb1f3b8591e55990096a0e0588b9417f188",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x3f8093",
+        "parentHash": "0xff96059755112108049e41c6268d22b3a08843d7d02c79b2bdb85fa4adfcc037",
+        "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x222",
+        "stateRoot": "0x880c333fdaacb838ed06693afc9d074b39f5f5ebaaf6877f640e252524e3ca07",
+        "timestamp": "0x6b07f6ae",
+        "totalDifficulty": "0x0",
+        "transactions": [],
+        "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "uncles": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      }
+    }
+  },
+  "live_pin_after": {
+    "ok": true,
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "baseFeePerGas": "0x7",
+        "difficulty": "0x0",
+        "extraData": "0x",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x0",
+        "hash": "0xb6e7a3ad93541e0a0c10f39ea3d2a9db0393692248adf0ca979d7e4d817f061a",
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "miner": "0x6476bbb1f3b8591e55990096a0e0588b9417f188",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x3f8093",
+        "parentHash": "0xff96059755112108049e41c6268d22b3a08843d7d02c79b2bdb85fa4adfcc037",
+        "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x222",
+        "stateRoot": "0x880c333fdaacb838ed06693afc9d074b39f5f5ebaaf6877f640e252524e3ca07",
+        "timestamp": "0x6b07f6ae",
+        "totalDifficulty": "0x0",
+        "transactions": [],
+        "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "uncles": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      }
+    }
+  },
+  "source_sha256": {
+    "contracts/src/VaultControls.sol": "81c0cdf6199dd7c9fd13697df8a6fae6b2e0d2ad58b56b9637012d56a3388887",
+    "contracts/src/SafePayVault.sol": "453f31e5464fb55093bac945a8031a10a52794c9c85fa15be3fb88f907f8dd01",
+    "contracts/test/helpers/TestBase.sol": "2bd9e94cfdff3f3cbc3683d47b382d521c896b8c14503a9b54ef1fb823f3a891",
+    "contracts/test/fork/RealTokenFork.t.sol": "db7a361d2ac2a733b5e4911f0c89ca5d98390d1cdff6a1e3a2e793cd20aa1a94",
+    "contracts/foundry.toml": "fb04c934ef32b77af8dd1786d9d9bf8361b6e9188bbfbcb7dfda727c742889d2",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63"
+  },
+  "tests": [
+    {
+      "name": "testPinnedRealTokenBalanceDeltas()",
+      "status": "Success",
+      "reason": null
+    }
+  ],
+  "process_error": null,
+  "exit_code": 0,
+  "source_unchanged": true
+}

@@ -1,0 +1,123 @@
+{
+  "provenance": "Owner reports install approved and performed outside this agent turn; this agent installed nothing",
+  "lock_sha256": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26",
+  "checks": [
+    {
+      "path": "node_modules/@adraffy/ens-normalize",
+      "version": "1.11.1",
+      "match": true
+    },
+    {
+      "path": "node_modules/@foundry-rs/forge-win32-amd64",
+      "version": "1.7.1",
+      "match": true
+    },
+    {
+      "path": "node_modules/@noble/ciphers",
+      "version": "1.3.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/@noble/curves",
+      "version": "1.9.1",
+      "match": true
+    },
+    {
+      "path": "node_modules/@noble/hashes",
+      "version": "1.8.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/@scure/base",
+      "version": "1.2.6",
+      "match": true
+    },
+    {
+      "path": "node_modules/@scure/bip32",
+      "version": "1.7.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/@scure/bip39",
+      "version": "1.6.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/abitype",
+      "version": "1.2.3",
+      "match": true
+    },
+    {
+      "path": "node_modules/command-exists",
+      "version": "1.2.9",
+      "match": true
+    },
+    {
+      "path": "node_modules/commander",
+      "version": "8.3.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/eventemitter3",
+      "version": "5.0.1",
+      "match": true
+    },
+    {
+      "path": "node_modules/follow-redirects",
+      "version": "1.16.3",
+      "match": true
+    },
+    {
+      "path": "node_modules/isows",
+      "version": "1.0.7",
+      "match": true
+    },
+    {
+      "path": "node_modules/js-sha3",
+      "version": "0.8.0",
+      "match": true
+    },
+    {
+      "path": "node_modules/memorystream",
+      "version": "0.3.1",
+      "match": true
+    },
+    {
+      "path": "node_modules/os-tmpdir",
+      "version": "1.0.2",
+      "match": true
+    },
+    {
+      "path": "node_modules/ox",
+      "version": "0.14.67",
+      "match": true
+    },
+    {
+      "path": "node_modules/semver",
+      "version": "5.7.3",
+      "match": true
+    },
+    {
+      "path": "node_modules/solc",
+      "version": "0.8.24",
+      "match": true
+    },
+    {
+      "path": "node_modules/tmp",
+      "version": "0.0.33",
+      "match": true
+    },
+    {
+      "path": "node_modules/viem",
+      "version": "2.58.6",
+      "match": true
+    },
+    {
+      "path": "node_modules/ws",
+      "version": "8.21.0",
+      "match": true
+    }
+  ],
+  "limitations": "Checks compare lock metadata and installed package versions; not independent tarball or complete source integrity verification",
+  "offline_throwaway_test_authorisation": "Owner now instructs F-028 work with the real installed library; no public network signing or broadcast authorised"
+}

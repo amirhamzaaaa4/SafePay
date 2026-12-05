@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-11-27T07:39:16.001060+00:00",
+  "baseline": "15e501c4037a14f79ce2fe093e960a88541bcde8",
+  "byte_identical_to_committed_blobs": true,
+  "sha256": {
+    "contracts/src/VaultControls.sol": "5c26b68c85d7a8b9ff2b871fa5e80204f54c9893159c56fe734e5063e9540962",
+    "contracts/src/SafePayVault.sol": "898fde4b2dfc6e01f713cecd5d059f4a5dbcc57f5a4af702c04b50f78d9fec61",
+    "contracts/src/BaselineVault.sol": "8469a71370e3b8be1b9f572fa15c806307db629ea5e9a4cb67905ef14912f83b",
+    "contracts/test/ExactTransfer.t.sol": "05b934df01ebcba1b1a6048cb6e00dce59ac543446826ffd44e0022f8836de1a",
+    "benchmark/scenarios.json": "8e62c0cc6e6d75d6314024df9fadca162ef9d60393fd78db1746754c561fdc63",
+    "tools/toolchain/package.json": "c00655b395139ec7d451766b7baf6aeb3813b4df89cb60d8846b66b8efb1ccfa",
+    "tools/toolchain/package-lock.json": "66112b7d8186e601aec37dbe73879b805c51070b20a51f4090e99181b17a4b78"
+  },
+  "staged_changes": [],
+  "results": null
+}

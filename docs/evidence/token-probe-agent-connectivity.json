@@ -1,0 +1,116 @@
+{
+  "schema_version": 2,
+  "recorded_at": "2026-11-26T09:41:48.380Z",
+  "status": "blocked_or_incomplete",
+  "results": null,
+  "rpc": "https://rpc-test.qday.info",
+  "requested_block": 4161683,
+  "token": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "owner": "0xA6b4B9BF22328137CB8fB57CF012D9e85c0362Bf",
+  "identified_implementation": null,
+  "identified_admin": null,
+  "f008_status": "OPEN_pending_pinned_fork_and_independent_review",
+  "reads": [
+    {
+      "method": "eth_chainId",
+      "params": [],
+      "budget_ms": 45000,
+      "attempts": [
+        {
+          "number": 1,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T09:41:48.396Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 54,
+          "ended_at": "2026-11-26T09:41:48.458Z"
+        },
+        {
+          "number": 2,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T09:41:48.971Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 3,
+          "ended_at": "2026-11-26T09:41:48.982Z"
+        },
+        {
+          "number": 3,
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 3,
+            "method": "eth_chainId",
+            "params": []
+          },
+          "started_at": "2026-11-26T09:41:49.988Z",
+          "timeout_ms": 30000,
+          "status": "failed",
+          "response": null,
+          "failure": {
+            "kind": "dns_failure",
+            "detail": {
+              "code": "ENOTFOUND"
+            },
+            "retryable": true
+          },
+          "elapsed_ms": 3,
+          "ended_at": "2026-11-26T09:41:49.999Z"
+        }
+      ],
+      "status": "failed",
+      "failure": {
+        "kind": "dns_failure",
+        "detail": {
+          "code": "ENOTFOUND"
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "tools/probe-token.mjs": "509720019ac3dd706763ee38921121833291f6d656b22edd8d655c7530431e64",
+    "tools/lib/rpc-read-client.mjs": "eafbb9125127ad23c9c083eed5f0d07beb8fdccbb386069f0a443ea76e85077d",
+    "tools/lib/token-probe-core.mjs": "b69ed6d604589dac752c2798c3d7b443657dab2a269c0ce824cb1e009b170aa9"
+  },
+  "trust_assumption": "Proxy admin and implementation behavior are external trust dependencies. Addresses do not identify real-world controllers. This probe alone cannot close F-008.",
+  "previous_report_sha256": "4246f1c0ec506165c2bfbcfe0f12b6176beada342cc39f34107272ee569aaeaa",
+  "limits": {
+    "endpoint": "https://rpc-test.qday.info",
+    "request_timeout_ms": 30000,
+    "max_attempts_per_read": 3,
+    "logical_read_budget_ms": 45000,
+    "total_budget_ms": 180000,
+    "interval_ms": 150,
+    "concurrency": 1
+  },
+  "storage_probes": [],
+  "view_probes": [],
+  "failures": [],
+  "error": "dns_failure",
+  "finished_at": "2026-11-26T09:41:50.021Z"
+}

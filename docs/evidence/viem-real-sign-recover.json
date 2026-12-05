@@ -1,0 +1,14 @@
+{
+  "kind": "offline_ephemeral_key_test",
+  "viem": "2.58.6",
+  "legacy": true,
+  "chainId": 44005,
+  "v": "88045",
+  "recoveredSenderMatches": true,
+  "forbiddenModules": [],
+  "loadedModuleCount": 262,
+  "publicRpcCalls": 0,
+  "broadcasts": 0,
+  "keyOrRawSignatureStored": false,
+  "lockSha256": "e41bd7c1c203155c7bafd98e7bc3b9407f3d980c70186244182d4a117243cf26"
+}

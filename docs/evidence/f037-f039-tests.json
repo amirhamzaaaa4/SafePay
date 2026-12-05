@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-12-03T02:58:02.071910+00:00",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "runner/test/journal.test.mjs",
+    "runner/test/scoring.test.mjs",
+    "tools/test/public-tooling.test.mjs",
+    "tools/test/tooling-review-fixes.test.mjs",
+    "tools/test/rpc-probe.test.mjs",
+    "tools/test/tier-custody.test.mjs",
+    "tools/test/resilience.test.mjs",
+    "tools/test/split-next.test.mjs",
+    "tools/test/urgent-tier.test.mjs",
+    "tools/test/diagnostics-shared.test.mjs",
+    "tools/test/viem-approved-integration.test.mjs"
+  ],
+  "exit_code": 0,
+  "tests": 293,
+  "pass": 292,
+  "fail": 0,
+  "skipped": 1,
+  "new_targeted_tests": 40,
+  "red_reproduction": {
+    "tests": 7,
+    "pass": 0,
+    "fail": 7,
+    "tap": "docs/review-diffs/f037-f039-red.tap"
+  },
+  "tap_sha256": "74bf6b5ad49030c8922a5f87c04415ce7d3e780e4b89086913c500408df21cba",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "rpc": "mocked only",
+  "signing_test": "disabled",
+  "public_execution": false,
+  "results": null
+}

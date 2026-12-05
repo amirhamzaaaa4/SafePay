@@ -1,0 +1,60 @@
+{
+  "initialRun": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tools/test/final-presentation.test.mjs",
+      "tools/test/public-tooling.test.mjs"
+    ],
+    "tests": 63,
+    "pass": 63,
+    "fail": 0,
+    "skipped": 0,
+    "tapSHA256": "17fada938582cb018e3015c50acfd12289e010e7957bab3b0b8fe7fe8da7c593",
+    "scope": "23 initial presentation cases plus 40 public-tooling cases; no public transactions. The commit fixture uses currentRevision()."
+  },
+  "finalPresentationRun": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tools/test/final-presentation.test.mjs"
+    ],
+    "exitCode": 0,
+    "summary": [
+      "# tests 24",
+      "# suites 0",
+      "# pass 24",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0"
+    ],
+    "tapSHA256": "3c6745aecfa6ef7001082d236e2ec8a2b284f864b20ffc5e8798bc8403c50419",
+    "stderrBytes": 0,
+    "scope": "Saved JSON, fake DOM, mock requests, node syntax checks; no native compiler, network, wallet or validation attestations."
+  },
+  "broaderRegression": {
+    "status": "blocked_by_automatic_approval_review",
+    "completedResultAvailable": false,
+    "reason": "Approval review detected an attempted Visual Studio telemetry connection during the broader local build/test path, with an unknown potentially sensitive payload to an untrusted external host. That path was not retried.",
+    "scope": "No claim that the broader regression passed."
+  },
+  "browser": {
+    "exitCode": 2147483651,
+    "renderedCards": 0,
+    "originalUnverifiedVisible": false,
+    "followupVisible": false,
+    "screenshotExists": false,
+    "status": "not_verified",
+    "scope": "Fresh temporary browser profile, standalone local offline page, background networking disabled and remote name resolution blocked. No wallet extensions."
+  },
+  "notRun": [
+    "No fresh public RPC/canonicality queries",
+    "No real signing or keystore access",
+    "No installation, deployment, broadcast, transfer or publication",
+    "No validation-attestation creation",
+    "No full Solidity/fork rehearsal rerun for this presentation task"
+  ]
+}

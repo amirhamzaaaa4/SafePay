@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "owner_chat_replay_approval",
+  "tier": "Tier1A",
+  "sourceCommit": "3c5cda0d694262c76b9f9213088b3db52b135677",
+  "planSHA256": "4b7fee172e3f86d6fa966f8bbd34237e6c29be5a89be55e78b8ba0e460d58ae4",
+  "evidenceDigest": "d4ecb58c9651fca84e752760bc2b45beb00c035a8f3cdc33b25e081514888b20",
+  "chainId": 44005,
+  "ownerValidated": true,
+  "reviewerValidated": true,
+  "reviewerType": "AI-assisted",
+  "professionalAudit": false,
+  "approvalDate": "2026-12-05",
+  "provenance": "Owner approved these exact digests in chat and relayed AI-assisted reviewer approval: byte-identical rebuild and 40/40 rows matched chain 44005. This records that report; no professional audit or cryptographic signature is claimed."
+}

@@ -1,0 +1,174 @@
+{
+  "baselineCommit": "998fd8962f0c540bad84612c05cd5120eaa10917",
+  "scope": "All modified tracked files and untracked deliverables except this self-referential hash list. Local review patches/baselines are excluded by the approved Git split.",
+  "files": [
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha256": "88467d25dff791f3097f8cae6898e21be962dc307c86a95dcd592480b68e5645",
+      "bytes": 13252
+    },
+    {
+      "path": "SECURITY.md",
+      "status": "modified",
+      "sha256": "e42fe13363aafa7f69b4690488ce5a5a532c96985a178ac1e4fbee47cc09e9b9",
+      "bytes": 8161
+    },
+    {
+      "path": "docs/FINAL-PHASE-REPORT.md",
+      "status": "new",
+      "sha256": "67e58718f0673f6e499b79c883c3696a6d04c9240095e6c39d834753f7317ebd",
+      "bytes": 5095
+    },
+    {
+      "path": "docs/LIVE-RESULTS.md",
+      "status": "new",
+      "sha256": "69df16479f5b945ce82fe1dfce4b509db9bb7e4161068ef19542dcd4b17dc62c",
+      "bytes": 5495
+    },
+    {
+      "path": "docs/PUBLICATION-REDACTIONS.md",
+      "status": "new",
+      "sha256": "610fef88fb7171e60fa6bf4ea3ed8746b71d191ee7912afe4808de8ca7f01ac2",
+      "bytes": 5377
+    },
+    {
+      "path": "docs/REVIEW-SUMMARY.md",
+      "status": "modified",
+      "sha256": "7a9cebc67df82b3a44dc755ca9ad0f988d2749c24d580f366dec39e4d4d94ed5",
+      "bytes": 6014
+    },
+    {
+      "path": "docs/evidence/final-browser-check.json",
+      "status": "new",
+      "sha256": "aaabd1222b82254052407e1fc1ad4131ced3abb176721f1bc6e536bc82769934",
+      "bytes": 350
+    },
+    {
+      "path": "docs/evidence/final-local-checks.json",
+      "status": "new",
+      "sha256": "6126550b43b79b6617add74ce19036212205cd5aedb6e91b99de6ad91a2acb98",
+      "bytes": 2223
+    },
+    {
+      "path": "docs/evidence/final-phase-integrity.json",
+      "status": "new",
+      "sha256": "2d0cead278c10dfcefd887e4e1a63ca29b170d870411e8b6f78e92715fa73b98",
+      "bytes": 13237
+    },
+    {
+      "path": "docs/evidence/final-presentation-tests.json",
+      "status": "new",
+      "sha256": "39ed8ff08ba7143acc08620575b62a46ffcb388db5a4138e1a66c255a2a44fee",
+      "bytes": 541
+    },
+    {
+      "path": "docs/evidence/final-public-inputs-before.json",
+      "status": "new",
+      "sha256": "12683334afd5ae113a4a226382c07d5599e96b290edb61c9f05f26eee3be1326",
+      "bytes": 10478
+    },
+    {
+      "path": "docs/evidence/publication-inventory.json",
+      "status": "new",
+      "sha256": "51b5419657afcf7788d7cf66e72498a22c7c89a834bded45d738771093f23b8e",
+      "bytes": 15991
+    },
+    {
+      "path": "tools/audit-publication.mjs",
+      "status": "new",
+      "sha256": "1a4023fcef29717c0609ca767bd9d9418a28a77c5b1013daf9df250a1479f67d",
+      "bytes": 5641
+    },
+    {
+      "path": "tools/build-final-replays.mjs",
+      "status": "new",
+      "sha256": "db10d1f29ba66211759fa628b270efe15b2e73902cc1a7bfa6f9a03d3223fb92",
+      "bytes": 4733
+    },
+    {
+      "path": "tools/build-offline-preview.mjs",
+      "status": "modified",
+      "sha256": "e5184df4526fd8093b976cd922d753798b22ebe527faf4221f235d1ff7730c28",
+      "bytes": 2775
+    },
+    {
+      "path": "tools/build-public-replay.mjs",
+      "status": "modified",
+      "sha256": "8d921d341daf0cc7e88983ddcbc75b703efb45f53362af59d3719039c9da4b1b",
+      "bytes": 7606
+    },
+    {
+      "path": "tools/serve-preview.mjs",
+      "status": "modified",
+      "sha256": "c166f63487d6a49ac4d0517875c4722a38d301fd38333650c787aa8e21d1d94f",
+      "bytes": 2183
+    },
+    {
+      "path": "tools/test/final-presentation.test.mjs",
+      "status": "new",
+      "sha256": "a3f0fbc802ca4dbc64564bc1b25bd7a15cb77e09660f971e700c553b401f41f7",
+      "bytes": 10969
+    },
+    {
+      "path": "tools/test/public-tooling.test.mjs",
+      "status": "modified",
+      "sha256": "c262d9bdb5e8c7ee51521a10a616e68e74ae5d9c38f733faaba5a02b1d9a741d",
+      "bytes": 13382
+    },
+    {
+      "path": "web/data/public-campaigns.json",
+      "status": "new",
+      "sha256": "c13ead2912752433ff28d49bb8ce1f63a7461a37e34812e0e4a889bed98e776a",
+      "bytes": 2570
+    },
+    {
+      "path": "web/data/public-s04c-rerun.json",
+      "status": "new",
+      "sha256": "3e0ea9dc743912adfd9bacd38dff3ebe403e2a87a740634d7233c76fbce0ec01",
+      "bytes": 8167
+    },
+    {
+      "path": "web/data/public-tier0.json",
+      "status": "new",
+      "sha256": "aaaeefd89574af1ea2d468a25e259dfbca5ddf28a92c268681080dea0b48109b",
+      "bytes": 23644
+    },
+    {
+      "path": "web/data/public-tier1a.json",
+      "status": "new",
+      "sha256": "d68529316bf917fbe26776262e3723606a03c9d402e84444bc594a5d9b81bcc8",
+      "bytes": 73041
+    },
+    {
+      "path": "web/data/public-tier1b.json",
+      "status": "new",
+      "sha256": "20f67f6eebe3f2cc48a9ed9fe67fdbd221ff5b23e9d3680b00b0de96cd5b998b",
+      "bytes": 36198
+    },
+    {
+      "path": "web/index.html",
+      "status": "modified",
+      "sha256": "964f263e50519d90102143145980b70a619ad12def17ca5d85b8bcaeb01b48e3",
+      "bytes": 5273
+    },
+    {
+      "path": "web/offline-preview.html",
+      "status": "modified",
+      "sha256": "6e0a57eaaf61070fb4d95e3fa75ff484e7767f81894c365da06d8b59ce9dd599",
+      "bytes": 240095
+    },
+    {
+      "path": "web/public-replay.mjs",
+      "status": "modified",
+      "sha256": "1bd02d3c16cc690f240667ce9e9d3d405fe9ed58ad648626d06931eab89f2f17",
+      "bytes": 7896
+    },
+    {
+      "path": "web/styles.css",
+      "status": "modified",
+      "sha256": "0af1140f3309679bd9ef07ea30bf8a7ecfa33aa48085e6a208c837b1e9d3dbba",
+      "bytes": 11026
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "saved_owner_RPC_artifact_consistent_not_fork_clearance",
+  "probe_sha256": "e847333b9522cb518278cdc9b93f8659d0164dbc99a5d13af92f47dae71416b7",
+  "reads": 15,
+  "attempts": 15,
+  "pin_rechecked": true,
+  "implementation": "0xd6be708f41b07b2f4a7b48889b8e16626e317597",
+  "admin": "0x6032e6e660d5c05846b7f305f8a186fa59c6fb88",
+  "proxy_code_keccak256": "0x8ca3f6515f44e17a06beb2b30237e8437b0f4e49df2a82553b2531b5e7866ee8",
+  "implementation_code_keccak256": "0x4502bbaa17e9d02985ef04ecf150b2d1ff330b907efd9f312e76ca2743ec5dc2",
+  "metadata": {
+    "decimals": 6,
+    "symbol": "tUSD8",
+    "owner_tQDAY": "1",
+    "owner_tUSD8": "5",
+    "owner_nonce": 0
+  },
+  "f008_status": "OPEN_pending_pinned_fork_and_independent_review",
+  "results": null
+}

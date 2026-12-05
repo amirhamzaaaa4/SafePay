@@ -1,0 +1,6 @@
+{
+  "contracts/src/VaultControls.sol": "81c0cdf6199dd7c9fd13697df8a6fae6b2e0d2ad58b56b9637012d56a3388887",
+  "contracts/src/SafePayVault.sol": "453f31e5464fb55093bac945a8031a10a52794c9c85fa15be3fb88f907f8dd01",
+  "contracts/src/BaselineVault.sol": "a1a5d70e99fff1d11f1b931c933196f2eb168213ccc3eca06d4b68683d58b3e0",
+  "contracts/test/ExactTransfer.t.sol": "05b934df01ebcba1b1a6048cb6e00dce59ac543446826ffd44e0022f8836de1a"
+}
