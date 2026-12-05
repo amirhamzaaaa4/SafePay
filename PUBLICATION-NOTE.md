@@ -30,3 +30,7 @@ This repository is a copy of the project prepared for publication, without its e
 | docs/evidence/tooling-fixes-initial-tests.tap | `3be3ea4c8f5f58b9d3ee5c879dd4ab1336473724f16ba66fb11aeb05c3556525` | `07c59c478b781eaf274ba6a821919715a832842f5b5ad7d62059641440f08b8a` |
 | docs/evidence/viem-approved-integration.tap | `d8a283814f06c16ec5d410e7869c50e8eb6ca8e6e1476020936ba551415456ee` | `f42e06225d12dc5d608b89edeac1f6b53aada53315cb220a32c6531a6f0c41e6` |
 | tools/test/final-presentation.test.mjs (one private-repository record test removed) | `585a7c1f568ab0035cf766f0c647736679a3461c1a86b179d6b44d92376cdebf` | `64b86d499ef6e6cb1093524289a56d9195c69018626bc5b3a8f81b76569826cd` |
+
+## Presentation added after copying
+
+The README was rewritten for readers; the previous text is kept in TECHNICAL.md. docs/VERIFY.md, docs/images/ and a root index.html were added, and a historical-draft notice was put on docs/ARCHITECTURE.md.

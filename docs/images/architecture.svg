@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="SafePay architecture: the owner approves an invoice, the agent can only call pay with the invoice ID, the vault pays the approved terms once or blocks with a reason.">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5ee7c4"/></marker></defs>
+  <rect width="1200" height="640" rx="20" fill="#070d11"/>
+  <text x="40" y="48" fill="#f2f7f6" font-size="24" font-weight="600">How SafePay works</text>
+  <text x="40" y="74" fill="#93a9ad" font-size="15">The money decision is made by the owner and enforced by the contract, not by the agent.</text>
+
+  <rect x="40" y="110" width="290" height="170" rx="14" fill="#0d171c" stroke="#2b4650"/>
+  <text x="62" y="140" fill="#5ee7c4" font-size="13">TRUSTED</text>
+  <text x="62" y="170" fill="#f2f7f6" font-size="20" font-weight="600">Owner</text>
+  <text x="62" y="200" fill="#cfdcdc" font-size="15">Registers the vendor address</text>
+  <text x="62" y="224" fill="#cfdcdc" font-size="15">Approves each invoice</text>
+  <text x="62" y="248" fill="#cfdcdc" font-size="15">Sets limits, pauses, revokes</text>
+
+  <rect x="40" y="330" width="290" height="140" rx="14" fill="#1c0f10" stroke="#7a3532"/>
+  <text x="62" y="360" fill="#ff8a80" font-size="13">UNTRUSTED</text>
+  <text x="62" y="390" fill="#f2f7f6" font-size="20" font-weight="600">Agent</text>
+  <text x="62" y="420" fill="#cfdcdc" font-size="15">May be fooled. Can only send</text>
+  <text x="62" y="446" fill="#5ee7c4" font-size="16" font-family="Consolas, monospace">pay(invoiceId)</text>
+
+  <rect x="440" y="110" width="380" height="360" rx="16" fill="#0a2a2a" stroke="#5ee7c4" stroke-width="2"/>
+  <text x="465" y="146" fill="#f2f7f6" font-size="21" font-weight="600">SafePayVault (smart contract)</text>
+  <text x="465" y="174" fill="#a9d6ce" font-size="14">Checks, in order:</text>
+  <g font-size="15" fill="#f2f7f6">
+    <rect x="465" y="190" width="330" height="42" rx="8" fill="#ffffff12"/><text x="480" y="216">1. Agent session, pause, revocation</text>
+    <rect x="465" y="240" width="330" height="42" rx="8" fill="#ffffff12"/><text x="480" y="266">2. Invoice approved, unpaid, unexpired</text>
+    <rect x="465" y="290" width="330" height="42" rx="8" fill="#ffffff12"/><text x="480" y="316">3. Vendor not frozen, address current</text>
+    <rect x="465" y="340" width="330" height="42" rx="8" fill="#ffffff12"/><text x="480" y="366">4. Per-payment cap, daily budget, balance</text>
+    <rect x="465" y="390" width="330" height="62" rx="8" fill="#ffffff12"/><text x="480" y="416">Recipient and amount come from the</text><text x="480" y="438">approved invoice, never from the agent</text>
+  </g>
+
+  <rect x="920" y="130" width="240" height="130" rx="14" fill="#0c3b30" stroke="#5ee7c4"/>
+  <text x="942" y="168" fill="#5ee7c4" font-size="20" font-weight="600">Pays once</text>
+  <text x="942" y="198" fill="#dff8f1" font-size="15">Approved vendor,</text>
+  <text x="942" y="220" fill="#dff8f1" font-size="15">approved amount, exact</text>
+  <text x="942" y="242" fill="#dff8f1" font-size="15">balance change checked</text>
+
+  <rect x="920" y="320" width="240" height="130" rx="14" fill="#33260a" stroke="#ffc14d"/>
+  <text x="942" y="358" fill="#ffc14d" font-size="20" font-weight="600">Blocks</text>
+  <text x="942" y="388" fill="#fff0cf" font-size="15">Records a reason code,</text>
+  <text x="942" y="410" fill="#fff0cf" font-size="15">for example ALREADY_PAID</text>
+  <text x="942" y="432" fill="#fff0cf" font-size="15">or NOT_APPROVED</text>
+
+  <path d="M330 190H434" stroke="#5ee7c4" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="345" y="180" fill="#93a9ad" font-size="13">approve</text>
+  <path d="M330 400H434" stroke="#5ee7c4" stroke-width="2" fill="none" marker-end="url(#a)"/><text x="345" y="390" fill="#93a9ad" font-size="13">request</text>
+  <path d="M820 195H914" stroke="#5ee7c4" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M820 385H914" stroke="#5ee7c4" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+  <rect x="40" y="505" width="1120" height="100" rx="14" fill="#0d171c" stroke="#2b4650"/>
+  <text x="62" y="537" fill="#f2f7f6" font-size="17" font-weight="600">Evidence</text>
+  <text x="62" y="564" fill="#cfdcdc" font-size="15">Events and receipts on QDay Aevum testnet (chain 44005) → replay snapshots with digests → read-only demo page, no wallet needed.</text>
+  <text x="62" y="588" fill="#93a9ad" font-size="14">Compared against two simpler designs: A (spending limits) and B (limits plus allowed list). Not shown because not built: live AI model, owner app, smart accounts.</text>
+</svg>

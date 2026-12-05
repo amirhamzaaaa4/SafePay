@@ -7,3 +7,5 @@ contracts/lib/openzeppelin-contracts/** -text
 benchmark/versions/** -text
 benchmark/runs/** -text
 docs/review-baseline/** -text
+# The offline page's security hashes cover its exact bytes.
+web/offline-preview.html text eol=lf

@@ -1,3 +1,5 @@
+> **Historical Phase 0 draft.** It describes plans that differ from the final code. For the current design see the diagram in the [README](../README.md).
+
 # SafePay proposed architecture â€” Phase 0 approval draft
 **Historical document, dated 26 November 2026.** This is the Phase 0 proposal, preserved as design history rather than a description of the current implementation. Proposed features and layout below may differ from delivered code. The current contract review baseline is 15e501c; use README.md, REVIEW-SUMMARY.md and the source for current behaviour. Deployment still requires separate owner approval.
 
