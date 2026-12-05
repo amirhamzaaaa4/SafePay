@@ -25,6 +25,60 @@ An agent with a spending key and limits can still be fooled into paying the wron
 
 A proposed change of vendor address freezes that vendor's payments. Approvals made for the old address must be renewed.
 
+### A payment under attack
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Owner
+    participant Vault as SafePayVault
+    actor Agent
+    actor Vendor
+    Owner->>Vault: approveInvoice (vendor, amount, expiry)
+    Note over Agent: A fooled agent is told to use another address or amount
+    Agent->>Vault: pay(invoiceId)
+    Note right of Agent: No field for a recipient or an amount
+    alt every check passes
+        Vault->>Vendor: approved amount to the approved address
+        Vault-->>Agent: PaymentSettled
+    else any check fails
+        Vault-->>Agent: PaymentBlocked with a reason code
+    end
+```
+
+### The three designs compared
+
+```mermaid
+flowchart LR
+    AG["Agent (may be fooled)"]
+    AG -->|"pay(recipient, amount)"| A["A: spending limits"]
+    AG -->|"pay(recipient, amount)"| B["B: limits plus allowed list"]
+    AG -->|"pay(invoiceId)"| C["C: SafePay"]
+    A --> AR["Agent chooses who and how much, up to the limits"]
+    B --> BR["Agent chooses how much, and which allowed recipient"]
+    C --> CR["Owner already fixed who and how much"]
+    classDef weak fill:#3a1512,stroke:#ff6b61,color:#ffe0dd
+    classDef mid fill:#3a2c0a,stroke:#ffc14d,color:#fff0cf
+    classDef good fill:#0c3b30,stroke:#5ee7c4,color:#dff8f1
+    class AR weak
+    class BR mid
+    class C,CR good
+```
+
+### Life of an invoice
+
+```mermaid
+stateDiagram-v2
+    [*] --> Absent
+    Absent --> Approved : owner approves
+    Approved --> Paid : agent pays once
+    Approved --> Revoked : owner revokes
+    Paid --> [*]
+    Revoked --> [*]
+```
+
+**[See all eight diagrams](docs/DIAGRAMS.md):** payment sequence, order of checks, invoice life, vendor address changes, design comparison, trust boundaries, evidence pipeline and test campaigns.
+
 ## Results on Aevum testnet (chain 44005)
 
 The same requests were run against three designs: **A** spending limits, **B** limits plus allowed list, **C** SafePay. The invoice was 0.01 test tUSD8.
